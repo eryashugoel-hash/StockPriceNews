@@ -1,89 +1,89 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T14:18:55+05:30",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T13:54:21+05:30",
   "market_pulse": {
-    "bullish": 3,
-    "bearish": 1,
-    "neutral": 1
+    "bullish": 2,
+    "bearish": 0,
+    "neutral": 3
   },
   "insights": [
     {
-      "headline": "India bonds slump as oil spike adds to RBI hike bets",
+      "headline": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov",
       "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slump-as-oil-spike-adds-to-rbi-hike-bets/articleshow/136221243.cms",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms",
       "affected_assets": [
-        "Indian Government Bonds",
-        "Banking Stocks",
-        "Nifty 50"
+        "Nifty 50",
+        "HDFC Bank",
+        "Reliance Industries"
       ],
       "asset_type": "macro",
-      "sentiment": "bearish",
+      "sentiment": "bullish",
       "confidence": 0.85,
-      "reasoning": "Surging crude oil prices paired with elevated US Treasury yields are amplifying domestic inflation concerns, pushing Indian 10-year benchmark yields towards 7.265%. This dims the prospect of near-term RBI monetary easing and raises borrowing costs across the economy. Rate-sensitive sectors, especially banks and non-banking financial companies, face near-term valuation and margin pressures.",
-      "action": "risk_alert",
+      "reasoning": "Record foreign portfolio flows represent a decisive shift from earlier months of selling, providing structural liquidity support to Indian equities. Sustained institutional buying typically expands valuations for blue-chip and high-weightage index constituents. This fundamentally bolsters foreign investor confidence in domestic macroeconomic stability.",
+      "action": "buy_opportunity",
       "category": "macro"
     },
     {
-      "headline": "Defence stocks set for fresh rally? BEL, Solar Industries, HAL - Motilal Oswal names 3 shares to buy as big orders loom",
-      "source": "LiveMint",
-      "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-set-for-fresh-rally-bel-solar-industries-hal-motilal-oswal-names-3-shares-to-buy-as-big-orders-loom-11795769903953.html",
+      "headline": "RBI MPC meeting begins; inflation, growth outlook in focus",
+      "source": "DD News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeU1neUtNdVUzUmE0LVdFb0VSbTk2dlduNy1Gdkg3WklLaHotNnN2NktLdUFUak0wemVTaS1Xby1KNThNaHJEVHdBNkNLV2t2WUxkcnR1SkJuOU9ZRDY4VTBsS3B5djlDbmxwbVdjalFMRGFOdU9MX0ZhTmNqa0cwZExUcGJMSVRJLUE?oc=5",
       "affected_assets": [
-        "Bharat Electronics Limited (BEL)",
-        "Solar Industries",
-        "Hindustan Aeronautics Limited (HAL)"
+        "Nifty Bank",
+        "State Bank of India",
+        "Bajaj Finance"
+      ],
+      "asset_type": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.8,
+      "reasoning": "The monetary policy committee meets amid competing priorities of sticky food inflation and moderating domestic economic growth. Any shift in stance or liquidity guidance will directly recalibrate net interest margins and credit growth estimates for lending institutions. Markets will closely watch forward-looking commentary for potential timing of future rate cuts.",
+      "action": "watch",
+      "category": "policy"
+    },
+    {
+      "headline": "With Bangladesh Garment Workers Protest, It's Advantage India",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/economy/with-bangladesh-garment-workers-protest-it-is-advantage-india-12391526#publisher=newsstand",
+      "affected_assets": [
+        "Gokaldas Exports",
+        "KPR Mill",
+        "Arvind Limited"
       ],
       "asset_type": "stock",
       "sentiment": "bullish",
-      "confidence": 0.85,
-      "reasoning": "Strong budgetary capital outlays and sustained government emphasis on indigenization continue to supply substantial order visibility to major defense PSU manufacturers. Anticipated procurement awards are set to reinforce revenue growth and maintain high operating margins over multi-year horizons. This positive fundamental catalyst cushions these counters from broader equity market volatility.",
+      "confidence": 0.75,
+      "reasoning": "Supply chain disruptions and labor unrest in Bangladesh create a direct diversion of global textile export orders toward alternative hubs, with India being a prime beneficiary. Indian apparel manufacturers with ready capacity stand to secure higher utilization rates and margin expansion in upcoming quarters. This fundamental tailwind supports revenue visibility across export-oriented garment firms.",
       "action": "buy_opportunity",
+      "category": "geopolitical"
+    },
+    {
+      "headline": "Tata Motors PV seeks approval for ₹1.3 lakh crore RPTs and new ESOP",
+      "source": "scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUJja2RRNmgzU2E3ZVlUbkZvM2V3Y29ILTI2MFF5b2VDUHdwMzJEUUZwc3hscFd0clR2ZjQ0T2N0eWZNZFlOMzNROUk5RVNZTkpmejhHYjFjZ0F0M0pvdkJ6b0FkWllCWkdOS2dZSldiZHdlLUxpaEh1a1czRUoxT1pITlJRekVSc0JsT3JUVUtDTUlTZWdRcTBOSTRLUnp4bTFNOVlFeWNzeVFJRGdZeHZjVXUxMFZUX0E?oc=5",
+      "affected_assets": [
+        "Tata Motors"
+      ],
+      "asset_type": "stock",
+      "sentiment": "neutral",
+      "confidence": 0.7,
+      "reasoning": "Tata Motors passenger vehicle arm seeking shareholder approval for large-scale related-party transactions highlights deep operational restructuring ahead of its planned demerger. While the ESOP aligns managerial incentives with growth, governance scrutiny over sizable RPTs may cause transient market hesitation. Long-term value will depend on operational efficiency gains within the standalone PV business.",
+      "action": "watch",
       "category": "stock_specific"
     },
     {
-      "headline": "Silver Prices Jump 3% on MCX to ₹1,48,336 per Kg; Kotak Neo Sees Scope for Further Recovery",
-      "source": "Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oeDNMY2hyLVVvbUp6Ylh1WDBnQmlrZGQ0Qk5RRXNibFBjZXZsU2Q4dnA1UERZaWh4aFJKVW5KWUV0Z0tycEZrZ1RSYjBhODlSVnNXQWlTaWlJVFMyQS1QWXJBdEtqamRGQUE5QzF1cFZUYVI1dDN3Rg?oc=5",
-      "affected_assets": [
-        "MCX Silver",
-        "Hindustan Zinc"
-      ],
-      "asset_type": "commodity",
-      "sentiment": "bullish",
-      "confidence": 0.75,
-      "reasoning": "A sudden 3% spike on MCX signals robust short-covering and sustained physical and industrial demand for white metal assets. Rising industrial usage across photovoltaics and electrification continues to establish a firmer fundamental floor for prices. Momentum suggests continued room for upward price discovery in the near term.",
-      "action": "watch",
-      "category": "commodity"
-    },
-    {
-      "headline": "OPEC+ set to keep oil production targets steady: Report",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/opec-set-to-keep-oil-production-targets-steady-report/articleshow/136232084.cms",
-      "affected_assets": [
-        "Brent Crude",
-        "ONGC",
-        "Oil India"
-      ],
-      "asset_type": "commodity",
-      "sentiment": "bullish",
-      "confidence": 0.8,
-      "reasoning": "The decision by OPEC+ to maintain production targets into Q1 2027 avoids additional supply entering the market while Middle East conflict risks linger. This supply discipline reinforces upward pressure on crude benchmarks, strengthening the fundamental earnings backdrop for upstream exploration companies. Conversely, sustained elevated energy prices represent an ongoing cost headwind for downstream refiners and oil-importing economies.",
-      "action": "watch",
-      "category": "commodity"
-    },
-    {
-      "headline": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks/articleshow/136237788.cms",
+      "headline": "Gold price forecast: Can precious metal fall below ₹1,00,000 per 10 grams in the near-term? Experts' views",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWHJlSHliNm1zMUxHMkZaTklTdy1jX0ZIVy1vQkZRS0xsN1dIazVsUkE1Z3k0RDVPNUoxbnFqSnFNUGVrbkJKWE5QV3Ryd2prVXdGWlVOOHp6NGdWdktxbnBKMnJkZlVleUljbVFhUHp4NXIyaU55aDY4TWV2czhuT1J4VWpUa083dlRmQ1FMMGk3VzB2UWI2NFl5ZWsxSmN5bE5yLWtGMXphRk41WFMyeUE3MUViMUVqY2NWdnF2TzBWMklmaGhWNkk4X1VDNDJGY2p0ZVdSWFZXNHhES0EwSFhfV0dPLWQwWUlkcEVIQkI2UVFYdFBobWJB0gH_AUFVX3lxTE9aMnFTbW8tazVYYXdBYkNrTTJOaVlzcUZzWnRwQVN1T0RUUE1yMkxGUW9jUEs2X2tGMXUybHlhU3BGWWR2WE5fZXROWndzcnRiZFVFV3h5OGRoNFpoX3hSS0ZuVnBvYmQ2dWk4X0hReGR2MlRnNFpHdXlKZ1A5V01EQklWLWlWekc1SGlMQkZlN3IwYWp4WmVFbWxsRThuSUw0dUozWlhOdGZBYUxyZDNfY25sOHE0aE9PQ05ZbmRsdmVLNWY3b2lRSHJiNFVwdFNmZFlnTFlvYmN3WEE5U3RzSE4zeGs1WC1HS0VEUDVrMnNjVU40Z1V5ckhwX2Vxaw?oc=5",
       "affected_assets": [
         "Gold",
-        "US Dollar Index"
+        "Titan Company",
+        "Kalyan Jewellers"
       ],
       "asset_type": "commodity",
       "sentiment": "neutral",
-      "confidence": 0.7,
-      "reasoning": "Bargain buying after touching multi-month lows has provided support to gold prices, but lingering expectations of prolonged higher interest rates from the Federal Reserve restrain significant momentum. Firm US Treasury yields and dollar strength prevent an unhindered safe-haven rally. Consequently, the metal is likely to remain range-bound pending definitive macroeconomic data shifts.",
+      "confidence": 0.65,
+      "reasoning": "Precious metal price consolidation follows extended rallies, as global rate expectations adjust and safe-haven premia slightly ease. While lower gold prices compress inventory revaluation gains for jewelers, moderate price levels usually stimulate retail consumer demand in volume terms. Near-term price trends are expected to remain rangebound pending cues from US macroeconomic prints.",
       "action": "watch",
-      "category": "macro"
+      "category": "commodity"
     }
   ],
   "tweets": [],

@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T13:54:21+05:30",
+  "market_pulse": {
+    "bullish": 2,
+    "bearish": 0,
+    "neutral": 3
+  },
+  "insights": [
+    {
+      "headline": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms",
+      "affected_assets": [
+        "Nifty 50",
+        "HDFC Bank",
+        "Reliance Industries"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "Record foreign portfolio flows represent a decisive shift from earlier months of selling, providing structural liquidity support to Indian equities. Sustained institutional buying typically expands valuations for blue-chip and high-weightage index constituents. This fundamentally bolsters foreign investor confidence in domestic macroeconomic stability.",
+      "action": "buy_opportunity",
+      "category": "macro"
+    },
+    {
+      "headline": "RBI MPC meeting begins; inflation, growth outlook in focus",
+      "source": "DD News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeU1neUtNdVUzUmE0LVdFb0VSbTk2dlduNy1Gdkg3WklLaHotNnN2NktLdUFUak0wemVTaS1Xby1KNThNaHJEVHdBNkNLV2t2WUxkcnR1SkJuOU9ZRDY4VTBsS3B5djlDbmxwbVdjalFMRGFOdU9MX0ZhTmNqa0cwZExUcGJMSVRJLUE?oc=5",
+      "affected_assets": [
+        "Nifty Bank",
+        "State Bank of India",
+        "Bajaj Finance"
+      ],
+      "asset_type": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.8,
+      "reasoning": "The monetary policy committee meets amid competing priorities of sticky food inflation and moderating domestic economic growth. Any shift in stance or liquidity guidance will directly recalibrate net interest margins and credit growth estimates for lending institutions. Markets will closely watch forward-looking commentary for potential timing of future rate cuts.",
+      "action": "watch",
+      "category": "policy"
+    },
+    {
+      "headline": "With Bangladesh Garment Workers Protest, It's Advantage India",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/economy/with-bangladesh-garment-workers-protest-it-is-advantage-india-12391526#publisher=newsstand",
+      "affected_assets": [
+        "Gokaldas Exports",
+        "KPR Mill",
+        "Arvind Limited"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.75,
+      "reasoning": "Supply chain disruptions and labor unrest in Bangladesh create a direct diversion of global textile export orders toward alternative hubs, with India being a prime beneficiary. Indian apparel manufacturers with ready capacity stand to secure higher utilization rates and margin expansion in upcoming quarters. This fundamental tailwind supports revenue visibility across export-oriented garment firms.",
+      "action": "buy_opportunity",
+      "category": "geopolitical"
+    },
+    {
+      "headline": "Tata Motors PV seeks approval for ₹1.3 lakh crore RPTs and new ESOP",
+      "source": "scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUJja2RRNmgzU2E3ZVlUbkZvM2V3Y29ILTI2MFF5b2VDUHdwMzJEUUZwc3hscFd0clR2ZjQ0T2N0eWZNZFlOMzNROUk5RVNZTkpmejhHYjFjZ0F0M0pvdkJ6b0FkWllCWkdOS2dZSldiZHdlLUxpaEh1a1czRUoxT1pITlJRekVSc0JsT3JUVUtDTUlTZWdRcTBOSTRLUnp4bTFNOVlFeWNzeVFJRGdZeHZjVXUxMFZUX0E?oc=5",
+      "affected_assets": [
+        "Tata Motors"
+      ],
+      "asset_type": "stock",
+      "sentiment": "neutral",
+      "confidence": 0.7,
+      "reasoning": "Tata Motors passenger vehicle arm seeking shareholder approval for large-scale related-party transactions highlights deep operational restructuring ahead of its planned demerger. While the ESOP aligns managerial incentives with growth, governance scrutiny over sizable RPTs may cause transient market hesitation. Long-term value will depend on operational efficiency gains within the standalone PV business.",
+      "action": "watch",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Gold price forecast: Can precious metal fall below ₹1,00,000 per 10 grams in the near-term? Experts' views",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWHJlSHliNm1zMUxHMkZaTklTdy1jX0ZIVy1vQkZRS0xsN1dIazVsUkE1Z3k0RDVPNUoxbnFqSnFNUGVrbkJKWE5QV3Ryd2prVXdGWlVOOHp6NGdWdktxbnBKMnJkZlVleUljbVFhUHp4NXIyaU55aDY4TWV2czhuT1J4VWpUa083dlRmQ1FMMGk3VzB2UWI2NFl5ZWsxSmN5bE5yLWtGMXphRk41WFMyeUE3MUViMUVqY2NWdnF2TzBWMklmaGhWNkk4X1VDNDJGY2p0ZVdSWFZXNHhES0EwSFhfV0dPLWQwWUlkcEVIQkI2UVFYdFBobWJB0gH_AUFVX3lxTE9aMnFTbW8tazVYYXdBYkNrTTJOaVlzcUZzWnRwQVN1T0RUUE1yMkxGUW9jUEs2X2tGMXUybHlhU3BGWWR2WE5fZXROWndzcnRiZFVFV3h5OGRoNFpoX3hSS0ZuVnBvYmQ2dWk4X0hReGR2MlRnNFpHdXlKZ1A5V01EQklWLWlWekc1SGlMQkZlN3IwYWp4WmVFbWxsRThuSUw0dUozWlhOdGZBYUxyZDNfY25sOHE0aE9PQ05ZbmRsdmVLNWY3b2lRSHJiNFVwdFNmZFlnTFlvYmN3WEE5U3RzSE4zeGs1WC1HS0VEUDVrMnNjVU40Z1V5ckhwX2Vxaw?oc=5",
+      "affected_assets": [
+        "Gold",
+        "Titan Company",
+        "Kalyan Jewellers"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "neutral",
+      "confidence": 0.65,
+      "reasoning": "Precious metal price consolidation follows extended rallies, as global rate expectations adjust and safe-haven premia slightly ease. While lower gold prices compress inventory revaluation gains for jewelers, moderate price levels usually stimulate retail consumer demand in volume terms. Near-term price trends are expected to remain rangebound pending cues from US macroeconomic prints.",
+      "action": "watch",
+      "category": "commodity"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}
