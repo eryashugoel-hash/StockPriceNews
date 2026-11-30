@@ -1,89 +1,90 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T13:54:21+05:30",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T15:05:56+05:30",
   "market_pulse": {
-    "bullish": 2,
-    "bearish": 0,
-    "neutral": 3
+    "bullish": 3,
+    "bearish": 1,
+    "neutral": 1
   },
   "insights": [
     {
-      "headline": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov",
+      "headline": "RBI likely to raise rates by 50 bps in December policy: SBI Research",
       "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms",
+      "affected_assets": [
+        "Nifty Bank",
+        "Nifty 50",
+        "Indian Sovereign Bonds"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.85,
+      "reasoning": "A potential 50 bps interest rate hike by the RBI to combat elevated inflation could elevate borrowing costs across key sectors. Higher interest rates typically compress valuation multiples for equities and increase debt servicing burdens for rate-sensitive sectors like real estate, banking, and automobiles.",
+      "action": "risk_alert",
+      "category": "policy"
+    },
+    {
+      "headline": "Govt to release Q2 GDP data today; growth pegged above 7 pc",
+      "source": "MorungExpress",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVGI3dXdlQVhNdG9feGFhQjRQTzNoVWs0VHRqV2xISTJ0cXdJWHRKdkxCMHlmMVNpXzkzb1J0aVhMdkwtU0I2TXpLWW5JY0FQRng3VEdibk9zd2w4bUwyb2ZNX0RVdV9KeDZ0T0FCMDN1VzVqZG9ubHJDd1R5TnVRbGlBdUItazVIYVVXdXdCbTZ3UQ?oc=5",
       "affected_assets": [
         "Nifty 50",
-        "HDFC Bank",
-        "Reliance Industries"
+        "Sensex",
+        "INR"
       ],
       "asset_type": "macro",
       "sentiment": "bullish",
-      "confidence": 0.85,
-      "reasoning": "Record foreign portfolio flows represent a decisive shift from earlier months of selling, providing structural liquidity support to Indian equities. Sustained institutional buying typically expands valuations for blue-chip and high-weightage index constituents. This fundamentally bolsters foreign investor confidence in domestic macroeconomic stability.",
+      "confidence": 0.8,
+      "reasoning": "Strong macroeconomic resilience indicated by GDP growth exceeding 7% provides a solid fundamental backdrop for Indian equities. Robust economic momentum reinforces positive corporate earnings expectations and bolsters foreign investor confidence.",
       "action": "buy_opportunity",
       "category": "macro"
     },
     {
-      "headline": "RBI MPC meeting begins; inflation, growth outlook in focus",
-      "source": "DD News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeU1neUtNdVUzUmE0LVdFb0VSbTk2dlduNy1Gdkg3WklLaHotNnN2NktLdUFUak0wemVTaS1Xby1KNThNaHJEVHdBNkNLV2t2WUxkcnR1SkJuOU9ZRDY4VTBsS3B5djlDbmxwbVdjalFMRGFOdU9MX0ZhTmNqa0cwZExUcGJMSVRJLUE?oc=5",
-      "affected_assets": [
-        "Nifty Bank",
-        "State Bank of India",
-        "Bajaj Finance"
-      ],
-      "asset_type": "macro",
-      "sentiment": "neutral",
-      "confidence": 0.8,
-      "reasoning": "The monetary policy committee meets amid competing priorities of sticky food inflation and moderating domestic economic growth. Any shift in stance or liquidity guidance will directly recalibrate net interest margins and credit growth estimates for lending institutions. Markets will closely watch forward-looking commentary for potential timing of future rate cuts.",
-      "action": "watch",
-      "category": "policy"
-    },
-    {
-      "headline": "With Bangladesh Garment Workers Protest, It's Advantage India",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/economy/with-bangladesh-garment-workers-protest-it-is-advantage-india-12391526#publisher=newsstand",
-      "affected_assets": [
-        "Gokaldas Exports",
-        "KPR Mill",
-        "Arvind Limited"
-      ],
-      "asset_type": "stock",
-      "sentiment": "bullish",
-      "confidence": 0.75,
-      "reasoning": "Supply chain disruptions and labor unrest in Bangladesh create a direct diversion of global textile export orders toward alternative hubs, with India being a prime beneficiary. Indian apparel manufacturers with ready capacity stand to secure higher utilization rates and margin expansion in upcoming quarters. This fundamental tailwind supports revenue visibility across export-oriented garment firms.",
-      "action": "buy_opportunity",
-      "category": "geopolitical"
-    },
-    {
-      "headline": "Tata Motors PV seeks approval for ₹1.3 lakh crore RPTs and new ESOP",
-      "source": "scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUJja2RRNmgzU2E3ZVlUbkZvM2V3Y29ILTI2MFF5b2VDUHdwMzJEUUZwc3hscFd0clR2ZjQ0T2N0eWZNZFlOMzNROUk5RVNZTkpmejhHYjFjZ0F0M0pvdkJ6b0FkWllCWkdOS2dZSldiZHdlLUxpaEh1a1czRUoxT1pITlJRekVSc0JsT3JUVUtDTUlTZWdRcTBOSTRLUnp4bTFNOVlFeWNzeVFJRGdZeHZjVXUxMFZUX0E?oc=5",
-      "affected_assets": [
-        "Tata Motors"
-      ],
-      "asset_type": "stock",
-      "sentiment": "neutral",
-      "confidence": 0.7,
-      "reasoning": "Tata Motors passenger vehicle arm seeking shareholder approval for large-scale related-party transactions highlights deep operational restructuring ahead of its planned demerger. While the ESOP aligns managerial incentives with growth, governance scrutiny over sizable RPTs may cause transient market hesitation. Long-term value will depend on operational efficiency gains within the standalone PV business.",
-      "action": "watch",
-      "category": "stock_specific"
-    },
-    {
-      "headline": "Gold price forecast: Can precious metal fall below ₹1,00,000 per 10 grams in the near-term? Experts' views",
-      "source": "Livemint",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWHJlSHliNm1zMUxHMkZaTklTdy1jX0ZIVy1vQkZRS0xsN1dIazVsUkE1Z3k0RDVPNUoxbnFqSnFNUGVrbkJKWE5QV3Ryd2prVXdGWlVOOHp6NGdWdktxbnBKMnJkZlVleUljbVFhUHp4NXIyaU55aDY4TWV2czhuT1J4VWpUa083dlRmQ1FMMGk3VzB2UWI2NFl5ZWsxSmN5bE5yLWtGMXphRk41WFMyeUE3MUViMUVqY2NWdnF2TzBWMklmaGhWNkk4X1VDNDJGY2p0ZVdSWFZXNHhES0EwSFhfV0dPLWQwWUlkcEVIQkI2UVFYdFBobWJB0gH_AUFVX3lxTE9aMnFTbW8tazVYYXdBYkNrTTJOaVlzcUZzWnRwQVN1T0RUUE1yMkxGUW9jUEs2X2tGMXUybHlhU3BGWWR2WE5fZXROWndzcnRiZFVFV3h5OGRoNFpoX3hSS0ZuVnBvYmQ2dWk4X0hReGR2MlRnNFpHdXlKZ1A5V01EQklWLWlWekc1SGlMQkZlN3IwYWp4WmVFbWxsRThuSUw0dUozWlhOdGZBYUxyZDNfY25sOHE0aE9PQ05ZbmRsdmVLNWY3b2lRSHJiNFVwdFNmZFlnTFlvYmN3WEE5U3RzSE4zeGs1WC1HS0VEUDVrMnNjVU40Z1V5ckhwX2Vxaw?oc=5",
+      "headline": "Gold price approaches $3,700 in commodity markets",
+      "source": "Apa.az",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHFvdlpTSFh6N2YyS3ZMRXlKc2FwRWtyTXNvaG42c0g4dzNxbWN4OTZKZW1kYWRCSnhoVGRQUzdURWwxMWFEVDFBZWZvZHZiMXdkdGIzT1phQTdDSFM4R0FWUVlTc2pEVm9VS2F5SXdXQ1dqakVwLTFLQlN3SEprakdsenVCdVRHbUFVLUhObk10V3B2SUNv?oc=5",
       "affected_assets": [
         "Gold",
         "Titan Company",
-        "Kalyan Jewellers"
+        "Gold ETFs"
       ],
       "asset_type": "commodity",
-      "sentiment": "neutral",
-      "confidence": 0.65,
-      "reasoning": "Precious metal price consolidation follows extended rallies, as global rate expectations adjust and safe-haven premia slightly ease. While lower gold prices compress inventory revaluation gains for jewelers, moderate price levels usually stimulate retail consumer demand in volume terms. Near-term price trends are expected to remain rangebound pending cues from US macroeconomic prints.",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "Gold rallying towards historic highs reflects sustained demand driven by global economic uncertainties and central bank buying. While high prices benefit precious metal holders and miners, they may temporarily weigh on retail domestic jewelry demand due to higher input costs.",
       "action": "watch",
       "category": "commodity"
+    },
+    {
+      "headline": "Oil Price Today (November 30): Brent crude below $95, heads for first monthly loss since June",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPdEYtOVRrQWtfVklxSmt2enhscU0zZFljYmMzZ1p5cVFLSlhSblk3ZDZGQUVFTUdPMWI3Ynhkd2ZkeDFtcE1BYVppWDVTNnNUVDdvOWtWSjZKbVEtVFhubXBOcjdEYnMtZVVFWTJjSHA3d1FMRXc0T3djeTc2SGNzU2JTaS0tVVNnTlNmWkdGNTJ1cC1TTm85MlNUcE9zTGIycm9lTlFzc0tYbEk3eHdjYXRxQWZJbHVhOFpzWFJITEFjZmdfTkhsOHNkUWNneHdBQ1JHaVR0VDFzeFUtMGhNd0puODNQdVdqT2NwVE92ZzlfREhoZy0tRm5Iby0zMXJnd0ZyVU9CakdlUG5hbUkzeEdIZl9xVlRsMU9XWNIBogJBVV95cUxQVlMyUDByUDJZajR4VlFEMDlNb0d4OHpTLTU1TFdJUjV0RE1hcFNLcFdaY0FKRm5yUnRqbFhmMFY5bkw1TENrVzN4aE9kdTlZa3U3NDBoaUpRNEc0SG9wZ2FsQk9QOUNVTHJpcHN2QmJ1QjBsOExZc0MySWs2X1BKMTJkRmJ6aE1FeEVCdGhya2paWnYwY0ZDenFHZTh0Sk4xbzBJcW42Y1k2dkVVcnlnM0pGaExDMGJyaGE5QXlrMDh2Nk5QQWpLYjlIZ1IydktRV3hPWHZTYzY3OW9Ha09kRDFvV3pWX0VrNkxsdS03c2o3SnVrTEI0cm9HMjkzSmlfb0xrRzRveTVONXJiTktqdXRpZnpIWlV6UW1PZ3hRbXl0QQ?oc=5",
+      "affected_assets": [
+        "Brent Crude",
+        "BPCL",
+        "Asian Paints"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "Declining crude oil prices reduce India's import bill and lessen inflationary pressures. Lower raw material expenditures enhance operating margins for downstream industries, including oil marketing, paints, and specialty chemicals.",
+      "action": "buy_opportunity",
+      "category": "commodity"
+    },
+    {
+      "headline": "Wall Street moves to 23-hour trading from December 6. All you need to know",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-moves-to-23-hour-trading-from-december-6-all-you-need-to-know/slideshow/136288094.cms",
+      "affected_assets": [
+        "US Equities",
+        "Nifty 50"
+      ],
+      "asset_type": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.75,
+      "reasoning": "The extension of US stock exchanges to 23-hour trading facilitates continuous global liquidity and immediate price reaction to overnight geopolitical and economic events. While improving price efficiency, it may lead to higher intra-day volatility across international capital markets.",
+      "action": "watch",
+      "category": "policy"
     }
   ],
   "tweets": [],

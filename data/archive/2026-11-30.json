@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T15:05:56+05:30",
+  "market_pulse": {
+    "bullish": 3,
+    "bearish": 1,
+    "neutral": 1
+  },
+  "insights": [
+    {
+      "headline": "RBI likely to raise rates by 50 bps in December policy: SBI Research",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms",
+      "affected_assets": [
+        "Nifty Bank",
+        "Nifty 50",
+        "Indian Sovereign Bonds"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.85,
+      "reasoning": "A potential 50 bps interest rate hike by the RBI to combat elevated inflation could elevate borrowing costs across key sectors. Higher interest rates typically compress valuation multiples for equities and increase debt servicing burdens for rate-sensitive sectors like real estate, banking, and automobiles.",
+      "action": "risk_alert",
+      "category": "policy"
+    },
+    {
+      "headline": "Govt to release Q2 GDP data today; growth pegged above 7 pc",
+      "source": "MorungExpress",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVGI3dXdlQVhNdG9feGFhQjRQTzNoVWs0VHRqV2xISTJ0cXdJWHRKdkxCMHlmMVNpXzkzb1J0aVhMdkwtU0I2TXpLWW5JY0FQRng3VEdibk9zd2w4bUwyb2ZNX0RVdV9KeDZ0T0FCMDN1VzVqZG9ubHJDd1R5TnVRbGlBdUItazVIYVVXdXdCbTZ3UQ?oc=5",
+      "affected_assets": [
+        "Nifty 50",
+        "Sensex",
+        "INR"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "Strong macroeconomic resilience indicated by GDP growth exceeding 7% provides a solid fundamental backdrop for Indian equities. Robust economic momentum reinforces positive corporate earnings expectations and bolsters foreign investor confidence.",
+      "action": "buy_opportunity",
+      "category": "macro"
+    },
+    {
+      "headline": "Gold price approaches $3,700 in commodity markets",
+      "source": "Apa.az",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHFvdlpTSFh6N2YyS3ZMRXlKc2FwRWtyTXNvaG42c0g4dzNxbWN4OTZKZW1kYWRCSnhoVGRQUzdURWwxMWFEVDFBZWZvZHZiMXdkdGIzT1phQTdDSFM4R0FWUVlTc2pEVm9VS2F5SXdXQ1dqakVwLTFLQlN3SEprakdsenVCdVRHbUFVLUhObk10V3B2SUNv?oc=5",
+      "affected_assets": [
+        "Gold",
+        "Titan Company",
+        "Gold ETFs"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "Gold rallying towards historic highs reflects sustained demand driven by global economic uncertainties and central bank buying. While high prices benefit precious metal holders and miners, they may temporarily weigh on retail domestic jewelry demand due to higher input costs.",
+      "action": "watch",
+      "category": "commodity"
+    },
+    {
+      "headline": "Oil Price Today (November 30): Brent crude below $95, heads for first monthly loss since June",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPdEYtOVRrQWtfVklxSmt2enhscU0zZFljYmMzZ1p5cVFLSlhSblk3ZDZGQUVFTUdPMWI3Ynhkd2ZkeDFtcE1BYVppWDVTNnNUVDdvOWtWSjZKbVEtVFhubXBOcjdEYnMtZVVFWTJjSHA3d1FMRXc0T3djeTc2SGNzU2JTaS0tVVNnTlNmWkdGNTJ1cC1TTm85MlNUcE9zTGIycm9lTlFzc0tYbEk3eHdjYXRxQWZJbHVhOFpzWFJITEFjZmdfTkhsOHNkUWNneHdBQ1JHaVR0VDFzeFUtMGhNd0puODNQdVdqT2NwVE92ZzlfREhoZy0tRm5Iby0zMXJnd0ZyVU9CakdlUG5hbUkzeEdIZl9xVlRsMU9XWNIBogJBVV95cUxQVlMyUDByUDJZajR4VlFEMDlNb0d4OHpTLTU1TFdJUjV0RE1hcFNLcFdaY0FKRm5yUnRqbFhmMFY5bkw1TENrVzN4aE9kdTlZa3U3NDBoaUpRNEc0SG9wZ2FsQk9QOUNVTHJpcHN2QmJ1QjBsOExZc0MySWs2X1BKMTJkRmJ6aE1FeEVCdGhya2paWnYwY0ZDenFHZTh0Sk4xbzBJcW42Y1k2dkVVcnlnM0pGaExDMGJyaGE5QXlrMDh2Nk5QQWpLYjlIZ1IydktRV3hPWHZTYzY3OW9Ha09kRDFvV3pWX0VrNkxsdS03c2o3SnVrTEI0cm9HMjkzSmlfb0xrRzRveTVONXJiTktqdXRpZnpIWlV6UW1PZ3hRbXl0QQ?oc=5",
+      "affected_assets": [
+        "Brent Crude",
+        "BPCL",
+        "Asian Paints"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "Declining crude oil prices reduce India's import bill and lessen inflationary pressures. Lower raw material expenditures enhance operating margins for downstream industries, including oil marketing, paints, and specialty chemicals.",
+      "action": "buy_opportunity",
+      "category": "commodity"
+    },
+    {
+      "headline": "Wall Street moves to 23-hour trading from December 6. All you need to know",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-moves-to-23-hour-trading-from-december-6-all-you-need-to-know/slideshow/136288094.cms",
+      "affected_assets": [
+        "US Equities",
+        "Nifty 50"
+      ],
+      "asset_type": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.75,
+      "reasoning": "The extension of US stock exchanges to 23-hour trading facilitates continuous global liquidity and immediate price reaction to overnight geopolitical and economic events. While improving price efficiency, it may lead to higher intra-day volatility across international capital markets.",
+      "action": "watch",
+      "category": "policy"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}
