@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T22:36:36+05:30",
+  "market_pulse": {
+    "bullish": 3,
+    "bearish": 2,
+    "neutral": 0
+  },
+  "insights": [
+    {
+      "headline": "Tata Sons IPO plans, listing approval impact: Big jump! Tata Investment, Tata Chemicals surge up to 13%",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPM2lSUkEzNEMwa3R6c3o1Q1lKcEhqV2g4ZDJIYWJFVG80UnNkX2FVT2lBV1VoQzkxUHVMY0JpdlpqRHM1M2U0OHhlMkVnOG9HNmdkOGZubml2N2ZaYVJJd0oyYS1oamtENUc1MTVjZkpxTHpZWG5yWlBIemw3NEs1S3c4R0s3dEVaMG1ES2ZscXJ4QWE0REptOHlDaEtmTkkwenQ5cnpqM19HLTc0ODljc3dzOEVPOE05X0lpVlktU3BsV3BaX1R1RGlGVmNjUkotZk02WFotUkZqRUlzTGJjWExHaGVENm9LWnlBaUpxX084aHFONmhCUnhxTVFpazhlWS15VU9LdzdCVHViNVHSAZMCQVVfeXFMTXUwSkNBamlTV1RJTmR5WFNhSWpienNqLVFydTNHT3Rpbm9XTnppZGIxaXR4R0J4WXdOMWxJLTVzSjRMeWhpd1VQaUZlb25BUkxleE5GbVRsS0FPSTV3bXJaaVFyUE5kTUhmODE5cU9PX0J0M2FaMDFQV1pYb1NyT0FRWjhFalFtVndvMU1WbE1DNWxaZkdYYWgyX3BoWkM0U3RBM0IzRmpCMXJISDEyVDllNThScGl1YndzVXZTcjh1cUo5WFA5b1A0ellxOHB6RVRGeW55Vk9WR3BNYjhPREVsOFJ2S2VJXzFfdWlQVU16a0hVVGo0am5mTDNKNHNKRkFmdFNNNk9LeVRBWDc4Sm9waE0?oc=5",
+      "affected_assets": [
+        "Tata Investment Corporation",
+        "Tata Chemicals",
+        "Tata Sons"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.9,
+      "reasoning": "The potential listing of Tata Sons to comply with RBI regulations unlocks massive holding-company value, causing significant rallies across Tata group stocks like Tata Investment and Tata Chemicals. This creates positive market sentiment and valuation re-ratings for the conglomerate.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "MCX Gold prices fall Rs 1,100/10 gram; silver dips Rs 1,700/kg after 3-day rally as Fed rate hike bets loo",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPR2tqNFltMU96SGhqUlUteUtZRlZiS2xFYUg1Si15MThROVRRek1RSGl0V1ppUUtKanR3aFBfUDhvRXlQTFdnTG80eFFJNFFtSzJRRGY4czNja2J4X0M5dVAzQzFCNEYtb09FYnphRUZhcmhubkR1R18zYzhkeHpyZ2FyaURQUkNMM2dqaFg5R19WSGxHMURoR09HTkFSaTQ3bzdFN3BCaGFsSGdjZGd6MEd6QXB3ckM2Zmw4bTBpS3l5bmphMWg2M2E1U19tRmc2Zkp2ZjJXNkRvd0ZfMElRR1JCX2UxR3JGNWdxMzdkaVVRSXROLVlDSk12N0gtamJ2UFkwWjRxWGhfcHNBZHBnbnFIN2xhMHlFempHemVZT3VfZ9IBpwJBVV95cUxOU3pOdkUtSWU0UlQ2aWdjMHYyYUVNWE9sU0FoaXhMcWxmQWw5MktSQWlqNzBTM0hTOC1SQVdPNi1xUl83VU1QUzJuQUk5VWNvbkdSMTV4VHdvWllsN2d3WTg4K1Uwem1weWFwZHZtWEJnWnpHVlZETHY3Ml84elZ2SDFIYkxTQkx4Y1dIeHFDWmlKdFQ0U0ZTTVFwb0R1Qm1UZWNrZ2dqRFk1ejFlSy11SGYwbWhmbnVQWDJNR2RfRUZWUXdtUF82Vk9VRUdnQU5qdWtBa241RVlHZTBsVEdDS3FrYm5TMVFfaVJOZ2VBRXRfQzRqbTlGMFh5QW1yQVQ2X0Exc0ZHQkczVE5rczBXcmgtU255bkliTTRqQlFtdjVKQ1pWWEJv?oc=5",
+      "affected_assets": [
+        "Gold",
+        "Silver"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bearish",
+      "confidence": 0.85,
+      "reasoning": "Rising bets on Federal Reserve rate hikes strengthen the US dollar, reducing the appeal of non-yielding bullion. This has triggered a sharp correction in domestic MCX gold and silver prices following a multi-day rally.",
+      "action": "risk_alert",
+      "category": "commodity"
+    },
+    {
+      "headline": "India's GDP grows 7.9% in Q2 FY27, nominal GDP expands 12.5%",
+      "source": "ET Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUFhLVUd1VzdoRmxaelJpS3VxRGJ0cHJJMVBJdDl3OGQ2VTlTNC0xbFZ5V1A2Z3hPMkRFSVdGb29ieng1UzFOS3RRUXc5QUFueGlBMlNNanJNSjJCaEhVOVYtUG9POEJrVTdTQlRpRVFaYzR1WlpLN1R0dHd1X1Fxb3M0NWdfWGdWNGpSOHo4VUtCZ1BCT3NoRGV5OTZSeFBPQWNKU0Q4WTFaZEh4V3k3SEd3NW5ERXJoaUowT3RVWXpGWnZCaUZRVlpfRdIB0AFBVV95cUxOeUlBLXVtekFTNkFzbHFRWEJCci1YZV9nTE42b1hUNmdpNHNfUkpvWVlDWjZNZ2VVOC0xbGZ3WUFQeEN2aHdkOFI0VFJmNk9yTllYOUppbmlqVkh2V1VjZjBrREotLXVrS2N1ZHpRVjlDbTFUWjVRWm1Bd2oxZmVxQ2RPTTMybGg3TkVSTEE3Z0dzaVVGTXhUeUcyLW5CVU1BUThjdjZQSXc0ZEUwOEdNUGZMMG9BVEgxdjROT19MU1ZFME1PMHhJZ1VMSmREZU91?oc=5",
+      "affected_assets": [
+        "Nifty 50",
+        "Indian Equities"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.88,
+      "reasoning": "Strong real GDP growth of 7.9% demonstrates robust underlying economic momentum in India. This fundamental strength acts as a long-term bullish catalyst for domestic cyclical sectors and overall corporate earnings.",
+      "action": "buy_opportunity",
+      "category": "macro"
+    },
+    {
+      "headline": "Sensex Falls 538 Points; Nifty Slips 257 Amid RBI Caution",
+      "source": "HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGYwMUpVRGxMdmFwVmtINTU3aklHc3RZUGI4M2VpRzY0Z1QxdG9NNWZjeEhuVWZBY0k3VjB6TDYyUWFrc0d4eGkxaXJHYUtESGUxQ3pPZnBGYXNHR3pOT1drU21USS1sR3pldVI2dDRieHc3RVU4dFZ6M0locFhVakxaSWJwa0x6RFMxSDNDam11VWNhNjlrMFVUbk5wa29YSzVOa19paVc0V3YxTXVtOXJXb0pHa1hBeGc?oc=5",
+      "affected_assets": [
+        "Sensex",
+        "Nifty 50",
+        "Indian Banking Stocks"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "Caution from the Reserve Bank of India regarding monetary policy tightening has spooked investors, leading to broad-based profit booking and a sharp intraday sell-off in benchmark indices.",
+      "action": "watch",
+      "category": "policy"
+    },
+    {
+      "headline": "Bloom Energy shares soar 18% after SpaceX AI data centre deal",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR29FWHpWdE5oUVg5cWJqOHdDTHp2Vzd0VEpSUDdwdkVrRVR4eERXRGtQeEdwUnNhdEdzY3ZkUjU2OGdFTHNqWGxOT1p4eHlVdmF0SmFqN2JXT3g0dlNxbkRiRW92Z3V2Yk93YmhqSHRXTWdFNEtFc0d0QVFZOWt6aW53MmVYTFpUa211NktKNGZ5VzV6TVdYcTR2QXV1QkNDd1l0U25hWFNwZ1NwbE9O?oc=5",
+      "affected_assets": [
+        "Bloom Energy",
+        "Energy Infrastructure Stocks"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.82,
+      "reasoning": "SpaceX partnering with Bloom Energy to supply massive fuel-cell capacity for an AI data center highlights surging power demands for artificial intelligence infrastructure, driving speculative and fundamental buying in energy tech.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}
