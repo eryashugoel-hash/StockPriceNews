@@ -1,30 +1,16 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T03:58:34+05:30",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:20:59+05:30",
   "market_pulse": {
-    "bullish": 4,
-    "bearish": 0,
+    "bullish": 3,
+    "bearish": 1,
     "neutral": 1
   },
   "insights": [
     {
-      "headline": "RIL Share Price Recovers From October Low as Reliance Promoters Buy 87.17 Lakh Shares Worth ₹1,200 Crore",
-      "source": "Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWFE2YTNKbFBHdDJEV2lWV1kyc1BxVGNPTFJvT2hEZmlLUzNhR1F6Q3FudmJrT0pCRXp1clpQQVVibDVCQVJKeDBjUWktRjdESWJxTnF1MHEzUnl6alZBX25EeTJ4UzhEYmt1Y2VUTlRxeUozd2RvT0lmQjduT1haSGZqRmdKWmdIV0hYSVFxemhHT3JyZ0xSU2JFMVNwWW9UQjg0TGpZUVN6bTgtd2w3SDRUZWpFa1FYVjRHZ3FqTU53c3cwWnVMblJYejd4SFBJVzNfQjlOQQ?oc=5",
-      "affected_assets": [
-        "Reliance Industries"
-      ],
-      "asset_type": "stock",
-      "sentiment": "bullish",
-      "confidence": 0.9,
-      "reasoning": "Promoter buying of Rs 1,200 crore signals strong insider confidence in the company valuation and long-term prospects. This significant capital injection typically acts as a floor for the stock price and boosts investor sentiment.",
-      "action": "buy_opportunity",
-      "category": "stock_specific"
-    },
-    {
-      "headline": "India retains fastest-growing major economy status with 7.9% GDP growth in Q2 of FY 2026-27",
-      "source": "News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlEtTE1iTDNsRE9EYVZ3RVI3VlhqSXpZSVh2dU5ZbDJEVEhDX2JhdnJadTdlRWprbTI0bUVibmVmRVFTNVVvcFdkSjVGN1BtUW1aV2kxZVNaMkRYT256NmlqMWZ1RWROV0VaeTZYMFp3Mi1fNzBsekFIbWJSdm1La2cwbEVZNTNXSzVGRnlwMm5qaXpFcFYzaVF3QVRZcGRycHQ3QkZpTjUzdU4zRTRyamNLbU1ndGM?oc=5",
+      "headline": "India’s 7.9% GDP growth in Q2 FY 2026",
+      "source": "Akashvani News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGZYSmNfWlZJZ29xWEpUWTMtMWNkZ2VyUGdvRDF4VGpFcDJnRDBKVnVwSEl6Z3IzWDNOc2FpJnlZYkZfVUsybS1zOGFrTzIzRFk5UnBTY21neERmZV9SbjhsWmtManJKaUVSZzY1azZXTHRpaVF1Ql9ndDBCT1RnVklLd0lhTEl2VzBKLV9rTU9DNEtwUzV2cmZDZDZJd3hLQ0lJMGxVNTkzMHo1TWhEUGozbnZZQmlhOWhlbzdabkE3RFc5YTlTOHFnUF9UUXF2Y1JmTA?oc=5",
       "affected_assets": [
         "Nifty 50",
         "BSE Sensex",
@@ -32,57 +18,71 @@
       ],
       "asset_type": "macro",
       "sentiment": "bullish",
-      "confidence": 0.85,
-      "reasoning": "Robust 7.9% GDP growth reinforces India strong macroeconomic fundamentals relative to global peers. Strong domestic growth provides broad fundamental support for Indian corporate earnings and equity markets.",
-      "action": "watch",
+      "confidence": 0.9,
+      "reasoning": "Strong economic expansion of 7.9% demonstrates robust macroeconomic fundamentals and resilient domestic demand. This provides a solid valuation floor for broad Indian market indices and boosts investor confidence.",
+      "action": "buy_opportunity",
       "category": "macro"
     },
     {
-      "headline": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms",
+      "headline": "Gold price exceeds $3,700 on commodity markets",
+      "source": "Apa.az",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNy1xSXp4RDRJMFhJeWY2b0xOU3FJVlcwMXFZWnJVRF9jSlhPaVZVdTNQWXpMbVpqRDh6TGlxRGtFU1hFOFlzVGNFaDFmNUFyZXk3TmdtcDhRXzcwdHNhNDVLMGJtbHRMSl8tQnNFLU9vZThvUkxueFAwa3R1eWNMLTlHV1ZENHpfdWI1Yw?oc=5",
       "affected_assets": [
-        "UltraTech Cement",
-        "Larsen & Toubro",
-        "Infrastructure Stocks"
+        "Gold",
+        "MCX Gold"
       ],
-      "asset_type": "stock",
+      "asset_type": "commodity",
       "sentiment": "bullish",
       "confidence": 0.85,
-      "reasoning": "Government outlay of Rs 6,100 crore directly drives order books for EPC contractors and increases demand for construction materials like cement and steel. This capital expenditure supports growth momentum in urban infra sector stocks.",
-      "action": "buy_opportunity",
-      "category": "policy"
+      "reasoning": "Gold crossing the $3,700 mark highlights sustained global safe-haven demand and inflationary hedging across international markets. Higher spot prices directly uplift bullion valuations and related trading assets.",
+      "action": "watch",
+      "category": "commodity"
     },
     {
-      "headline": "RBI Monetary Policy Meeting Begins Today: Check Repo Rate Decision Date, Time and Rate Hike Expectations",
+      "headline": "TCS Share Price Falls Again as IT Stocks Face Selling Pressure",
       "source": "Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdFJ1ZTluajNEdi12czJ1dFlQa1JHYWk2aHlUa3ViampiaTBRLXFYczJCd0l5M2V0UnBvU193ekRrSFRjX09yR1FIaVpCYXpZckw0UUgxNERQQUtHcVdIRnZTSUFEWERZV1IyOGxUNUVqOWIyQWtxcmJuZVM2S19kT0JkMmF5VGFIRDFidms5VDB1bU1tMW5pUVFldWptZWdjOFhUZWpybF9vaElKZ0NnaFk3eFctV3dvRGRmSWVOXzA5YkxJZUc2U2JwUUlETHBNdmRORXBn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxBNi1OeldvWkxtWmxWRHpQM2QxSnVGMnJGdDZISWdTSkEyY3A4SFNVbkVaWTNTNy1ZVFRCa1d2OGxIeDlZTVhoa0xpdUt2NWZnTDlkMFo4TG5NR1NhSzVpM3h1ZGtmeUx4cEc1VXprUnVES09UVG9mNGx3cVJpWWpmM25URnJWWHNNekpnbnkyRFg4VFZLTVlvZmhhTTc0Zw?oc=5",
       "affected_assets": [
-        "Nifty Bank",
-        "State Bank of India",
-        "HDFC Bank"
+        "TCS",
+        "Nifty IT"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "Persistent selling pressure on IT market leader TCS reflects ongoing client caution and macroeconomic headwinds in foreign tech spending. Continued weakness in large-cap IT stocks poses downside risks for benchmark indices.",
+      "action": "risk_alert",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Sensex, Nifty open higher ahead of RBI policy decision",
+      "source": "BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS2JOVmVwb2E4Ry1IWnRkQkNjVmhhcGo4Q2NqMkFWeEtrTm5kOW5mNTV5b1VDNFhiby1TRzc3YU1lQjJsbnFhSGd0RUphQ19tUV9CbjlmRXh0MWtJOW1xS2htRnh1WmwzczktTnZXWlN4dHFHdmt6bDRGQzlmZk9pWW93a3VSellKb0VQY0Q0MnRWeXdMS0xLczQyVDF4WHVHWHNtMUY4WnVnY2c1ZkVyWV8yNC1MdHRzY0HSAcABQVVfeXFMTVZrWkFsZkxxR3FaNlVndGdUd2ZNNkRZQnUyVWhQdFAxTVZ3SEVLZWJpanNJWmVZS0R3ZDItckx2TnZ0Wko4LVlVRy13b2puX3BIOVo3MXhkWWdRV0EyWHlhZkxuLUxwT3VTYi1iN0NfeE9LOWpPYjNtWnhMNXNQLW9JaHlkT1N1Q2NhYWR6Q0I1QVVpYk5tc3BOTnpuNmpWR1BfMzVyckE4ZFliN2VSOWJDbHM2Q0MzeVU0YWh3ODNf?oc=5",
+      "affected_assets": [
+        "Nifty 50",
+        "Bank Nifty",
+        "Indian Government Bonds"
       ],
       "asset_type": "macro",
       "sentiment": "neutral",
-      "confidence": 0.8,
-      "reasoning": "The commencement of the RBI MPC meeting creates near-term rate uncertainty across rate-sensitive sectors like banking and realty. Investors are closely monitoring rate direction and policy stance for domestic liquidity impact.",
+      "confidence": 0.82,
+      "reasoning": "Markets remain cautious yet constructive ahead of the Reserve Bank of India's policy outcome. The central bank's rate decision and inflation outlook will dictate short-term momentum for rate-sensitive banking and equity sectors.",
       "action": "watch",
       "category": "policy"
     },
     {
-      "headline": "Traders build $40 million options bet on Fed rate cuts by 2028",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVXB5enkya3NhYmhFTWdnSkktU1FrcGpmazVZanUwSkJfNm1LZUF3Q3dPWl9BMXZKRnRGS3d6dGdCT1dwTjAzSTgzRHJKbmJYSXoxRnlITVhGYzNBMkE0NHEyMWVxWUNLaG10TGsyVHV0SXl3cmtYbllLbDQ4VVgycmnsaVlEUkdMTTY5SENCM21qbXU0d0U4YXlSSWtzUjc2Q3JTdE5vTVM0ZHJkSnFHZk5ETldxTzNoLWc1cUVRN3hlOFZzdlV0TWowREU5aDhZN0w2WU81X3VCbDFMcWpCcU9ULXRSd9IB6wFBVV95cUxNWmNwb1JtYU5vWm1QbHBKdFl3UEE4c0NaazNfNTd4UzZYeEdKWTIyT3dJZC03NFNwRHlLTTZjZ0lMazNSbmNHVGVWS3FVWkt2YzN2UTJuN2JYMmxTcVR2NW5SSGI3ZFE5dldNTmswOFduWS1oQUNKaWFJVWVFdnV6SXFNb0NYTmVJMmRQejFUWjlScV9sQXlNSVdRakxJRDNEWWk2ek02OTFSTTdXS1FnS0s2Xzkyb2xaRC1URG14NEozY2NQRGY2QllzXzFaZXAyVjFuNExNTXdWRThFYVFwdWU2N1lzeTI0X2RF?oc=5",
+      "headline": "US stock market to trade 23 hours a day from December 6: Will longer trading hours benefit Indian investors? Key details",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-to-trade-23-hours-a-day-from-december-6-will-longer-trading-hours-benefit-indian-investors-key-details-11796302990802.html",
       "affected_assets": [
-        "Gold",
-        "Emerging Market Equities"
+        "US Equities",
+        "Indian Retail Investors"
       ],
       "asset_type": "macro",
       "sentiment": "bullish",
       "confidence": 0.75,
-      "reasoning": "Aggressive long-term options positioning reflects market expectations for lower US interest rates over time. Prolonged rate cuts reduce US dollar yields, which historically boosts flows into emerging markets and non-yielding assets like Gold.",
+      "reasoning": "The expansion to near 24-hour trading on key US exchanges significantly enhances global liquidity and operational accessibility. Indian retail and institutional investors gain extended flexibility to adjust US equity exposures during local business hours.",
       "action": "watch",
-      "category": "macro"
+      "category": "policy"
     }
   ],
   "tweets": [],

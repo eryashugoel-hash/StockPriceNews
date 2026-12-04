@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:20:59+05:30",
+  "market_pulse": {
+    "bullish": 3,
+    "bearish": 1,
+    "neutral": 1
+  },
+  "insights": [
+    {
+      "headline": "India’s 7.9% GDP growth in Q2 FY 2026",
+      "source": "Akashvani News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGZYSmNfWlZJZ29xWEpUWTMtMWNkZ2VyUGdvRDF4VGpFcDJnRDBKVnVwSEl6Z3IzWDNOc2FpJnlZYkZfVUsybS1zOGFrTzIzRFk5UnBTY21neERmZV9SbjhsWmtManJKaUVSZzY1azZXTHRpaVF1Ql9ndDBCT1RnVklLd0lhTEl2VzBKLV9rTU9DNEtwUzV2cmZDZDZJd3hLQ0lJMGxVNTkzMHo1TWhEUGozbnZZQmlhOWhlbzdabkE3RFc5YTlTOHFnUF9UUXF2Y1JmTA?oc=5",
+      "affected_assets": [
+        "Nifty 50",
+        "BSE Sensex",
+        "Indian Equities"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.9,
+      "reasoning": "Strong economic expansion of 7.9% demonstrates robust macroeconomic fundamentals and resilient domestic demand. This provides a solid valuation floor for broad Indian market indices and boosts investor confidence.",
+      "action": "buy_opportunity",
+      "category": "macro"
+    },
+    {
+      "headline": "Gold price exceeds $3,700 on commodity markets",
+      "source": "Apa.az",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNy1xSXp4RDRJMFhJeWY2b0xOU3FJVlcwMXFZWnJVRF9jSlhPaVZVdTNQWXpMbVpqRDh6TGlxRGtFU1hFOFlzVGNFaDFmNUFyZXk3TmdtcDhRXzcwdHNhNDVLMGJtbHRMSl8tQnNFLU9vZThvUkxueFAwa3R1eWNMLTlHV1ZENHpfdWI1Yw?oc=5",
+      "affected_assets": [
+        "Gold",
+        "MCX Gold"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "Gold crossing the $3,700 mark highlights sustained global safe-haven demand and inflationary hedging across international markets. Higher spot prices directly uplift bullion valuations and related trading assets.",
+      "action": "watch",
+      "category": "commodity"
+    },
+    {
+      "headline": "TCS Share Price Falls Again as IT Stocks Face Selling Pressure",
+      "source": "Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxBNi1OeldvWkxtWmxWRHpQM2QxSnVGMnJGdDZISWdTSkEyY3A4SFNVbkVaWTNTNy1ZVFRCa1d2OGxIeDlZTVhoa0xpdUt2NWZnTDlkMFo4TG5NR1NhSzVpM3h1ZGtmeUx4cEc1VXprUnVES09UVG9mNGx3cVJpWWpmM25URnJWWHNNekpnbnkyRFg4VFZLTVlvZmhhTTc0Zw?oc=5",
+      "affected_assets": [
+        "TCS",
+        "Nifty IT"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "Persistent selling pressure on IT market leader TCS reflects ongoing client caution and macroeconomic headwinds in foreign tech spending. Continued weakness in large-cap IT stocks poses downside risks for benchmark indices.",
+      "action": "risk_alert",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Sensex, Nifty open higher ahead of RBI policy decision",
+      "source": "BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS2JOVmVwb2E4Ry1IWnRkQkNjVmhhcGo4Q2NqMkFWeEtrTm5kOW5mNTV5b1VDNFhiby1TRzc3YU1lQjJsbnFhSGd0RUphQ19tUV9CbjlmRXh0MWtJOW1xS2htRnh1WmwzczktTnZXWlN4dHFHdmt6bDRGQzlmZk9pWW93a3VSellKb0VQY0Q0MnRWeXdMS0xLczQyVDF4WHVHWHNtMUY4WnVnY2c1ZkVyWV8yNC1MdHRzY0HSAcABQVVfeXFMTVZrWkFsZkxxR3FaNlVndGdUd2ZNNkRZQnUyVWhQdFAxTVZ3SEVLZWJpanNJWmVZS0R3ZDItckx2TnZ0Wko4LVlVRy13b2puX3BIOVo3MXhkWWdRV0EyWHlhZkxuLUxwT3VTYi1iN0NfeE9LOWpPYjNtWnhMNXNQLW9JaHlkT1N1Q2NhYWR6Q0I1QVVpYk5tc3BOTnpuNmpWR1BfMzVyckE4ZFliN2VSOWJDbHM2Q0MzeVU0YWh3ODNf?oc=5",
+      "affected_assets": [
+        "Nifty 50",
+        "Bank Nifty",
+        "Indian Government Bonds"
+      ],
+      "asset_type": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.82,
+      "reasoning": "Markets remain cautious yet constructive ahead of the Reserve Bank of India's policy outcome. The central bank's rate decision and inflation outlook will dictate short-term momentum for rate-sensitive banking and equity sectors.",
+      "action": "watch",
+      "category": "policy"
+    },
+    {
+      "headline": "US stock market to trade 23 hours a day from December 6: Will longer trading hours benefit Indian investors? Key details",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-to-trade-23-hours-a-day-from-december-6-will-longer-trading-hours-benefit-indian-investors-key-details-11796302990802.html",
+      "affected_assets": [
+        "US Equities",
+        "Indian Retail Investors"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.75,
+      "reasoning": "The expansion to near 24-hour trading on key US exchanges significantly enhances global liquidity and operational accessibility. Indian retail and institutional investors gain extended flexibility to adjust US equity exposures during local business hours.",
+      "action": "watch",
+      "category": "policy"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}
