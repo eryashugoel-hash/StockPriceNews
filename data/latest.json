@@ -1,88 +1,89 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T07:20:59+05:30",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T14:21:30+05:30",
   "market_pulse": {
-    "bullish": 3,
-    "bearish": 1,
+    "bullish": 1,
+    "bearish": 3,
     "neutral": 1
   },
   "insights": [
     {
-      "headline": "India’s 7.9% GDP growth in Q2 FY 2026",
-      "source": "Akashvani News",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGZYSmNfWlZJZ29xWEpUWTMtMWNkZ2VyUGdvRDF4VGpFcDJnRDBKVnVwSEl6Z3IzWDNOc2FpJnlZYkZfVUsybS1zOGFrTzIzRFk5UnBTY21neERmZV9SbjhsWmtManJKaUVSZzY1azZXTHRpaVF1Ql9ndDBCT1RnVklLd0lhTEl2VzBKLV9rTU9DNEtwUzV2cmZDZDZJd3hLQ0lJMGxVNTkzMHo1TWhEUGozbnZZQmlhOWhlbzdabkE3RFc5YTlTOHFnUF9UUXF2Y1JmTA?oc=5",
-      "affected_assets": [
-        "Nifty 50",
-        "BSE Sensex",
-        "Indian Equities"
-      ],
-      "asset_type": "macro",
-      "sentiment": "bullish",
-      "confidence": 0.9,
-      "reasoning": "Strong economic expansion of 7.9% demonstrates robust macroeconomic fundamentals and resilient domestic demand. This provides a solid valuation floor for broad Indian market indices and boosts investor confidence.",
-      "action": "buy_opportunity",
-      "category": "macro"
-    },
-    {
-      "headline": "Gold price exceeds $3,700 on commodity markets",
-      "source": "Apa.az",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNy1xSXp4RDRJMFhJeWY2b0xOU3FJVlcwMXFZWnJVRF9jSlhPaVZVdTNQWXpMbVpqRDh6TGlxRGtFU1hFOFlzVGNFaDFmNUFyZXk3TmdtcDhRXzcwdHNhNDVLMGJtbHRMSl8tQnNFLU9vZThvUkxueFAwa3R1eWNMLTlHV1ZENHpfdWI1Yw?oc=5",
+      "headline": "Gold, silver rates today 4 Dec 2026: MCX gold falls ₹3500, silver crashes ₹9500 ahead of US Fed meeting; key levels",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-4-dec-2026-mcx-gold-falls-rs-3500-silver-crashes-rs-9000-ahead-of-us-fed-meeting-key-levels-11796376553816.html",
       "affected_assets": [
         "Gold",
-        "MCX Gold"
+        "Silver",
+        "MCX Gold Futures",
+        "MCX Silver Futures"
       ],
       "asset_type": "commodity",
-      "sentiment": "bullish",
+      "sentiment": "bearish",
       "confidence": 0.85,
-      "reasoning": "Gold crossing the $3,700 mark highlights sustained global safe-haven demand and inflationary hedging across international markets. Higher spot prices directly uplift bullion valuations and related trading assets.",
-      "action": "watch",
+      "reasoning": "Precious metals are experiencing heavy liquidation ahead of the US Federal Reserve's rate decision amid shifting rate-path expectations. The sharp fall highlights risk-off trimming and margin-driven unwinding across bullion contracts. Sustained elevated yields will likely keep short-term upside capped for non-yielding assets.",
+      "action": "risk_alert",
       "category": "commodity"
     },
     {
-      "headline": "TCS Share Price Falls Again as IT Stocks Face Selling Pressure",
-      "source": "Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxBNi1OeldvWkxtWmxWRHpQM2QxSnVGMnJGdDZISWdTSkEyY3A4SFNVbkVaWTNTNy1ZVFRCa1d2OGxIeDlZTVhoa0xpdUt2NWZnTDlkMFo4TG5NR1NhSzVpM3h1ZGtmeUx4cEc1VXprUnVES09UVG9mNGx3cVJpWWpmM25URnJWWHNNekpnbnkyRFg4VFZLTVlvZmhhTTc0Zw?oc=5",
+      "headline": "India bonds steady, shrug off outsized RBI rate hike",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-shrug-off-outsized-rbi-rate-hike/articleshow/136454823.cms",
       "affected_assets": [
-        "TCS",
-        "Nifty IT"
-      ],
-      "asset_type": "stock",
-      "sentiment": "bearish",
-      "confidence": 0.8,
-      "reasoning": "Persistent selling pressure on IT market leader TCS reflects ongoing client caution and macroeconomic headwinds in foreign tech spending. Continued weakness in large-cap IT stocks poses downside risks for benchmark indices.",
-      "action": "risk_alert",
-      "category": "stock_specific"
-    },
-    {
-      "headline": "Sensex, Nifty open higher ahead of RBI policy decision",
-      "source": "BusinessLine",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS2JOVmVwb2E4Ry1IWnRkQkNjVmhhcGo4Q2NqMkFWeEtrTm5kOW5mNTV5b1VDNFhiby1TRzc3YU1lQjJsbnFhSGd0RUphQ19tUV9CbjlmRXh0MWtJOW1xS2htRnh1WmwzczktTnZXWlN4dHFHdmt6bDRGQzlmZk9pWW93a3VSellKb0VQY0Q0MnRWeXdMS0xLczQyVDF4WHVHWHNtMUY4WnVnY2c1ZkVyWV8yNC1MdHRzY0HSAcABQVVfeXFMTVZrWkFsZkxxR3FaNlVndGdUd2ZNNkRZQnUyVWhQdFAxTVZ3SEVLZWJpanNJWmVZS0R3ZDItckx2TnZ0Wko4LVlVRy13b2puX3BIOVo3MXhkWWdRV0EyWHlhZkxuLUxwT3VTYi1iN0NfeE9LOWpPYjNtWnhMNXNQLW9JaHlkT1N1Q2NhYWR6Q0I1QVVpYk5tc3BOTnpuNmpWR1BfMzVyckE4ZFliN2VSOWJDbHM2Q0MzeVU0YWh3ODNf?oc=5",
-      "affected_assets": [
-        "Nifty 50",
-        "Bank Nifty",
-        "Indian Government Bonds"
+        "Indian Sovereign Bonds",
+        "Banking Stocks",
+        "Nifty Bank"
       ],
       "asset_type": "macro",
       "sentiment": "neutral",
-      "confidence": 0.82,
-      "reasoning": "Markets remain cautious yet constructive ahead of the Reserve Bank of India's policy outcome. The central bank's rate decision and inflation outlook will dictate short-term momentum for rate-sensitive banking and equity sectors.",
+      "confidence": 0.8,
+      "reasoning": "The 50 basis-point rate hike by the RBI indicates persistent inflationary pressures or external currency headwinds, tightening liquidity in the domestic system. However, the resilient performance in sovereign bonds suggests the hike was largely priced in by institutions. Banks may witness margin rebalancing as lending rates increase alongside funding costs.",
       "action": "watch",
       "category": "policy"
     },
     {
-      "headline": "US stock market to trade 23 hours a day from December 6: Will longer trading hours benefit Indian investors? Key details",
-      "source": "LiveMint",
-      "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-to-trade-23-hours-a-day-from-december-6-will-longer-trading-hours-benefit-indian-investors-key-details-11796302990802.html",
+      "headline": "Fed rate hike seen next week, with two on tap in 2027",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
       "affected_assets": [
+        "Nifty 50",
         "US Equities",
-        "Indian Retail Investors"
+        "Emerging Market Currencies"
       ],
       "asset_type": "macro",
-      "sentiment": "bullish",
+      "sentiment": "bearish",
       "confidence": 0.75,
-      "reasoning": "The expansion to near 24-hour trading on key US exchanges significantly enhances global liquidity and operational accessibility. Indian retail and institutional investors gain extended flexibility to adjust US equity exposures during local business hours.",
+      "reasoning": "Projections of near-term rate hikes by the US Fed maintain upward pressure on the US Dollar and US Treasury yields. Tighter global financial conditions typically drive foreign institutional outflows from emerging markets like India. Equity valuations, particularly in growth and rate-sensitive segments, face compression under extended monetary tightness.",
+      "action": "risk_alert",
+      "category": "macro"
+    },
+    {
+      "headline": "IREDA board approves Rs 2,994 cr fundraise via QIP",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms",
+      "affected_assets": [
+        "IREDA"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "The approved capital raise of up to Rs 2,994 crore will substantially strengthen IREDA's Tier-1 capital adequacy and borrowing capacity to fund green energy expansion. While the QIP creates a slight near-term equity dilution of up to 3.76%, the growth capital supports long-term loan book expansion. Strong institutional interest in renewable financing positions this as a net positive structurally.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Punjab National Bank Revises RLLR To 8.85% From 8.35% After RBI Rate Decision",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/business/punjab-national-bank-revises-rllr-to-8-85-from-8-35-after-rbi-rate-decision-12421093#publisher=newsstand",
+      "affected_assets": [
+        "Punjab National Bank",
+        "Public Sector Banks"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.75,
+      "reasoning": "Immediate transmission of the 50 bps RBI hike into the Repo-Linked Lending Rate will increase borrower EMI burdens across retail and MSME loans. While asset yields will adjust upward quickly, this increases the risk of credit growth deceleration and higher slippages over coming quarters. Deposit re-pricing will also soon catch up, limiting extended net interest margin benefits.",
       "action": "watch",
-      "category": "policy"
+      "category": "stock_specific"
     }
   ],
   "tweets": [],
