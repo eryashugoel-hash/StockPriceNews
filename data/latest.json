@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T14:21:30+05:30",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T14:07:02+05:30",
   "market_pulse": {
     "bullish": 1,
     "bearish": 3,
@@ -8,82 +8,87 @@
   },
   "insights": [
     {
-      "headline": "Gold, silver rates today 4 Dec 2026: MCX gold falls ₹3500, silver crashes ₹9500 ahead of US Fed meeting; key levels",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-4-dec-2026-mcx-gold-falls-rs-3500-silver-crashes-rs-9000-ahead-of-us-fed-meeting-key-levels-11796376553816.html",
+      "headline": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-11796461412812.html",
       "affected_assets": [
-        "Gold",
-        "Silver",
-        "MCX Gold Futures",
-        "MCX Silver Futures"
+        "Brent Crude",
+        "BPCL",
+        "IOCL",
+        "HPCL",
+        "Reliance Industries"
       ],
       "asset_type": "commodity",
       "sentiment": "bearish",
       "confidence": 0.85,
-      "reasoning": "Precious metals are experiencing heavy liquidation ahead of the US Federal Reserve's rate decision amid shifting rate-path expectations. The sharp fall highlights risk-off trimming and margin-driven unwinding across bullion contracts. Sustained elevated yields will likely keep short-term upside capped for non-yielding assets.",
-      "action": "risk_alert",
+      "reasoning": "Saudi Aramco reducing official selling prices indicates softening crude demand across Asian refining hubs. Lower feed costs improve gross refining margins and retail profitability for Indian oil marketing companies like BPCL and IOCL. However, prolonged price cuts signal broader economic slowdown concerns across Asian energy-importing nations.",
+      "action": "watch",
       "category": "commodity"
     },
     {
-      "headline": "India bonds steady, shrug off outsized RBI rate hike",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-shrug-off-outsized-rbi-rate-hike/articleshow/136454823.cms",
+      "headline": "Gold rallies $352 in eight days as Bitcoin tumbles towards $50,000: Can the precious metal hit $5,000 by 2027?",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/commodities/gold-rallies-352-in-eight-days-as-bitcoin-tumbles-towards-50-000-can-the-precious-metal-hit-5-000-by-2027-11796468369922.html",
       "affected_assets": [
-        "Indian Sovereign Bonds",
-        "Banking Stocks",
-        "Nifty Bank"
+        "Gold",
+        "Silver",
+        "Titan Company",
+        "Kalyan Jewellers"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "Persistent rotation from volatile digital assets into sovereign safe havens has catalyzed aggressive inflows into bullion. Sustained price increases expand inventory valuation gains for domestic jewelers, though soaring domestic prices may temporarily dampen retail jewelry volume demand. Central bank accumulation and geopolitical hedging continue to build a strong fundamental floor for precious metals.",
+      "action": "buy_opportunity",
+      "category": "commodity"
+    },
+    {
+      "headline": "Spicejet Q4 Results: Net loss at Rs 705 crore vs profit a year ago, revenue falls 6% YoY",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
+      "affected_assets": [
+        "SpiceJet",
+        "InterGlobe Aviation"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.9,
+      "reasoning": "SpiceJet's sharp reversal into substantial quarterly losses and contraction in operational revenues underscore ongoing balance sheet stress and aircraft groundings. Competitor IndiGo stands to capture further domestic capacity and market share as SpiceJet continues to consolidate routes to conserve cash. The deterioration in fundamentals exacerbates liquidity risks and makes external debt refinancing increasingly punitive.",
+      "action": "risk_alert",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "U.S. Economy Loses 6,000 Jobs. So, Why Did Unemployment Fall?",
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU0wzVlNwcHV2bXpYdTRjb3JwWlFnNzNLRWJDUi13MW1NdnlOZmhzMzNyMGZtWTNLS1JsTnZFUFA0UWpoTDRWb1BvN2JDcTFDOUFWaTd2a0xpZHFIX3U3THZXWnM2S09CM0VZdHJWNUI1Q0ExRkM1X3NTSGlZbkN0YVVuVWhTejBWTGRQUmlZSngzd2k4NHZCemd3NlBGeFZ2bm12b21JRTkzdXJ0cmRWXw?oc=5",
+      "affected_assets": [
+        "US Dollar Index",
+        "Nifty 50",
+        "TCS",
+        "Infosys"
       ],
       "asset_type": "macro",
       "sentiment": "neutral",
-      "confidence": 0.8,
-      "reasoning": "The 50 basis-point rate hike by the RBI indicates persistent inflationary pressures or external currency headwinds, tightening liquidity in the domestic system. However, the resilient performance in sovereign bonds suggests the hike was largely priced in by institutions. Banks may witness margin rebalancing as lending rates increase alongside funding costs.",
-      "action": "watch",
-      "category": "policy"
-    },
-    {
-      "headline": "Fed rate hike seen next week, with two on tap in 2027",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
-      "affected_assets": [
-        "Nifty 50",
-        "US Equities",
-        "Emerging Market Currencies"
-      ],
-      "asset_type": "macro",
-      "sentiment": "bearish",
       "confidence": 0.75,
-      "reasoning": "Projections of near-term rate hikes by the US Fed maintain upward pressure on the US Dollar and US Treasury yields. Tighter global financial conditions typically drive foreign institutional outflows from emerging markets like India. Equity valuations, particularly in growth and rate-sensitive segments, face compression under extended monetary tightness.",
-      "action": "risk_alert",
+      "reasoning": "A net loss in nonfarm payrolls accompanied by a statistical drop in unemployment points to declining labor participation rather than organic economic strength. A cooling US labor market curbs discretionary enterprise tech budgets, presenting headwind risks for Indian IT exporters reliant on North American corporate spending. Conversely, weak job prints may bolster prospects for eventual monetary easing, limiting downside valuation multiples.",
+      "action": "watch",
       "category": "macro"
     },
     {
-      "headline": "IREDA board approves Rs 2,994 cr fundraise via QIP",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms",
+      "headline": "US Federal Reserve expected to raise rates as inflation bites - Gulf News",
+      "source": "Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeklidXVhX2hxLWZBNkpOMjdGZlU5VjVzdU5xamJmalJIeWVJWTBSWmhXcGowcmhOeEZCSHBnck9GaDM3ajBfYmd1dUhVVVB2Z1doSnpUN0dNTUI1WFpibnJueFNNMW5RWURndWhoRldmajNyNmphMldEUXJTYWYwVnpFQlBydE84cDNHVl9sMW5oNXZBMzhXTkc0Y2hQU2k5TnZWNy14MGZFRnVQZnJsQnJ0RdIBxgFBVV95cUxOWUVROHBuRXhIcVFXMTZYOTV3a1c5dE9fcWdVQjBhUDNQMmVhbEF4ZGhKbGo2TG5ucVg0UWR1b1R0RV90MzJMRVlseXZHeGIxMFJnNjlaelkzdkg0X0ZmNFpsVWpFaFpSOXpuWDktbHpqUGctcTM0ZHFUMktMbVIzaDZPd0d5VkNObFNVUnVZb2pJWXU1c1FidjFad2thSGNheWlHb1dGRjdjSTZ1NGZMbUw4ckttVlFQWHE4OXAwRzZXNTcwSUE?oc=5",
       "affected_assets": [
-        "IREDA"
+        "Nifty 50",
+        "Bank Nifty",
+        "Emerging Market Equities"
       ],
-      "asset_type": "stock",
-      "sentiment": "bullish",
-      "confidence": 0.8,
-      "reasoning": "The approved capital raise of up to Rs 2,994 crore will substantially strengthen IREDA's Tier-1 capital adequacy and borrowing capacity to fund green energy expansion. While the QIP creates a slight near-term equity dilution of up to 3.76%, the growth capital supports long-term loan book expansion. Strong institutional interest in renewable financing positions this as a net positive structurally.",
-      "action": "buy_opportunity",
-      "category": "stock_specific"
-    },
-    {
-      "headline": "Punjab National Bank Revises RLLR To 8.85% From 8.35% After RBI Rate Decision",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/business/punjab-national-bank-revises-rllr-to-8-85-from-8-35-after-rbi-rate-decision-12421093#publisher=newsstand",
-      "affected_assets": [
-        "Punjab National Bank",
-        "Public Sector Banks"
-      ],
-      "asset_type": "stock",
+      "asset_type": "macro",
       "sentiment": "bearish",
-      "confidence": 0.75,
-      "reasoning": "Immediate transmission of the 50 bps RBI hike into the Repo-Linked Lending Rate will increase borrower EMI burdens across retail and MSME loans. While asset yields will adjust upward quickly, this increases the risk of credit growth deceleration and higher slippages over coming quarters. Deposit re-pricing will also soon catch up, limiting extended net interest margin benefits.",
-      "action": "watch",
-      "category": "stock_specific"
+      "confidence": 0.8,
+      "reasoning": "Resurgent hawkish monetary policy expectations in the United States raise the cost of capital globally and strengthen the greenback against emerging market currencies. Potential interest rate hikes threaten foreign portfolio institutional inflows into Indian equities, forcing the Reserve Bank of India to maintain tighter liquidity conditions. Higher interest rate differentials generally trigger short-term equity multiple compression across rate-sensitive banking and consumer sectors.",
+      "action": "risk_alert",
+      "category": "policy"
     }
   ],
   "tweets": [],
