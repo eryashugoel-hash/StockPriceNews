@@ -1,93 +1,90 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T14:07:02+05:30",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T15:03:19+05:30",
   "market_pulse": {
-    "bullish": 1,
-    "bearish": 3,
+    "bullish": 3,
+    "bearish": 1,
     "neutral": 1
   },
   "insights": [
     {
-      "headline": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+      "headline": "Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views",
       "source": "LiveMint",
-      "url": "https://www.livemint.com/market/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-11796461412812.html",
+      "url": "https://www.livemint.com/market/stock-market-news/nifty-it-index-jumps-3-today-ltm-tech-mahindra-tcs-among-top-gainers-which-it-stock-to-buy-experts-views-11796616425855.html",
       "affected_assets": [
-        "Brent Crude",
-        "BPCL",
-        "IOCL",
-        "HPCL",
-        "Reliance Industries"
+        "TCS",
+        "Tech Mahindra",
+        "Infosys",
+        "Nifty IT Index"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "Strong institutional buying and improving demand expectations for IT services are driving momentum across major tech names. The 3% surge in Nifty IT indicates broad-based sector rotation into tech majors.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Modi’s 2026 Wrapped: 7.9% GDP growth, poverty removal, India-EU trade deal - ThePrint",
+      "source": "ThePrint",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUk4xTjI3cmhjRktxdklFaFZnUWJSRHh5UHgyeDhDVkt6QVFWRjVoNXNyVFFWZFMzTlppekhYSVFfeUhLWGVPQVVsLVVkZ280YkFyWE5pX3BlVUlJMDBheEM5MGJIT0psVURJWExWOGc3TGdEUHFibWFjNDNvZzF6Q0ZQUktFT1RSTkh1eXM2NjNpdXJrVWg0YVhlS0ZOcjBfNTlJeC12NNIBrAFBVV95cUxPTG1OdHRNcUt4LTFnTzh1c0g0dmttVGw1QXBpclYtZWhXdXNQa3M1ZkpIV2pFMGxERTAtVkFUeHkyUHlXU0I2UDNVamlHNUNiWktWMmFRbDRSN0xIUFNPV0tBU3NJQ3ZfNk9rVUdjUXFfVFBwTE5TTjkyREVCSnFtT19yS01tNDZkLURDNTYxN1pKMG1BRk84NHNGRGZNaVNFVVU1Y2pETGVuWHZC?oc=5",
+      "affected_assets": [
+        "Nifty 50",
+        "Sensex",
+        "Indian Rupee"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.9,
+      "reasoning": "Robust GDP growth projections of 7.9% alongside progress on the India-EU trade agreement underscore strong macroeconomic fundamentals. This economic momentum provides sustained support for Indian equities and foreign inflows.",
+      "action": "buy_opportunity",
+      "category": "macro"
+    },
+    {
+      "headline": "Gold Silver Rates Live Updates: Gold rallies Rs 6,000/10 gram in 4 days; silver trades at Rs 1.62 lakh/kg. Key levels to track",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-7th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136513518.cms",
+      "affected_assets": [
+        "Gold",
+        "Silver",
+        "PC Jeweller"
       ],
       "asset_type": "commodity",
-      "sentiment": "bearish",
-      "confidence": 0.85,
-      "reasoning": "Saudi Aramco reducing official selling prices indicates softening crude demand across Asian refining hubs. Lower feed costs improve gross refining margins and retail profitability for Indian oil marketing companies like BPCL and IOCL. However, prolonged price cuts signal broader economic slowdown concerns across Asian energy-importing nations.",
+      "sentiment": "bullish",
+      "confidence": 0.88,
+      "reasoning": "Precious metals are witnessing aggressive buying pressure due to global safe-haven demand and shifting interest rate expectations. Domestic jewelers and bullion traders are benefiting directly from higher realizations and margin expansion.",
       "action": "watch",
       "category": "commodity"
     },
     {
-      "headline": "Gold rallies $352 in eight days as Bitcoin tumbles towards $50,000: Can the precious metal hit $5,000 by 2027?",
-      "source": "LiveMint",
-      "url": "https://www.livemint.com/market/commodities/gold-rallies-352-in-eight-days-as-bitcoin-tumbles-towards-50-000-can-the-precious-metal-hit-5-000-by-2027-11796468369922.html",
+      "headline": "Trump threatens tariffs of up to 300% without U.S. factories - upi",
+      "source": "upi",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0YzUGp4UmZVdDY5UDFIZ1JZakptNzA2TUVieGtvb0JQcXQ0N1B4anhxaER5aWJqYV9NVVNyd1hmNFhIYzhKUkpPd21YV3VMcUY1N2NReUcxN2FlWVZ4ODFaUjdKUXlZWkQzNmdWTWlhQ003RVB0VjdtQUJIRG44Mm1Tc29KN0txcHB2WU44Y9IBlAFBVV95cUxPTUpzWmdId2NELXdJU2hGR3NiRFJsbk9EelduWU13Z0ZUZHllSVVBMnpCVUVkX0pRWjJlYkdxelZsekxhN1FuTTVrNDdrYzE2TVFXbks2c0dUYnlNMFF5T0FtaWp0SC1CblVuWDZMb1FpZm5ObUdOUU9rTVFWNVh4V0k0WlhnTmI0WUFubGVONW5WSkFn?oc=5",
       "affected_assets": [
-        "Gold",
-        "Silver",
-        "Titan Company",
-        "Kalyan Jewellers"
+        "Global Export Equities",
+        "US Markets",
+        "Emerging Market Currencies"
       ],
-      "asset_type": "commodity",
-      "sentiment": "bullish",
-      "confidence": 0.8,
-      "reasoning": "Persistent rotation from volatile digital assets into sovereign safe havens has catalyzed aggressive inflows into bullion. Sustained price increases expand inventory valuation gains for domestic jewelers, though soaring domestic prices may temporarily dampen retail jewelry volume demand. Central bank accumulation and geopolitical hedging continue to build a strong fundamental floor for precious metals.",
-      "action": "buy_opportunity",
-      "category": "commodity"
-    },
-    {
-      "headline": "Spicejet Q4 Results: Net loss at Rs 705 crore vs profit a year ago, revenue falls 6% YoY",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
-      "affected_assets": [
-        "SpiceJet",
-        "InterGlobe Aviation"
-      ],
-      "asset_type": "stock",
+      "asset_type": "macro",
       "sentiment": "bearish",
-      "confidence": 0.9,
-      "reasoning": "SpiceJet's sharp reversal into substantial quarterly losses and contraction in operational revenues underscore ongoing balance sheet stress and aircraft groundings. Competitor IndiGo stands to capture further domestic capacity and market share as SpiceJet continues to consolidate routes to conserve cash. The deterioration in fundamentals exacerbates liquidity risks and makes external debt refinancing increasingly punitive.",
+      "confidence": 0.82,
+      "reasoning": "Protectionist rhetoric regarding 300% tariffs elevates geopolitical friction and trade disruptions for international exporters. This presents downside risk for global supply chains and trade-dependent equity indexes.",
       "action": "risk_alert",
-      "category": "stock_specific"
+      "category": "geopolitical"
     },
     {
-      "headline": "U.S. Economy Loses 6,000 Jobs. So, Why Did Unemployment Fall?",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU0wzVlNwcHV2bXpYdTRjb3JwWlFnNzNLRWJDUi13MW1NdnlOZmhzMzNyMGZtWTNLS1JsTnZFUFA0UWpoTDRWb1BvN2JDcTFDOUFWaTd2a0xpZHFIX3U3THZXWnM2S09CM0VZdHJWNUI1Q0ExRkM1X3NTSGlZbkN0YVVuVWhTejBWTGRQUmlZSngzd2k4NHZCemd3NlBGeFZ2bm12b21JRTkzdXJ0cmRWXw?oc=5",
+      "headline": "23-hour US stock trading begins: Opportunities and risks for global investors",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/23-hour-us-stock-trading-begins-opportunities-and-risks-for-global-investors/slideshow/136519114.cms",
       "affected_assets": [
-        "US Dollar Index",
-        "Nifty 50",
-        "TCS",
-        "Infosys"
+        "US Equities",
+        "Global Indices"
       ],
       "asset_type": "macro",
       "sentiment": "neutral",
       "confidence": 0.75,
-      "reasoning": "A net loss in nonfarm payrolls accompanied by a statistical drop in unemployment points to declining labor participation rather than organic economic strength. A cooling US labor market curbs discretionary enterprise tech budgets, presenting headwind risks for Indian IT exporters reliant on North American corporate spending. Conversely, weak job prints may bolster prospects for eventual monetary easing, limiting downside valuation multiples.",
+      "reasoning": "Continuous 23-hour trading increases international investor accessibility to US markets but introduces overnight liquidity risks and wider bid-ask spreads. Volatility may spike during non-traditional trading hours across global asset classes.",
       "action": "watch",
-      "category": "macro"
-    },
-    {
-      "headline": "US Federal Reserve expected to raise rates as inflation bites - Gulf News",
-      "source": "Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeklidXVhX2hxLWZBNkpOMjdGZlU5VjVzdU5xamJmalJIeWVJWTBSWmhXcGowcmhOeEZCSHBnck9GaDM3ajBfYmd1dUhVVVB2Z1doSnpUN0dNTUI1WFpibnJueFNNMW5RWURndWhoRldmajNyNmphMldEUXJTYWYwVnpFQlBydE84cDNHVl9sMW5oNXZBMzhXTkc0Y2hQU2k5TnZWNy14MGZFRnVQZnJsQnJ0RdIBxgFBVV95cUxOWUVROHBuRXhIcVFXMTZYOTV3a1c5dE9fcWdVQjBhUDNQMmVhbEF4ZGhKbGo2TG5ucVg0UWR1b1R0RV90MzJMRVlseXZHeGIxMFJnNjlaelkzdkg0X0ZmNFpsVWpFaFpSOXpuWDktbHpqUGctcTM0ZHFUMktMbVIzaDZPd0d5VkNObFNVUnVZb2pJWXU1c1FidjFad2thSGNheWlHb1dGRjdjSTZ1NGZMbUw4ckttVlFQWHE4OXAwRzZXNTcwSUE?oc=5",
-      "affected_assets": [
-        "Nifty 50",
-        "Bank Nifty",
-        "Emerging Market Equities"
-      ],
-      "asset_type": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.8,
-      "reasoning": "Resurgent hawkish monetary policy expectations in the United States raise the cost of capital globally and strengthen the greenback against emerging market currencies. Potential interest rate hikes threaten foreign portfolio institutional inflows into Indian equities, forcing the Reserve Bank of India to maintain tighter liquidity conditions. Higher interest rate differentials generally trigger short-term equity multiple compression across rate-sensitive banking and consumer sectors.",
-      "action": "risk_alert",
       "category": "policy"
     }
   ],

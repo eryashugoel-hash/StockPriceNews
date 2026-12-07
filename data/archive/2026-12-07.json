@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T15:03:19+05:30",
+  "market_pulse": {
+    "bullish": 3,
+    "bearish": 1,
+    "neutral": 1
+  },
+  "insights": [
+    {
+      "headline": "Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/stock-market-news/nifty-it-index-jumps-3-today-ltm-tech-mahindra-tcs-among-top-gainers-which-it-stock-to-buy-experts-views-11796616425855.html",
+      "affected_assets": [
+        "TCS",
+        "Tech Mahindra",
+        "Infosys",
+        "Nifty IT Index"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "Strong institutional buying and improving demand expectations for IT services are driving momentum across major tech names. The 3% surge in Nifty IT indicates broad-based sector rotation into tech majors.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Modi’s 2026 Wrapped: 7.9% GDP growth, poverty removal, India-EU trade deal - ThePrint",
+      "source": "ThePrint",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUk4xTjI3cmhjRktxdklFaFZnUWJSRHh5UHgyeDhDVkt6QVFWRjVoNXNyVFFWZFMzTlppekhYSVFfeUhLWGVPQVVsLVVkZ280YkFyWE5pX3BlVUlJMDBheEM5MGJIT0psVURJWExWOGc3TGdEUHFibWFjNDNvZzF6Q0ZQUktFT1RSTkh1eXM2NjNpdXJrVWg0YVhlS0ZOcjBfNTlJeC12NNIBrAFBVV95cUxPTG1OdHRNcUt4LTFnTzh1c0g0dmttVGw1QXBpclYtZWhXdXNQa3M1ZkpIV2pFMGxERTAtVkFUeHkyUHlXU0I2UDNVamlHNUNiWktWMmFRbDRSN0xIUFNPV0tBU3NJQ3ZfNk9rVUdjUXFfVFBwTE5TTjkyREVCSnFtT19yS01tNDZkLURDNTYxN1pKMG1BRk84NHNGRGZNaVNFVVU1Y2pETGVuWHZC?oc=5",
+      "affected_assets": [
+        "Nifty 50",
+        "Sensex",
+        "Indian Rupee"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.9,
+      "reasoning": "Robust GDP growth projections of 7.9% alongside progress on the India-EU trade agreement underscore strong macroeconomic fundamentals. This economic momentum provides sustained support for Indian equities and foreign inflows.",
+      "action": "buy_opportunity",
+      "category": "macro"
+    },
+    {
+      "headline": "Gold Silver Rates Live Updates: Gold rallies Rs 6,000/10 gram in 4 days; silver trades at Rs 1.62 lakh/kg. Key levels to track",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-7th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136513518.cms",
+      "affected_assets": [
+        "Gold",
+        "Silver",
+        "PC Jeweller"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bullish",
+      "confidence": 0.88,
+      "reasoning": "Precious metals are witnessing aggressive buying pressure due to global safe-haven demand and shifting interest rate expectations. Domestic jewelers and bullion traders are benefiting directly from higher realizations and margin expansion.",
+      "action": "watch",
+      "category": "commodity"
+    },
+    {
+      "headline": "Trump threatens tariffs of up to 300% without U.S. factories - upi",
+      "source": "upi",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0YzUGp4UmZVdDY5UDFIZ1JZakptNzA2TUVieGtvb0JQcXQ0N1B4anhxaER5aWJqYV9NVVNyd1hmNFhIYzhKUkpPd21YV3VMcUY1N2NReUcxN2FlWVZ4ODFaUjdKUXlZWkQzNmdWTWlhQ003RVB0VjdtQUJIRG44Mm1Tc29KN0txcHB2WU44Y9IBlAFBVV95cUxPTUpzWmdId2NELXdJU2hGR3NiRFJsbk9EelduWU13Z0ZUZHllSVVBMnpCVUVkX0pRWjJlYkdxelZsekxhN1FuTTVrNDdrYzE2TVFXbks2c0dUYnlNMFF5T0FtaWp0SC1CblVuWDZMb1FpZm5ObUdOUU9rTVFWNVh4V0k0WlhnTmI0WUFubGVONW5WSkFn?oc=5",
+      "affected_assets": [
+        "Global Export Equities",
+        "US Markets",
+        "Emerging Market Currencies"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.82,
+      "reasoning": "Protectionist rhetoric regarding 300% tariffs elevates geopolitical friction and trade disruptions for international exporters. This presents downside risk for global supply chains and trade-dependent equity indexes.",
+      "action": "risk_alert",
+      "category": "geopolitical"
+    },
+    {
+      "headline": "23-hour US stock trading begins: Opportunities and risks for global investors",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/23-hour-us-stock-trading-begins-opportunities-and-risks-for-global-investors/slideshow/136519114.cms",
+      "affected_assets": [
+        "US Equities",
+        "Global Indices"
+      ],
+      "asset_type": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.75,
+      "reasoning": "Continuous 23-hour trading increases international investor accessibility to US markets but introduces overnight liquidity risks and wider bid-ask spreads. Volatility may spike during non-traditional trading hours across global asset classes.",
+      "action": "watch",
+      "category": "policy"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}
