@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T17:16:43+05:30",
+  "market_pulse": {
+    "bullish": 4,
+    "bearish": 1,
+    "neutral": 0
+  },
+  "insights": [
+    {
+      "headline": "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms",
+      "affected_assets": [
+        "Adani Power"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.85,
+      "reasoning": "GQG Partners' massive stake sale of 694 million shares caused a sharp drop in Adani Power stock price. Heavy institutional selling creates immediate downside pressure and raises short-term risk sentiment. However, underlying fundamental strength could attract buyers once block deal supply clears.",
+      "action": "risk_alert",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Tata Sons IPO May Include Stake Sales by Tata Steel, Tata Motors, Tata Power and Indian Hotels as Talks Begin - Kotak Neo",
+      "source": "Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2t5QUwtLUl4NE5DZ1hTUFFWOTVPLTBDczdSbTV4NVZvQ0pXVXF3TS1IcVJFZWNZdUpzYW5tZVZSVUxBbHBpbmc2YlBGam00NkJBMThBbFlWNURWbHotMmlGdzhkVExhR2FQdmVKejMwaWd3cGk1TkkwZmhEV0dod25mMTYwRmdWbLBvVFBiS0I3Sm9fSTNXQkhOakhYT1JmNkhyWnpBNUNMd3ZVNVpSSFFsb2VBU25CdVVzaWdXWWMxbW9PNldaenBOUmpuY1hIREI1bGZR?oc=5",
+      "affected_assets": [
+        "Tata Motors",
+        "Tata Steel",
+        "Tata Power",
+        "Indian Hotels"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "Monetization of stakes via the Tata Sons IPO could unlock immense balance sheet value for key Tata Group holding companies. Cash proceeds and re-rating opportunities improve long-term financial flexibility across listed entities. Investors view value unlocking initiatives as a strong re-rating catalyst.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "RBI to conduct ₹1 trillion 14-day VRR auction on Tuesday to boost liquidity - Business Standard",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSUtVdkhaaktoNWZRdnI3VHEzYVd1VnN5YWZZNDRERFI0WE5fQ0VMT3J0TXc1Y2tNY1ZXN0o1aVFkRTFhcHZQeGFNcnNqVE9RNnNZaFozWXNRS2VCN1Fya2dtbjFoMjYwZHJnUXFSdnBwcUhEMzFFZnJ2VXV5Z0E4cXlwWjhWc2dWcVg4NVJLb0g0dWR3bng3SlFaNElCUW1QUVc2NENYMlk1WDFOZERhVkVBeFFMbTVKR2dsVjRvR3U1SGNrZVRfZk9fbTRRVWoyMUFULWdzSXLSAd4BQVVfeXFMTXJxajRuNFlWYmkzeUZrbFUzOXZXZGxIdllqdEo3aHNSaVRTU0ZtNVVXNzduanc2alRyNDJfZFpxOG8wMkVBWjZrcUhqa2E3SDNGX1J5ODhCRHpTX3g1RG9JOE9ZU3R4YUlYdVIwa1FzLXVUZklVZnNSNl9UQnpJZmlXenpzUmd6SVJScE5tRmlOa2YyeWJ5MmFTN01UdHZlSUVSWVRkTmJnUUU5c0VRUzR5OFBtV3ZrZkZLZmxzNDBqVmxKNF9FanJNR0t0U1J4cjdCMjJrWk1rUlZQb0lB?oc=5",
+      "affected_assets": [
+        "Nifty Bank",
+        "Indian Government Bonds"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "The RBI's decision to inject ₹1 trillion liquidity via a 14-day VRR auction relieves cash tightness in the banking system. Easing liquidity pressures helps stabilize short-term borrowing costs and supports banking margins. This policy move provides macroeconomic stability for financial stocks.",
+      "action": "watch",
+      "category": "policy"
+    },
+    {
+      "headline": "Gold prices exceed $3,800 on commodity markets - Apa.az",
+      "source": "Apa.az",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSGtmU24tcnRpejJlTnFNRDdvM1ZLSzQ1cDNQZmVIVmVVcEVUd1N3a1N2VWdiVC1qbHA4aVg0VFA1SWNNdnE1OHdmYUtndy1iYnRhNDkwTEwzbmd2OGhJWEc1NTdpQ2lLUVZLV2d1Rk81OEJoblBjb041T3Z2LTNjdlhB?oc=5",
+      "affected_assets": [
+        "Gold",
+        "Silver"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "Precious metals reaching record territory indicates persistent safe-haven hedging and anticipation of global central bank rate adjustments. Higher gold prices improve realization for gold loan providers and jewelers with inventory gains. Commodity traders continue riding the bullish trend amidst economic uncertainty.",
+      "action": "watch",
+      "category": "commodity"
+    },
+    {
+      "headline": "Indian bonds rally alongside Treasuries as oil slips",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-rally-alongside-treasuries-as-oil-slips/articleshow/136550128.cms",
+      "affected_assets": [
+        "Crude Oil",
+        "Indian Government Bonds",
+        "Rupee"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "Slump in global crude oil prices alleviates import bill pressures and inflation expectations for the Indian economy. Declining sovereign bond yields lower long-term corporate borrowing costs across sectors. Lower oil prices directly boost margins for aviation, paints, and auto companies.",
+      "action": "buy_opportunity",
+      "category": "macro"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}
