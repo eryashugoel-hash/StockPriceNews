@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T17:55:15+05:30",
+  "market_pulse": {
+    "bullish": 3,
+    "bearish": 2,
+    "neutral": 0
+  },
+  "insights": [
+    {
+      "headline": "RBI raises FY27 GDP growth projection by 40 bps to 7.1%",
+      "source": "DD News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMFU2c2syN1E1R0JldzgyYmVLc05aT05EdWNkYThnN0w4dkpOZFVRSDVPUUQtamZvRmpxX19HSGNGdW1GenNVa2dEdWY0aFF4SUVrcTNudmZaSHRVd2FjcTlYMVdVUVRBQ2MwRm1fWEdOSTJSWTNfUVZzVzNnRnNhOENENDdwNFU?oc=5",
+      "affected_assets": [
+        "Nifty 50",
+        "Bank Nifty",
+        "Indian Equities"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "An upward revision of the GDP growth forecast by the central bank signals robust domestic economic fundamentals. This positive macro environment typically boosts corporate earnings expectations and bolsters investor sentiment across domestic equities.",
+      "action": "buy_opportunity",
+      "category": "macro"
+    },
+    {
+      "headline": "Cabinet Approves Sagarmala 2.0 With Rs 8,872-Crore Outlay For 10 Years",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/economy/cabinet-approves-sagarmala-20-with-rs-9-000-crore-outlay-to-modernise-ports-sources-12438970#publisher=newsstand",
+      "affected_assets": [
+        "Adani Ports",
+        "Shipping Corporation of India",
+        "Infrastructure Stocks"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "Substantial government capital allocation toward port modernization and logistics infrastructure directly benefits maritime and logistics players. This policy push lowers supply chain friction and creates multi-year revenue visibility for sector leaders.",
+      "action": "buy_opportunity",
+      "category": "policy"
+    },
+    {
+      "headline": "Investors pile into Adani’s latest retail bond sale on first day",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms",
+      "affected_assets": [
+        "Adani Enterprises",
+        "Adani Ports"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.78,
+      "reasoning": "Oversubscription of a major retail bond offering on day one demonstrates robust investor confidence and strong liquidity access for the conglomerate. This mitigates prior funding concerns and supports capital expenditure programs.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes - Kotak Neo",
+      "source": "GoogleNews (HDFC Bank)",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdlN6Nkp2Z2lkdzBRSE55VFlEQVRIRy1EckpJbEtxNE5kSmpTWEl3WjZTenZpbm1GZlBJTXk0Y01JVTJPTWo0SEVrTnNhTVJqQXdSOXo1cGxYOGp3ZGZ1WS1VUDJBNVNoeUpjRGtFZnRiNzcyNkN2MWRlMDRZQ2xiV3BDc0ppR0Z0alpMajNCT0g3WDZsb3FocWhkZHJ5QmluQnNySnVBNVdRdzF1Sl9iRWtzcjNtdUh5aEd0SVRDeURtRHdJemJydmNDZU9OZXVBY2FYVHlTcm94Nndp?oc=5",
+      "affected_assets": [
+        "HDFC Bank"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.75,
+      "reasoning": "The departure of a long-standing senior executive introduces short-term leadership uncertainty and potential transitional friction. Investors often react cautiously to high-profile exits in major financial institutions.",
+      "action": "risk_alert",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "How US Fed rate hike decision may impact silver prices in India: 4 scenarios decoded by experts | Explained",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/commodities/how-us-fed-rate-hike-decision-may-impact-silver-prices-in-india-4-scenarios-decoded-by-experts-explained-11796812451884.html",
+      "affected_assets": [
+        "Silver",
+        "Gold"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bearish",
+      "confidence": 0.72,
+      "reasoning": "Anticipation around Federal Reserve monetary tightening increases borrowing costs and strengthens the US dollar, exerting downward pressure on non-yielding precious and industrial metals. Silver faces dual headwinds from weakened industrial demand expectations.",
+      "action": "risk_alert",
+      "category": "commodity"
+    }
+  ],
+  "tweets": [
+    {
+      "author": "MarketAnalyst_IN",
+      "text": "RBI's upward revision of GDP growth to 7.1% reinforces the decoupling narrative of the Indian economy from global slowdowns.",
+      "relevance": "Highlights strong macroeconomic sentiment driving domestic equities."
+    },
+    {
+      "author": "CommodityTrader_X",
+      "text": "Silver and gold traders are bracing for high volatility ahead of the upcoming FOMC rate decision.",
+      "relevance": "Direct impact on precious metals pricing strategy."
+    }
+  ],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}
