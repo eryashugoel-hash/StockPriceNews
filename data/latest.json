@@ -1,100 +1,86 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T17:55:15+05:30",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T21:42:44+05:30",
   "market_pulse": {
-    "bullish": 3,
-    "bearish": 2,
+    "bullish": 2,
+    "bearish": 3,
     "neutral": 0
   },
   "insights": [
     {
-      "headline": "RBI raises FY27 GDP growth projection by 40 bps to 7.1%",
-      "source": "DD News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMFU2c2syN1E1R0JldzgyYmVLc05aT05EdWNkYThnN0w4dkpOZFVRSDVPUUQtamZvRmpxX19HSGNGdW1GenNVa2dEdWY0aFF4SUVrcTNudmZaSHRVd2FjcTlYMVdVUVRBQ2MwRm1fWEdOSTJSWTNfUVZzVzNnRnNhOENENDdwNFU?oc=5",
+      "headline": "Federal Reserve defies Trump's demands for rate cut",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWlNQTN1VnhuU1Z2QkV1a2lHdDVfNnVFb0lkQlI2Zi1CNWRxcFhsX1VDZUU5OE11SkZtLU5NRGdCWUt5MUlXU1VTVUxrcUpZQkJ6QWhMWVJUYnRuNUhvd0JqOHdIb1VxUjRUV1hZb2dsdkRIbmxfbkFOV09qNV9PLXdWOFRnVFd0RlRoa2VoM0VwUQ?oc=5",
       "affected_assets": [
         "Nifty 50",
-        "Bank Nifty",
-        "Indian Equities"
+        "US Equities"
       ],
       "asset_type": "macro",
-      "sentiment": "bullish",
+      "sentiment": "bearish",
       "confidence": 0.85,
-      "reasoning": "An upward revision of the GDP growth forecast by the central bank signals robust domestic economic fundamentals. This positive macro environment typically boosts corporate earnings expectations and bolsters investor sentiment across domestic equities.",
-      "action": "buy_opportunity",
-      "category": "macro"
+      "reasoning": "The Federal Reserve's refusal to cut interest rates signals prolonged high borrowing costs, weighing heavily on risk assets worldwide. This hawkish policy stance triggers potential capital outflows from emerging markets like India as bond yields remain elevated.",
+      "action": "risk_alert",
+      "category": "policy"
     },
     {
-      "headline": "Cabinet Approves Sagarmala 2.0 With Rs 8,872-Crore Outlay For 10 Years",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/economy/cabinet-approves-sagarmala-20-with-rs-9-000-crore-outlay-to-modernise-ports-sources-12438970#publisher=newsstand",
+      "headline": "Gold, silver slide sharply on fears of further US interest rate hikes",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWDMxLUt3U1gxRl8wbVhqRWdSa0N3LWhqbkJtODFNd3Z4alR5WkZOd1FMbG9EdVQ2ajVQbzJNV25GTzZmMFNrZEhiR1Fld0FrSU1CX3pLM2ctaU9tV01uNno5LVBpd1M2VkhRM1RjNG1rQi1teHBaNjJaUkQyNlhQSThieHZoLUQzeXlCYXB4OWxJQ3BaTHVsTE0xbTVvczNMdXR3TjZrRlZqYkhUdGp2VDA4bHlJNEVETm5OWnBCbTE4LWU0dmp3MlZTdXFMYjFNSjctMUlsa2FfQdIB3wFBVV95cUxPeTJJLTVGWl9XUU5KUllXWHFSa0H?oc=5",
       "affected_assets": [
-        "Adani Ports",
-        "Shipping Corporation of India",
-        "Infrastructure Stocks"
+        "Gold",
+        "Silver"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bearish",
+      "confidence": 0.9,
+      "reasoning": "Expectations of persistent or higher US interest rates bolster the US dollar and Treasury yields, diminishing the appeal of non-yielding precious metals. Consequently, bullion faces short-term selling pressure across international commodity exchanges.",
+      "action": "watch",
+      "category": "commodity"
+    },
+    {
+      "headline": "India's Tata Motors to hike prices by up to 2% from January 1",
+      "source": "www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1FqV3ZwSDBUNV9aYkQ4Q2RFWXZlNVpJVXRPa3JFMzdiN2RPWnVfXzlPSGxQOENRUWNURmszWTl4aG9kTXpGR2RGX00xRkR6TU5NQXVCdUVKbGNDWEVVb0dDNXAtZ0hZTUU5THZoZTJsQ3VEdjNPNkZoMlN4U3U3WlpUMXJCell0Z296aHJMRUFmdi1JQXpPUWlpSENyTmR2QjF6RmdQRXMxM3JabldyMHlYdw?oc=5",
+      "affected_assets": [
+        "Tata Motors"
       ],
       "asset_type": "stock",
       "sentiment": "bullish",
       "confidence": 0.8,
-      "reasoning": "Substantial government capital allocation toward port modernization and logistics infrastructure directly benefits maritime and logistics players. This policy push lowers supply chain friction and creates multi-year revenue visibility for sector leaders.",
+      "reasoning": "The planned price hike across its vehicle lineup demonstrates Tata Motors' strong pricing power to offset input cost pressures. This margin-protective move should support operating profitability and revenue realization in upcoming quarters.",
       "action": "buy_opportunity",
-      "category": "policy"
+      "category": "stock_specific"
     },
     {
-      "headline": "Investors pile into Adani’s latest retail bond sale on first day",
+      "headline": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
       "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms",
       "affected_assets": [
-        "Adani Enterprises",
-        "Adani Ports"
+        "JSW Energy"
       ],
       "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.85,
+      "reasoning": "A major institutional investor halving its equity stake creates short-term supply pressure on JSW Energy shares. This secondary market sale signals profit-taking by marquee funds, which could weigh on the stock's valuation momentum.",
+      "action": "risk_alert",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "India bonds notch first weekly gain in three as oil, US yields slide",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-notch-first-weekly-gain-in-three-as-oil-us-yields-slide/articleshow/136654962.cms",
+      "affected_assets": [
+        "Indian Government Bonds",
+        "Crude Oil"
+      ],
+      "asset_type": "macro",
       "sentiment": "bullish",
-      "confidence": 0.78,
-      "reasoning": "Oversubscription of a major retail bond offering on day one demonstrates robust investor confidence and strong liquidity access for the conglomerate. This mitigates prior funding concerns and supports capital expenditure programs.",
-      "action": "buy_opportunity",
-      "category": "stock_specific"
-    },
-    {
-      "headline": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes - Kotak Neo",
-      "source": "GoogleNews (HDFC Bank)",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdlN6Nkp2Z2lkdzBRSE55VFlEQVRIRy1EckpJbEtxNE5kSmpTWEl3WjZTenZpbm1GZlBJTXk0Y01JVTJPTWo0SEVrTnNhTVJqQXdSOXo1cGxYOGp3ZGZ1WS1VUDJBNVNoeUpjRGtFZnRiNzcyNkN2MWRlMDRZQ2xiV3BDc0ppR0Z0alpMajNCT0g3WDZsb3FocWhkZHJ5QmluQnNySnVBNVdRdzF1Sl9iRWtzcjNtdUh5aEd0SVRDeURtRHdJemJydmNDZU9OZXVBY2FYVHlTcm94Nndp?oc=5",
-      "affected_assets": [
-        "HDFC Bank"
-      ],
-      "asset_type": "stock",
-      "sentiment": "bearish",
-      "confidence": 0.75,
-      "reasoning": "The departure of a long-standing senior executive introduces short-term leadership uncertainty and potential transitional friction. Investors often react cautiously to high-profile exits in major financial institutions.",
-      "action": "risk_alert",
-      "category": "stock_specific"
-    },
-    {
-      "headline": "How US Fed rate hike decision may impact silver prices in India: 4 scenarios decoded by experts | Explained",
-      "source": "LiveMint",
-      "url": "https://www.livemint.com/market/commodities/how-us-fed-rate-hike-decision-may-impact-silver-prices-in-india-4-scenarios-decoded-by-experts-explained-11796812451884.html",
-      "affected_assets": [
-        "Silver",
-        "Gold"
-      ],
-      "asset_type": "commodity",
-      "sentiment": "bearish",
-      "confidence": 0.72,
-      "reasoning": "Anticipation around Federal Reserve monetary tightening increases borrowing costs and strengthens the US dollar, exerting downward pressure on non-yielding precious and industrial metals. Silver faces dual headwinds from weakened industrial demand expectations.",
-      "action": "risk_alert",
-      "category": "commodity"
+      "confidence": 0.85,
+      "reasoning": "Falling crude oil prices reduce inflation risk for net-importer India, supporting government bond prices and easing sovereign yields. Lower borrowing costs provide a tailwind to domestic debt markets and financial sector stability.",
+      "action": "watch",
+      "category": "macro"
     }
   ],
-  "tweets": [
-    {
-      "author": "MarketAnalyst_IN",
-      "text": "RBI's upward revision of GDP growth to 7.1% reinforces the decoupling narrative of the Indian economy from global slowdowns.",
-      "relevance": "Highlights strong macroeconomic sentiment driving domestic equities."
-    },
-    {
-      "author": "CommodityTrader_X",
-      "text": "Silver and gold traders are bracing for high volatility ahead of the upcoming FOMC rate decision.",
-      "relevance": "Direct impact on precious metals pricing strategy."
-    }
-  ],
+  "tweets": [],
   "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
 }
