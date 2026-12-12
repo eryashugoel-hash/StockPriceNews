@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T20:55:39+05:30",
+  "market_pulse": {
+    "bullish": 1,
+    "bearish": 3,
+    "neutral": 1
+  },
+  "insights": [
+    {
+      "headline": "Hawkish US Fed clouds global outlook; SBI sees rupee at 90-92, RBI pause in FY27",
+      "source": "BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMW9KMUs0cmFOclRZbWR2WmN1Vl9odU5QSDJBRF92cHNRaTNrdG5aTDRQcFo0M19GZ3pfZ2IyWEdKRHAxS0o1cUxyaWpLSzR4bTZCTi04OC1pR3ZjQ1ZYNFNoZjl2MURzRk5meFBQYk1ZbzNlYS02VXBSQklFa01aSUZnYVVEeDY1VkpfRU1ONG0xN0liNHJpZnhpVHdOTi01SjdDWkJRZ2tGZmczT3dTejlaMms3eHVhS1BFSVpjN2RKdDhkMUFrWV9IVjVwczZQRmowX1lZU2hGcWfSAeIBQVVfeXFMTk8tampCY09Oak53NWZpaGdURmc4eDJud1JjeUFTWUY5NGN3ZWNJckVyYVRyOG5SUGdhWV9ZX0lzTV9qRldHamVOYVhFWUhkTFNuay1FOHJCMlRpVWVQWGJ1V2VOQW5QYWc0UEppQ3lGRmRCcEl3RXB2cTBEY29VdzdiYW9FcUhuN0g3b3FmNUFuZ1hXTWRTd0pWRUtmR0dtVzQtS1pqYXhGcG8xUF9tc3Q3VEdxZDVqUE9KWE5Hdk1pNUF0TFUtdkFOQlREUFRBcHdQQXVURUVrUzdvNGdDNXhfdw?oc=5",
+      "affected_assets": [
+        "INR",
+        "Nifty 50",
+        "Bank Nifty"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.85,
+      "reasoning": "A hawkish stance from the US Federal Reserve puts extended depreciation pressure on the Indian Rupee, limiting the RBI's room for monetary easing. Prolonged currency weakness combined with higher-for-longer domestic borrowing costs threatens foreign capital flows into Indian equities. Banking and import-heavy sectors face margin compression and restricted liquidity.",
+      "action": "risk_alert",
+      "category": "macro"
+    },
+    {
+      "headline": "Tata Trusts, Tata Sons assess impact of RBI's proposed NBFC rules: Report",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRU9nWHNGZ2hiZzBYNVp6QllYQVpDSEROMi11eDE5WVdmWFVfVThQSU9MaGFIRTd6bFluQ21RZXR4LXJBcXRHU2ZvSmVPTWF4X2l1QUh1ZWNNZkRNdXlNaUlSNVkyWGtZMm1jbXFfRWNkSTRNZFhOZjRhTDFmZDcwSV9GblkyaTNkbVUyN2FFaWFoMzNkWC1rMTlkZm16aGRBNUcya3RvMGNobzI0NGd1dUNWTTVSQ3FSMHNrWDV6LTM4ak54WEhLZnhzb2FHNTdPQ0dwQkVtUdIB3AFBVV95cUxPaDR1QUVZel9GTTlaeDA4SGVDSUZoWWY5WE9rOXdlaVI0Zkh1aTVBYzYxOF9JUGlBdkpTQTdOUUZ2NkVBbmMxQ1pITGpaSHhBbzBsVzZpNXF3SGNSR3NRYTJYNmt6WXUybWFqTFZrcGdwOGRQQVljM3psQkJ6dno1VnZINGE2SUpHMkRQdFVzMXZwX2tVN0szbjBWdjFnVlpEd0lVU215YW51WTdLaGxmWFRFUkJwYU14dmlqNkNud2FyU0l6Rm1iek1yRHdRckJlV0VtRTFwdWxDYWdY?oc=5",
+      "affected_assets": [
+        "Tata Sons",
+        "Tata Motors",
+        "Tata Power",
+        "Tata Steel"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "Tighter regulatory oversight and stringent compliance standards for upper-layer NBFCs can alter the capital allocation framework and holding structures of conglomerates like Tata Sons. Any mandate forcing mandatory listing or restructuring of core investment entities could trigger short-term structural uncertainty. Investors will closely scrutinize parent-company debt capacity and dividend dependency across group companies.",
+      "action": "watch",
+      "category": "policy"
+    },
+    {
+      "headline": "Titan Company to raise Rs 2,500 crore through NCDs",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms",
+      "affected_assets": [
+        "Titan Company"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.75,
+      "reasoning": "Securing a substantial long-term capital base via non-convertible debentures provides liquidity to support domestic retail network expansion and working capital for key jewelry seasons. Although leverage rises incrementally, Titan's high return on capital and dominant retail brand insulate it from severe interest-servicing strain. The move is fundamentally supportive of medium-term revenue scalability.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Wheat sinks to contract lows on fund selling, corn and soy also down",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/wheat-sinks-to-contract-lows-on-fund-selling-corn-and-soy-also-down-11797014101552.html",
+      "affected_assets": [
+        "Wheat",
+        "Corn",
+        "Soybeans"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bearish",
+      "confidence": 0.85,
+      "reasoning": "Aggressive fund liquidations combined with ample global supply are depressing benchmark agricultural commodity prices to fresh lows. This eases input costs for consumer packaged food and poultry sectors, potentially reducing global food inflation metrics. However, direct agricultural commodity holdings face persistent downside pressure until inventory balances tighten.",
+      "action": "risk_alert",
+      "category": "commodity"
+    },
+    {
+      "headline": "Tata Motors Passenger Vehicles Gains 2.25%: 3 Key Factors Driving the Week",
+      "source": "MarketsMojo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTFlhN1RUQUI1VExrR0F4UmEtbWgzZnFzRnpTWEJmSG8zVWxOWW5ZUW9yZGN4dmk4eEJ0S296ZVJ3cVljNUVvLUJUbGRocHJPazVJUmlNZWwtWWJzU0N6QzZXVHotaWotVTJyRjktSjJuX2R4Z2xmVTl4RzZ5TFppN1J0ODZ2RFQtQVJNV2dyWTlMYzA5VTVfSFNaVlRxZ2VlNWpEWXBCZnRGT3VkRTd1R3NnLU50WUFWbm04NUdXTl9YdDczMWlvTw?oc=5",
+      "affected_assets": [
+        "Tata Motors"
+      ],
+      "asset_type": "stock",
+      "sentiment": "neutral",
+      "confidence": 0.7,
+      "reasoning": "Recent momentum in Tata Motors Passenger Vehicles underscores robust consumer demand and healthy domestic market share in passenger SUVs and EVs. However, broader structural factors including demerger logistics and competitive pricing in the domestic automotive sector warrant cautious execution tracking. While short-term volume trends look steady, second-order global macro headwinds could moderate sustained earnings acceleration.",
+      "action": "watch",
+      "category": "stock_specific"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}
