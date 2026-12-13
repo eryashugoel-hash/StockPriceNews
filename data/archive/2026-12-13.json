@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T19:43:00+05:30",
+  "market_pulse": {
+    "bullish": 3,
+    "bearish": 2,
+    "neutral": 0
+  },
+  "insights": [
+    {
+      "headline": "Oil prices slump 6% to lowest since August on easing Iran war concerns - Business Standard",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcVVJU09hYmgxSUdtckVZc3RmRUtkZHZ0b0tydzFtaDB1Uzd2aVZCRElpNGg2bVI3MmljWlZ1X09lNTRaMjhybEtRLXZrSHpFVUtKckgxc3NxWTRubFBDN2ppcUd0ZDdJV3hJTnlIVHJ2OUV3YTJIZ0tUOUszY3dyRl9PU0k3bzdTZ2ZaRFE1YlkxUnU0b1RRS3FXLUdIaG5LVG1KTk1DYkJVdG1ELVpYOXdONzhDU29WbHJWY2xCbGI5NGJxXzhPYjdtZlE2X0laT1NCSnBobzJfb1XSAeABQVVfeXFMTVpWUkdzUGVpQjJOWkN3NVNwVEUzUTFVdk5YNHQxMnlCdThMbTl0NW9UVlh5ZWpYT0FsSnNIU3RJNncxLUhMX0lRZF9HYVB6VVZtekZwYVNDQ0FUSEwyMHI0V0tGakxFb21JcmwxWlJ5WnA4cTVpandwYnhNY3RZdm95T0JBWnlYTzI4eFkyLWxxMHZTMktwbE9GWEhIOS1mSmlENW9waGFVT2RPTXNKUWxlRzZPUjhUd3U4ck5Jb3NTbmQ2c3dSUEJ4SjhhTzVaVlVJdXhqMHotVUhZVzE5a0w?oc=5",
+      "affected_assets": [
+        "Crude Oil",
+        "BPCL",
+        "HPCL",
+        "IOC",
+        "Asian Paints"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "A sharp decline in international crude oil prices significantly eases imported inflation pressures for India and reduces input costs across manufacturing. Downstream oil marketing companies and paint manufacturers stand to benefit from margin expansion as feedstock costs soften. This fundamental tailwind supports Indian corporate earnings and stabilizes the trade deficit.",
+      "action": "buy_opportunity",
+      "category": "commodity"
+    },
+    {
+      "headline": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
+      "affected_assets": [
+        "India 10-Year G-Sec",
+        "State Bank of India",
+        "HDFC Bank",
+        "ICICI Bank"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "Forecasted softening in benchmark sovereign bond yields signals easing financial conditions and potential mark-to-market treasury gains for Indian banks. Lower yields also compress corporate borrowing costs, fostering credit growth across real estate and infrastructure sectors. This macroeconomic outlook supports asset re-rating for commercial lenders with large bond portfolios.",
+      "action": "buy_opportunity",
+      "category": "macro"
+    },
+    {
+      "headline": "RBI's New NBFC Rules: Tata Trusts Under Scrutiny - Vajiram & Ravi",
+      "source": "Vajiram & Ravi",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oWktoVTlCR3dLWEN5NUR6bjZSWWQ5cndYWGJMcUNJVGVjMDBucmY0Si1ieXFyMklWdXhlbGF3U3BEamlHeXJicy1QTURQcjZ6MzlNeFB5S05uY2VzNDFyc0xsdFJfcnR2N2hnVDFFVXk?oc=5",
+      "affected_assets": [
+        "Tata Sons",
+        "Tata Investment Corporation",
+        "NBFC Sector"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.75,
+      "reasoning": "Stricter regulatory compliance and governance oversight imposed by the Reserve Bank of India on upper-layer NBFC structures could complicate promoter shareholding and holding company frameworks. Scrutiny on major conglomerate trusts introduces near-term administrative overhang and governance friction. Investors are likely to price in potential compliance hurdles and corporate restructuring burdens.",
+      "action": "risk_alert",
+      "category": "policy"
+    },
+    {
+      "headline": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message - KTVN",
+      "source": "KTVN",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZGRXRVZkellvSjRMY1EtRmg3NW1QS3BOYmpBbVRJTlZqU19PUWR3MGkzWDZvZ1BGVXlGdURyWVRjNXZuOVp3NkZZYkxRWXpaaFIwWGxUUUkxZk9GdVN3N201eE9jeGtvUkozOVlIVnp1ZlBpMTgwcV9tX3RxSVVyN2xydjlpb0llYnpMaTVyUkMwN2NtVm5SNUlhcHJqRFJtWnQ0RG91VmxyMVNFUUlTV3J3Z2lCbWJBaXk5X1RPdHFOVW4xWnNCYS1XbXNMMEMxV2w1c2lZcHMtek5JZnpjQW0ySmZpMUE2Z2xpXw?oc=5",
+      "affected_assets": [
+        "Nifty 50",
+        "TCS",
+        "Infosys",
+        "Indian Exporters"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.7,
+      "reasoning": "A formal bilateral trade accord between Canada and India removes persistent geopolitical headwinds and enhances institutional investor confidence. Lower cross-border tariffs and relaxed services friction expand export opportunities for Indian IT, textiles, and agricultural commodities. The agreement also provides a predictable regulatory channel for long-term foreign direct investment into Indian core infrastructure.",
+      "action": "watch",
+      "category": "geopolitical"
+    },
+    {
+      "headline": "Gold crashes 29% from 2026 peak of ₹1.8 lakh to ₹1.27 lakh: Is worst behind or will 2027 bring a golden comeback?",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/commodities/gold-crashes-29-from-2026-peak-of-rs-1-8-lakh-to-rs-1-27-lakh-is-worst-behind-or-will-2027-bring-a-golden-comeback-11797088751453.html",
+      "affected_assets": [
+        "Gold",
+        "Titan Company",
+        "Muthoot Finance",
+        "Manappuram Finance"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bearish",
+      "confidence": 0.82,
+      "reasoning": "A massive 29% drawdown in gold prices creates substantial collateral stress and portfolio liquidation pressures for gold-loan specialized NBFCs. Disinflationary tailwinds and elevated real policy yields reduce the hedging premium historically enjoyed by precious metals. Weakening underlying asset values will likely compress loan-to-value cushions and dent short-term retail demand.",
+      "action": "risk_alert",
+      "category": "commodity"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}
