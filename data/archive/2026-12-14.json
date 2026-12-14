@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T20:53:01+05:30",
+  "market_pulse": {
+    "bullish": 4,
+    "bearish": 1,
+    "neutral": 0
+  },
+  "insights": [
+    {
+      "headline": "Crude oil prices rise as reports of attacks on Saudi energy targets emerge - BusinessLine",
+      "source": "BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNXFGYktJdUtmNGRjczQyV0QyUGpuTjVkM0FraGF4T29EMEdodVQ2QUVnX0N2bFRKcVNiaDAzM0FNQzdOS1ExUGdEOXRYams3bWdTMjUtNmh4ZFlHQmszTEJPWmdYcnpjT2s0UmIyMHNySVVqRmxyTzZ1S3JUYjljb1JLREpYT2Y0UzJmR296cjFxVUlqRjdYVmUwU3AxNk5BR0tVanZCOUNHem44UGlBQkdlTW9HUkMteloyVTlUSnE3WXNhTzBnSURnU0VpYUhpdWpISl9qV1JiWWY1WmFjS1JLOFU4UdIB7AFBVV95cUxOQmFPcTlfeFY2WXpzbDFjc2hxZ2sySnYtOXd4WHphcUp5cVoyOVNWWnpVOWhNNjJkNldzOHAxUmZZLTBQeG55QXRWT3ZaSVRJbnEtUGN6Q1p6MWIwblcxallvdXZlTVlqSVM5dFdYU2pxbnVZU092S1NzTEwzajJMbTY4OExzQW1TMnZMMEkxWlhnQ3NyZTRpQUVyU1ozVmQ1NGFpTUJjQmRlaXMwVlJ3c3VEaDNIM1gwSzV1ejZwS2NucWZUdFVNWXJnMnJLVU5janNsczc5Qk4xZzVJNVl4VjNKdnU5Q0NpdEFfUw?oc=5",
+      "affected_assets": [
+        "Crude Oil",
+        "Brent Crude",
+        "ONGC",
+        "BPCL",
+        "HPCL"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "Attacks on Saudi energy facilities reintroduce critical geopolitical risk premia to global energy markets. A spike in crude threatens higher import bills for India, impacting downstream oil marketing margins while boosting upstream explorers like ONGC. Sustained escalation could stoke domestic inflationary pressures.",
+      "action": "risk_alert",
+      "category": "geopolitical"
+    },
+    {
+      "headline": "India bonds gain as inflation print undershoots forecasts",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
+      "affected_assets": [
+        "Indian Government Bonds",
+        "Nifty Bank",
+        "Financials"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "A lower-than-anticipated inflation trajectory provides relief to sovereign debt markets and eases tightening expectations from the RBI. Reduced yields lower borrowing costs for commercial banks and corporate issuers, fostering improved net interest margin stability. This macro backdrop supports broader equity multiples and banking sector valuations.",
+      "action": "buy_opportunity",
+      "category": "macro"
+    },
+    {
+      "headline": "Fitch projects India's GDP growth at 7% in 2027 and 6.7% in 2028 - BusinessLine",
+      "source": "BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWNwZmtzcjhmcy1ER28wbkRqZFdPeVNfWGxuMmxvbXJEUldkWVFRZ0hIN0V4MmRTSHducnJyZXhBbXZINl9FbU91QmVtajNDY0xNMWRmLWs4ek1zdlpRV28zQUFValJpWEZNRmpRYXJvUzh5MU5adFlpSm9iUjAxWDJ1bnpsUnJsQkJLS2E5SUNYMUF1TXp4S2I5V2VlbWJmbV9keEdvVlp3cGtVSEZOclh0TmczSmJSMnfSAcABQVVfeXFMT0NEcFE0WmpLSk9Ock54NEx4VENlb3hBa0treEhJZ3pnR0lVemxOdHFWXy1JWXd4OURPMzNlVlZGLTRvQWt2WHpFbEdtR0NBRnNfeEx3SV8xbkhncE9jNVdzSVdybGlsUW9rQVVFbFFXcmtvZVJSd1VqcmQtWmVpWC1WRG1aY0x3b00xSnhhcm1QN0RqWUswUDZONG8tX2FQdmEwY1NUYzhtX1JyOW5ONFNCbzI2cUdWaWs0aFh0d0hF?oc=5",
+      "affected_assets": [
+        "Nifty 50",
+        "Sensex",
+        "L&T",
+        "State Bank of India"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.75,
+      "reasoning": "Fitch's robust medium-term GDP forecasts reinforce India's positioning as one of the fastest-growing major economies globally. Stable long-term expansion supports domestic infrastructure capital expenditure, credit growth, and corporate earnings visibility. This provides institutional investors with fundamental justification for continued strategic allocations into domestic cyclicals.",
+      "action": "watch",
+      "category": "macro"
+    },
+    {
+      "headline": "HDFC Bank, ICICI Bank, SBI: Global Investors Are Warming To India. Which Banks Could See Fresh Foreign Money? - NDTV Profit",
+      "source": "NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQkszT2Z2cmpMQWl1VTNnSXY5MVFVQ0FVdG9uWG40MEpIT2RmWnZuM1RrSHFFT29KZ2JHdlVBWE44U29WdFdnN3NnVmtieFpvM1NiQ05tWlB0Z0pGYVlSaWdSRG01a1hYbk92NWhQUXAxZzBSZDc2NkI2TGF2TzhLd2loMEJsT2lJOHA2UlFmZklZYXYzYkJfTDMtQnEwLV9rdkxpeXFhODhSeER2dVNVTGM3ZmtmQ25LdTZtX1BIeE80UXpEXy1IcmNPOVpEc0V3YkdYbzVlN19LODBhN0g2UThHNlZ0SlZfdEdGTDIyc2JSRzJsbWZuRFlWONIBgwJBVV95cUxQNnFfa3RpUW1lbXpBRzIxdzBqd3EtX0gzNHBfVGFQbVFtRHRKWHFyN013ZXdXMUdPcUdoWHl3clI0SU03Rk1RN3JJQmZGbzdQOHVPWTNkc1ZnRnJpa1FaS05LS2NRa2NpekpVWnJQN052b3otTDNodTAyajc4SkpnNTlScUFaU0dQa2pUYjYyTUJ4TkY5OW9kLThzQmpNdWVlV0x1ajc3cjZ0ZDlrSWlWXy1zTXM2ejYxRjRWdmpBMmM2SjJ1UDM0eXJVR2dHeTNpQzlWcU9rWk8xQ0s4S2M2YVJWaTJBZzFTSHRfUklKRXNPTE1qTXVxMFNodkhfc0tNZTBJ?oc=5",
+      "affected_assets": [
+        "HDFC Bank",
+        "ICICI Bank",
+        "State Bank of India"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.78,
+      "reasoning": "Renewed foreign institutional investor interest in frontline Indian lenders serves as a strong liquidity catalyst. Frontline private and PSU banks possess resilient balance sheets, expanding retail credit, and reasonable valuations relative to their growth profiles. Continued FII rotation into large-cap banks is expected to drive broader index performance.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Gold slips on Fed rate-hike fears - برق الإمارات",
+      "source": "برق الإمارات",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NNE1QNEhhOXVaUV9rZ2t3aXR0TUNFSkE5T0w4OW5BeWx1UFpHckstdnF0cVdZeUdzbEJmdFBSVlRhbU5qZ2stNnRnUElORHRiWkZQbkd5OWFoY0J2TEs5VDVDazRTNFF1QkVhN0tOOUNkNkdXaFRWZ29PMA?oc=5",
+      "affected_assets": [
+        "Gold",
+        "MCX Gold Futures"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bearish",
+      "confidence": 0.7,
+      "reasoning": "Persistent expectations of prolonged higher interest rates from the US Federal Reserve dampen the appeal of non-yielding bullion. A stronger dollar and elevated bond yields make holding precious metals fundamentally less attractive in the short term. Precious metals are likely to experience range-bound or downward pricing pressure until monetary policy pivot signals materialize.",
+      "action": "watch",
+      "category": "commodity"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}

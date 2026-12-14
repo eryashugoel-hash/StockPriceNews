@@ -1,95 +1,92 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T19:43:00+05:30",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T20:53:01+05:30",
   "market_pulse": {
-    "bullish": 3,
-    "bearish": 2,
+    "bullish": 4,
+    "bearish": 1,
     "neutral": 0
   },
   "insights": [
     {
-      "headline": "Oil prices slump 6% to lowest since August on easing Iran war concerns - Business Standard",
-      "source": "Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcVVJU09hYmgxSUdtckVZc3RmRUtkZHZ0b0tydzFtaDB1Uzd2aVZCRElpNGg2bVI3MmljWlZ1X09lNTRaMjhybEtRLXZrSHpFVUtKckgxc3NxWTRubFBDN2ppcUd0ZDdJV3hJTnlIVHJ2OUV3YTJIZ0tUOUszY3dyRl9PU0k3bzdTZ2ZaRFE1YlkxUnU0b1RRS3FXLUdIaG5LVG1KTk1DYkJVdG1ELVpYOXdONzhDU29WbHJWY2xCbGI5NGJxXzhPYjdtZlE2X0laT1NCSnBobzJfb1XSAeABQVVfeXFMTVpWUkdzUGVpQjJOWkN3NVNwVEUzUTFVdk5YNHQxMnlCdThMbTl0NW9UVlh5ZWpYT0FsSnNIU3RJNncxLUhMX0lRZF9HYVB6VVZtekZwYVNDQ0FUSEwyMHI0V0tGakxFb21JcmwxWlJ5WnA4cTVpandwYnhNY3RZdm95T0JBWnlYTzI4eFkyLWxxMHZTMktwbE9GWEhIOS1mSmlENW9waGFVT2RPTXNKUWxlRzZPUjhUd3U4ck5Jb3NTbmQ2c3dSUEJ4SjhhTzVaVlVJdXhqMHotVUhZVzE5a0w?oc=5",
+      "headline": "Crude oil prices rise as reports of attacks on Saudi energy targets emerge - BusinessLine",
+      "source": "BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNXFGYktJdUtmNGRjczQyV0QyUGpuTjVkM0FraGF4T29EMEdodVQ2QUVnX0N2bFRKcVNiaDAzM0FNQzdOS1ExUGdEOXRYams3bWdTMjUtNmh4ZFlHQmszTEJPWmdYcnpjT2s0UmIyMHNySVVqRmxyTzZ1S3JUYjljb1JLREpYT2Y0UzJmR296cjFxVUlqRjdYVmUwU3AxNk5BR0tVanZCOUNHem44UGlBQkdlTW9HUkMteloyVTlUSnE3WXNhTzBnSURnU0VpYUhpdWpISl9qV1JiWWY1WmFjS1JLOFU4UdIB7AFBVV95cUxOQmFPcTlfeFY2WXpzbDFjc2hxZ2sySnYtOXd4WHphcUp5cVoyOVNWWnpVOWhNNjJkNldzOHAxUmZZLTBQeG55QXRWT3ZaSVRJbnEtUGN6Q1p6MWIwblcxallvdXZlTVlqSVM5dFdYU2pxbnVZU092S1NzTEwzajJMbTY4OExzQW1TMnZMMEkxWlhnQ3NyZTRpQUVyU1ozVmQ1NGFpTUJjQmRlaXMwVlJ3c3VEaDNIM1gwSzV1ejZwS2NucWZUdFVNWXJnMnJLVU5janNsczc5Qk4xZzVJNVl4VjNKdnU5Q0NpdEFfUw?oc=5",
       "affected_assets": [
         "Crude Oil",
+        "Brent Crude",
+        "ONGC",
         "BPCL",
-        "HPCL",
-        "IOC",
-        "Asian Paints"
+        "HPCL"
       ],
       "asset_type": "commodity",
       "sentiment": "bullish",
       "confidence": 0.85,
-      "reasoning": "A sharp decline in international crude oil prices significantly eases imported inflation pressures for India and reduces input costs across manufacturing. Downstream oil marketing companies and paint manufacturers stand to benefit from margin expansion as feedstock costs soften. This fundamental tailwind supports Indian corporate earnings and stabilizes the trade deficit.",
-      "action": "buy_opportunity",
-      "category": "commodity"
+      "reasoning": "Attacks on Saudi energy facilities reintroduce critical geopolitical risk premia to global energy markets. A spike in crude threatens higher import bills for India, impacting downstream oil marketing margins while boosting upstream explorers like ONGC. Sustained escalation could stoke domestic inflationary pressures.",
+      "action": "risk_alert",
+      "category": "geopolitical"
     },
     {
-      "headline": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
+      "headline": "India bonds gain as inflation print undershoots forecasts",
       "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
       "affected_assets": [
-        "India 10-Year G-Sec",
-        "State Bank of India",
-        "HDFC Bank",
-        "ICICI Bank"
+        "Indian Government Bonds",
+        "Nifty Bank",
+        "Financials"
       ],
       "asset_type": "macro",
       "sentiment": "bullish",
       "confidence": 0.8,
-      "reasoning": "Forecasted softening in benchmark sovereign bond yields signals easing financial conditions and potential mark-to-market treasury gains for Indian banks. Lower yields also compress corporate borrowing costs, fostering credit growth across real estate and infrastructure sectors. This macroeconomic outlook supports asset re-rating for commercial lenders with large bond portfolios.",
+      "reasoning": "A lower-than-anticipated inflation trajectory provides relief to sovereign debt markets and eases tightening expectations from the RBI. Reduced yields lower borrowing costs for commercial banks and corporate issuers, fostering improved net interest margin stability. This macro backdrop supports broader equity multiples and banking sector valuations.",
       "action": "buy_opportunity",
       "category": "macro"
     },
     {
-      "headline": "RBI's New NBFC Rules: Tata Trusts Under Scrutiny - Vajiram & Ravi",
-      "source": "Vajiram & Ravi",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oWktoVTlCR3dLWEN5NUR6bjZSWWQ5cndYWGJMcUNJVGVjMDBucmY0Si1ieXFyMklWdXhlbGF3U3BEamlHeXJicy1QTURQcjZ6MzlNeFB5S05uY2VzNDFyc0xsdFJfcnR2N2hnVDFFVXk?oc=5",
-      "affected_assets": [
-        "Tata Sons",
-        "Tata Investment Corporation",
-        "NBFC Sector"
-      ],
-      "asset_type": "stock",
-      "sentiment": "bearish",
-      "confidence": 0.75,
-      "reasoning": "Stricter regulatory compliance and governance oversight imposed by the Reserve Bank of India on upper-layer NBFC structures could complicate promoter shareholding and holding company frameworks. Scrutiny on major conglomerate trusts introduces near-term administrative overhang and governance friction. Investors are likely to price in potential compliance hurdles and corporate restructuring burdens.",
-      "action": "risk_alert",
-      "category": "policy"
-    },
-    {
-      "headline": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message - KTVN",
-      "source": "KTVN",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZGRXRVZkellvSjRMY1EtRmg3NW1QS3BOYmpBbVRJTlZqU19PUWR3MGkzWDZvZ1BGVXlGdURyWVRjNXZuOVp3NkZZYkxRWXpaaFIwWGxUUUkxZk9GdVN3N201eE9jeGtvUkozOVlIVnp1ZlBpMTgwcV9tX3RxSVVyN2xydjlpb0llYnpMaTVyUkMwN2NtVm5SNUlhcHJqRFJtWnQ0RG91VmxyMVNFUUlTV3J3Z2lCbWJBaXk5X1RPdHFOVW4xWnNCYS1XbXNMMEMxV2w1c2lZcHMtek5JZnpjQW0ySmZpMUE2Z2xpXw?oc=5",
+      "headline": "Fitch projects India's GDP growth at 7% in 2027 and 6.7% in 2028 - BusinessLine",
+      "source": "BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWNwZmtzcjhmcy1ER28wbkRqZFdPeVNfWGxuMmxvbXJEUldkWVFRZ0hIN0V4MmRTSHducnJyZXhBbXZINl9FbU91QmVtajNDY0xNMWRmLWs4ek1zdlpRV28zQUFValJpWEZNRmpRYXJvUzh5MU5adFlpSm9iUjAxWDJ1bnpsUnJsQkJLS2E5SUNYMUF1TXp4S2I5V2VlbWJmbV9keEdvVlp3cGtVSEZOclh0TmczSmJSMnfSAcABQVVfeXFMT0NEcFE0WmpLSk9Ock54NEx4VENlb3hBa0treEhJZ3pnR0lVemxOdHFWXy1JWXd4OURPMzNlVlZGLTRvQWt2WHpFbEdtR0NBRnNfeEx3SV8xbkhncE9jNVdzSVdybGlsUW9rQVVFbFFXcmtvZVJSd1VqcmQtWmVpWC1WRG1aY0x3b00xSnhhcm1QN0RqWUswUDZONG8tX2FQdmEwY1NUYzhtX1JyOW5ONFNCbzI2cUdWaWs0aFh0d0hF?oc=5",
       "affected_assets": [
         "Nifty 50",
-        "TCS",
-        "Infosys",
-        "Indian Exporters"
+        "Sensex",
+        "L&T",
+        "State Bank of India"
       ],
       "asset_type": "macro",
       "sentiment": "bullish",
-      "confidence": 0.7,
-      "reasoning": "A formal bilateral trade accord between Canada and India removes persistent geopolitical headwinds and enhances institutional investor confidence. Lower cross-border tariffs and relaxed services friction expand export opportunities for Indian IT, textiles, and agricultural commodities. The agreement also provides a predictable regulatory channel for long-term foreign direct investment into Indian core infrastructure.",
+      "confidence": 0.75,
+      "reasoning": "Fitch's robust medium-term GDP forecasts reinforce India's positioning as one of the fastest-growing major economies globally. Stable long-term expansion supports domestic infrastructure capital expenditure, credit growth, and corporate earnings visibility. This provides institutional investors with fundamental justification for continued strategic allocations into domestic cyclicals.",
       "action": "watch",
-      "category": "geopolitical"
+      "category": "macro"
     },
     {
-      "headline": "Gold crashes 29% from 2026 peak of ₹1.8 lakh to ₹1.27 lakh: Is worst behind or will 2027 bring a golden comeback?",
-      "source": "LiveMint",
-      "url": "https://www.livemint.com/market/commodities/gold-crashes-29-from-2026-peak-of-rs-1-8-lakh-to-rs-1-27-lakh-is-worst-behind-or-will-2027-bring-a-golden-comeback-11797088751453.html",
+      "headline": "HDFC Bank, ICICI Bank, SBI: Global Investors Are Warming To India. Which Banks Could See Fresh Foreign Money? - NDTV Profit",
+      "source": "NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQkszT2Z2cmpMQWl1VTNnSXY5MVFVQ0FVdG9uWG40MEpIT2RmWnZuM1RrSHFFT29KZ2JHdlVBWE44U29WdFdnN3NnVmtieFpvM1NiQ05tWlB0Z0pGYVlSaWdSRG01a1hYbk92NWhQUXAxZzBSZDc2NkI2TGF2TzhLd2loMEJsT2lJOHA2UlFmZklZYXYzYkJfTDMtQnEwLV9rdkxpeXFhODhSeER2dVNVTGM3ZmtmQ25LdTZtX1BIeE80UXpEXy1IcmNPOVpEc0V3YkdYbzVlN19LODBhN0g2UThHNlZ0SlZfdEdGTDIyc2JSRzJsbWZuRFlWONIBgwJBVV95cUxQNnFfa3RpUW1lbXpBRzIxdzBqd3EtX0gzNHBfVGFQbVFtRHRKWHFyN013ZXdXMUdPcUdoWHl3clI0SU03Rk1RN3JJQmZGbzdQOHVPWTNkc1ZnRnJpa1FaS05LS2NRa2NpekpVWnJQN052b3otTDNodTAyajc4SkpnNTlScUFaU0dQa2pUYjYyTUJ4TkY5OW9kLThzQmpNdWVlV0x1ajc3cjZ0ZDlrSWlWXy1zTXM2ejYxRjRWdmpBMmM2SjJ1UDM0eXJVR2dHeTNpQzlWcU9rWk8xQ0s4S2M2YVJWaTJBZzFTSHRfUklKRXNPTE1qTXVxMFNodkhfc0tNZTBJ?oc=5",
+      "affected_assets": [
+        "HDFC Bank",
+        "ICICI Bank",
+        "State Bank of India"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.78,
+      "reasoning": "Renewed foreign institutional investor interest in frontline Indian lenders serves as a strong liquidity catalyst. Frontline private and PSU banks possess resilient balance sheets, expanding retail credit, and reasonable valuations relative to their growth profiles. Continued FII rotation into large-cap banks is expected to drive broader index performance.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Gold slips on Fed rate-hike fears - برق الإمارات",
+      "source": "برق الإمارات",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NNE1QNEhhOXVaUV9rZ2t3aXR0TUNFSkE5T0w4OW5BeWx1UFpHckstdnF0cVdZeUdzbEJmdFBSVlRhbU5qZ2stNnRnUElORHRiWkZQbkd5OWFoY0J2TEs5VDVDazRTNFF1QkVhN0tOOUNkNkdXaFRWZ29PMA?oc=5",
       "affected_assets": [
         "Gold",
-        "Titan Company",
-        "Muthoot Finance",
-        "Manappuram Finance"
+        "MCX Gold Futures"
       ],
       "asset_type": "commodity",
       "sentiment": "bearish",
-      "confidence": 0.82,
-      "reasoning": "A massive 29% drawdown in gold prices creates substantial collateral stress and portfolio liquidation pressures for gold-loan specialized NBFCs. Disinflationary tailwinds and elevated real policy yields reduce the hedging premium historically enjoyed by precious metals. Weakening underlying asset values will likely compress loan-to-value cushions and dent short-term retail demand.",
-      "action": "risk_alert",
+      "confidence": 0.7,
+      "reasoning": "Persistent expectations of prolonged higher interest rates from the US Federal Reserve dampen the appeal of non-yielding bullion. A stronger dollar and elevated bond yields make holding precious metals fundamentally less attractive in the short term. Precious metals are likely to experience range-bound or downward pricing pressure until monetary policy pivot signals materialize.",
+      "action": "watch",
       "category": "commodity"
     }
   ],
