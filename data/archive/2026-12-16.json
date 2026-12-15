@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T01:35:47+05:30",
+  "market_pulse": {
+    "bullish": 3,
+    "bearish": 2,
+    "neutral": 0
+  },
+  "insights": [
+    {
+      "headline": "India’s unemployment rate falls to 4.7% in November, urban joblessness at one-year low",
+      "source": "Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTlduZlU4MjhNS3hLdjRxblNYTW9SZmFTNzktNFpvYzJwaWtDQXdJaEZUVXFzYjhHY2trOHF2N3RXUHZrcUtVQ1cwQUZLS1o0cjBJVUlzU0xjMGx5cW1iWlBKckpTNEZmcm8wS3UtclN6cFhUalVZZmZlRkg0b2xTdHhfbTcyd3JJSzdmNzIzTWpGWGk3WTliOXZkekdDWDVOaFF5Y0l2dVFwX2h6UVRmcjdzekVkenhTZzVSRzJ2aWtOaWNyb3dQenlyVVVydl9BZEVRV3JPRTHSAd4BQVVfeXFMTUpQNEVLaUJoVF9jdHFSbjg4ZU16QmpLOHJWbDBCdzRKTzdyZldMMTc2Z28tMGpyd241VnBwNkZOVjFQWC1Nb3E2Z0NkaFZ1cVRtM3JnMmo5SmlkNUE3dHdsMDV1aHRheHE3N2twVFp1R0UyWF9rLXByV0lBR1RxRmx5ak16TG1kci1NcEUxNWZNNi1kTHpLN0VhaUFZellPaTM1YVdndVM4Zk81V2s2T1lwN3NoMHMtZFdWODF5dE82VER0OU9fTUs4UWRkVXRoTDdkeHdkTklJWVBHNTdn?oc=5",
+      "affected_assets": [
+        "Nifty 50",
+        "INR/USD",
+        "Consumer Durables Sector"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "A drop in nationwide unemployment alongside a one-year low in urban joblessness indicates sustained domestic economic health and consumer purchasing power. This macroeconomic strength provides strong underlying support for Indian equities and urban demand sectors.",
+      "action": "buy_opportunity",
+      "category": "macro"
+    },
+    {
+      "headline": "BlackRock fund to invest additional $162.7 million in India's Aditya Birla Renewables",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/blackrock-fund-to-invest-additional-162-7-million-in-indias-aditya-birla-renewables/articleshow/136759136.cms",
+      "affected_assets": [
+        "Grasim Industries",
+        "Aditya Birla Capital"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.9,
+      "reasoning": "Institutional funding of $162.7 million from BlackRock's infrastructure fund strengthens Grasim Industries' renewable venture capital structure. The capital infusion boosts growth prospects for India's green transition and unlocks balance sheet value.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "JP Morgan, Jefferies cut S&P 500 targets as AI risks and Fed uncertainty cloud outlook",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
+      "affected_assets": [
+        "S&P 500",
+        "TCS",
+        "Infosys",
+        "US Tech Stocks"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.82,
+      "reasoning": "Target cuts by major Wall Street brokerages reflect growing skepticism around AI capital expenditure returns and tight Fed monetary policy. Negative international market sentiment could drag global growth equity valuations, including Indian IT exporters.",
+      "action": "risk_alert",
+      "category": "macro"
+    },
+    {
+      "headline": "Oil prices fall as traders weigh supply surplus against geopolitical risks",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZi1CRmJBdWMyc2QzQkpKODAwcDBEUzNsUFE2Y3N1dDBpM2c4eHVheXRtT3hsaXVGU2ZOOUJsbGdCcUpydVBQQld5bHJyblhMbE82MGxWRXdfM0ZtSDl1WXRVWXVUQldHWlRqZXRZcGU2dXhOYmE0ZXZzRDZPTFZjaTZDbE1ramxWbWtnY25oRHFOeWt0ZkphMXRjdVZwYVZSSVRGZHptWV9zVGdsYVhZdWlseTdXTFBtYlh1U3hzMjRwaVl0X3B0U1lwQzJUNkNkTkJ5eVF0elM1OGt2eEhORGZ30gHnAUFVX3lxTFB1MDZaNTdMSDR3WWY0bUREVHRCY2UtQ2EyZXlNYVV0ejd3OU5yVW51TzBPTldISGtmOGRldkUzVndMcXJ4X0lwbjdQbWUzdER3cUFmU0xpNEZXbkV4RXNTTGVKd2RobWRVUFNiaEVZT1hnazJKMWg0YXJLMWgzeHZ2WGhUWHIyTlNOWUNBWWR4dkpvTXZCRU5JQ3A2RzVIa3pRcUZNOVRnT2NRR1VOTWUtRWhYTkFWbHpSb1ZSakhoVTd6ek5pNXVYeDFQeGE4eXQ3Vjg1RXRtclhSTTZjazR0SWc3UkZXZw?oc=5",
+      "affected_assets": [
+        "Brent Crude",
+        "WTI Crude",
+        "BPCL",
+        "HPCL"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bearish",
+      "confidence": 0.78,
+      "reasoning": "Concerns over an impending global supply surplus are overriding geopolitical supply disruption premiums. Lower crude prices directly weaken commodity realizations while acting as a tailwind for Indian oil marketing companies and paint manufacturers.",
+      "action": "watch",
+      "category": "commodity"
+    },
+    {
+      "headline": "Here's why Kotak Neo has 'Buy' rating on Tata Motors CV; 'ADD' on CAMS",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdzk1dWdQTVdvU3lHNV9XTnpsU1JTS1BKQkxBX1VoaDU0cFdUbUo0Y1hvejFabHgzVTlEVTlhWXpLVzdFekhRYVJ3dHdCS18xVEhOaU9fZ0oxallZRkFqblN2bHljTVQ4M3NORENMbE05UV90Z2pqekk1UDBlTzAzUTcxSi1YcVRoSGt3b2JwZ0NTd1p1YmQ3em8tY3pJaDR0YndqN0c1Vk8tdVdndGN0U0RoQ2gwNnRsVllndHpyMHZ6QUl6THpZUHRNblPSAdIBQVVfeXFMT2Rqd1lucmtrOUxiS2NKdUhxNmJ3WjNFcS1EbHk1TjBUc1_sUjRvUTBmSVY2bkZxWmRKUElNVjBCLXU4cDY1T2JGQk1LS2dGZ202cFlJc0JOTTJ6Z1ZXcTVZMzB1X2RRXzI2cTVxeENPS01Ua3gta0lESGcyanZRT0syMlF4RnpEcTVsZmtMVDRzejNMTDhHODhGdXlWRmh5VjNoLURPWmt0OFlXSEIxZHp0WUR3NFZZOU1QbjkwYWZRR1NWUlVDeC1seFVpNnlHeUVn?oc=5",
+      "affected_assets": [
+        "Tata Motors",
+        "CAMS"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.75,
+      "reasoning": "Brokerage upgrade focusing on Tata Motors' commercial vehicle segment highlights improving fleet demand and operating margins. Continued domestic infrastructure spend provides solid structural tailwinds for the stock.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}
