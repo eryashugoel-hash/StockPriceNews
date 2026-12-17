@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T12:29:33+05:30",
+  "market_pulse": {
+    "bullish": 1,
+    "bearish": 4,
+    "neutral": 0
+  },
+  "insights": [
+    {
+      "headline": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
+      "affected_assets": [
+        "Brent Crude",
+        "Indian Sovereign Bonds",
+        "Nifty 50"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.85,
+      "reasoning": "Surging crude oil prices to $88 per barrel directly threaten India's trade balance and elevate imported inflation risks. This spike pushes sovereign yields higher and tightens domestic liquidity conditions, negatively impacting equity market sentiment. Sustained geopolitical tensions in the Middle East heighten downside risks for energy-intensive sectors.",
+      "action": "risk_alert",
+      "category": "geopolitical"
+    },
+    {
+      "headline": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
+      "affected_assets": [
+        "INR/USD",
+        "Nifty 50",
+        "FII Inflows"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "The domestic currency's sharp depreciation to record lows against the greenback amplifies imported inflation pressures and widens the current account deficit. Persistent foreign portfolio outflows are likely to intensify as the dollar index strengthens. This dynamic limits the Reserve Bank of India's flexibility to ease monetary policy.",
+      "action": "risk_alert",
+      "category": "macro"
+    },
+    {
+      "headline": "India-EU FTA: TCS To Aurobindo Pharma - 10 Stocks With Big Europe Exposure To Watch On Thursday",
+      "source": "NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM3Nxd3hNUGstRTlQT3F0RG52dWZpUllTWlItam1TZWR5cTFsWmNGUWMxSEZRbmhoZWg1UVQ4bEdlUWRtTFBHRThyWHpWeWNWcVBhT04wcFhWMllDYTRyVjBEbzdiTDRDQjBnd25pRi1NYnktRXpBemNEMlV1ZGVUSU1sRjJORXJhQnh1WkZSdkF2czF6cUQ0VTRnWHBlWFM0SGJxc1dSTXBkbkNDNGhOTkpPbUhPbUJtVU5MMFRSaVAzeVdaSDF0eG5FQzl2ZzFqRHpBRW1VVHhyaXlNaFlZckd3N2_SAewBQVVfeXFMT1FaTmE4SkpGMnk3SjRmUDgzQ2NkdEVBLXQ2dGozX1FTNjlpTkZLUGZLN3Y4YjYySXNpLTVMMDFFZG1SOTlKdTRjaFVrM294OUpGTEJCcTF6RThhZ3pITThQWHl5cWZnZW13NFR3NzR5TkRFWl9Yd3hIVVdiaDlESzFNazJ6aExoZ2NVTWVvcjJmTlhQUTlBclg2ZkpwSjZMSklIMy1sVnVPakdrVENsNWdqb0ZLSzNBLTZfdzVTNTlOQ090eHg2c21BU3pSZUhBMjhmMWpWTVlzQVo2dnZadTdyN3MwOGRPaW5Mckc?oc=5",
+      "affected_assets": [
+        "TCS",
+        "Aurobindo Pharma",
+        "Infosys"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "The historic trade agreement between India and the European Union establishes tariff relaxations and smoother service export flows across European borders. Key exporters such as IT services and pharmaceuticals stand to expand their market footprint with reduced regulatory friction. This development materially improves long-term revenue visibility for Europe-facing Indian corporations.",
+      "action": "buy_opportunity",
+      "category": "policy"
+    },
+    {
+      "headline": "Infosys, TCS, LTM shares: Why are IT stocks falling? 3 reasons behind Nifty IT's 8% sell-off in 6 sessions; Explained - Livemint",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMUlVS1o0THN2ekp2Y0YyeGhxQ0w4eHl2di15LTJja2duUG1KaV9oX3V0bzJQakVGeDlpcDd1TjlHc3NpU0c5cVE4NGZNX2I0dzF1aE1TNzMyVUhiMXJWa0RRSkh1WU5sU1diV1Q2bjdQYnh6S3BMMEEzOEZQeVFUQTE5cURDamlVbWZkbjQwdEpBZ2tNOEZyZ3A3RFBiYXZFS0hCb25fd2JycHZDb0tKakh3eWxwVkVaZjY1SnBPVzJwU2ZDclVzcXBlTzJRTWRVelp3bHowem5wSXc1dW5yaW02a0tkbTdkMnVaUjF3QjNIYmpWcTJjd0xzenkxcE5XdExMekhfd2FLeUFI0gGSAkFVX3lxTE5uQldYcVFnbVpEa0t2RzFRVFB6UEQ5Q0RwWWRIdGJqRkZlbFJERmVuY2RDTHBOQl92bF9FUW9ib2N0c3Jic1owdklLX0l5R3pnYmZ2NDVjYkxRalFZVTctYzhxWmZaaDQ5cFFZR3A3cmh3cUJwM0J3TnBpUTN5N3kyNHBOOW85dXdiV2hoZDF6djUycFVvdjN0SFZndm5kRlZXRUZibGdPZW5pSzVRdndhcTgxNlVJYzR4b1I5YTlHQTVOMGFJaFN3aVhHV0tjM3dSYzBlcE1QalppZ3lhd0lBRkd5Vm5YZWplRjdBWmdsV1hLeUZpTV9KMWFCcEJ0Z0xUT3lfcEJyZDlZQkNCQmdkMnc?oc=5",
+      "affected_assets": [
+        "TCS",
+        "Infosys",
+        "LTIMindtree"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.85,
+      "reasoning": "Indian IT majors continue to face sustained institutional selling pressure due to weak client discretionary IT spend and valuation multiples recalibration. Lingering concerns over Western corporate enterprise budgets ahead of major global tech earnings amplify downside risks. Margin expansion remains difficult amid persistent project postponements and high wage floors.",
+      "action": "risk_alert",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Gold rates fluctuations impact: IIFL Finance vs Muthoot vs Manappuram shares - JPMorgan warns of worst quarter in 20 yrs",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/stock-market-news/gold-rates-fluctuations-impact-iifl-finance-vs-muthoot-vs-manappuram-shares-jpmorgan-warns-of-worst-quarter-in-20-yrs-11797486913725.html",
+      "affected_assets": [
+        "Muthoot Finance",
+        "Manappuram Finance",
+        "IIFL Finance"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "Heightened volatility and downward pressure on gold collateral prices threaten loan-to-value cushions for non-banking gold financiers. JPMorgan's warning points to severe margin compression, subdued loan book expansion, and prospective asset quality stress over the next two quarters. Investors face heightened downside risk as default rates and auction frequencies could pick up.",
+      "action": "risk_alert",
+      "category": "stock_specific"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}

@@ -1,87 +1,90 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T17:38:05+05:30",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T12:29:33+05:30",
   "market_pulse": {
-    "bullish": 2,
-    "bearish": 3,
+    "bullish": 1,
+    "bearish": 4,
     "neutral": 0
   },
   "insights": [
     {
-      "headline": "IT Stocks In Red: TCS, Wipro, HCL Tech, Infosys, Others Fall. Nifty IT Down For Fourth Straight Session",
-      "source": "شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuUFNURDBKM2ljb0dCeF9uYm1rRjlsWFRVNnJ3T3VzNDJzbjhvdTNYckU2X1p2QVVxVkhYMzM4SDlReTFzU3BfaENndjBLR1hieF9N?oc=5",
-      "affected_assets": [
-        "TCS",
-        "Infosys",
-        "Wipro",
-        "HCL Tech",
-        "Nifty IT"
-      ],
-      "asset_type": "stock",
-      "sentiment": "bearish",
-      "confidence": 0.85,
-      "reasoning": "Prolonged selling across top Indian IT exporters reflects growing investor caution over global tech discretionary spending and currency volatility. Consecutive multi-day losses indicate institutional de-risking in large-cap software services. This sustained weakness dampens near-term valuation multiples for the entire sector.",
-      "action": "risk_alert",
-      "category": "stock_specific"
-    },
-    {
-      "headline": "India's Tata Motors PV to invest $435 million in new plant in expansion push",
-      "source": "marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMkwxV0NvUGJxd1VCVVhhNjBqMTJycVdxZHkxXzBBNGhPZHVaNHotREgtMlY3LWNWQml4dTZqb0ZjbmNKSWVsUm9LYVlleFFHRGtUZEM4N283VDlPTmk3WTI3RS03NWozdVl5WUlWZkpBV0gwcGFNTGFUcHU5dVBudW9LS1V2NWVhMnFaZllOZTJScnJIdWNwMGtBaTRwMG81cWtyLXBsVzJqYkxISFhFd01QQTFsdTMzQ1FGRXBxSWhVZXNDY3c?oc=5",
-      "affected_assets": [
-        "Tata Motors"
-      ],
-      "asset_type": "stock",
-      "sentiment": "bullish",
-      "confidence": 0.8,
-      "reasoning": "A $435 million capital expenditure plan reinforces Tata Motors' dominant stance in expanding its passenger vehicle and EV production capacity. This long-term capital deployment signals robust domestic demand visibility and margin sustainability despite near-term auto cycle fluctuations. Investors will view the committed expansion as structurally positive for forward revenue growth.",
-      "action": "buy_opportunity",
-      "category": "stock_specific"
-    },
-    {
-      "headline": "Rupee sheds 12 paise to settle at 92.11 against US dollar",
+      "headline": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
       "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar/articleshow/136788176.cms",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
       "affected_assets": [
-        "INR/USD",
-        "Nifty 50",
-        "Crude Oil"
+        "Brent Crude",
+        "Indian Sovereign Bonds",
+        "Nifty 50"
       ],
       "asset_type": "macro",
       "sentiment": "bearish",
       "confidence": 0.85,
-      "reasoning": "Depreciation in the Indian rupee to historic lows increases imported inflation pressures, specifically elevating crude oil procurement costs. This depreciation threatens domestic corporate operating margins and risks triggering further foreign institutional portfolio outflows. Central bank intervention may be required to prevent escalating currency volatility.",
+      "reasoning": "Surging crude oil prices to $88 per barrel directly threaten India's trade balance and elevate imported inflation risks. This spike pushes sovereign yields higher and tightens domestic liquidity conditions, negatively impacting equity market sentiment. Sustained geopolitical tensions in the Middle East heighten downside risks for energy-intensive sectors.",
+      "action": "risk_alert",
+      "category": "geopolitical"
+    },
+    {
+      "headline": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
+      "affected_assets": [
+        "INR/USD",
+        "Nifty 50",
+        "FII Inflows"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "The domestic currency's sharp depreciation to record lows against the greenback amplifies imported inflation pressures and widens the current account deficit. Persistent foreign portfolio outflows are likely to intensify as the dollar index strengthens. This dynamic limits the Reserve Bank of India's flexibility to ease monetary policy.",
       "action": "risk_alert",
       "category": "macro"
     },
     {
-      "headline": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
+      "headline": "India-EU FTA: TCS To Aurobindo Pharma - 10 Stocks With Big Europe Exposure To Watch On Thursday",
+      "source": "NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM3Nxd3hNUGstRTlQT3F0RG52dWZpUllTWlItam1TZWR5cTFsWmNGUWMxSEZRbmhoZWg1UVQ4bEdlUWRtTFBHRThyWHpWeWNWcVBhT04wcFhWMllDYTRyVjBEbzdiTDRDQjBnd25pRi1NYnktRXpBemNEMlV1ZGVUSU1sRjJORXJhQnh1WkZSdkF2czF6cUQ0VTRnWHBlWFM0SGJxc1dSTXBkbkNDNGhOTkpPbUhPbUJtVU5MMFRSaVAzeVdaSDF0eG5FQzl2ZzFqRHpBRW1VVHhyaXlNaFlZckd3N2_SAewBQVVfeXFMT1FaTmE4SkpGMnk3SjRmUDgzQ2NkdEVBLXQ2dGozX1FTNjlpTkZLUGZLN3Y4YjYySXNpLTVMMDFFZG1SOTlKdTRjaFVrM294OUpGTEJCcTF6RThhZ3pITThQWHl5cWZnZW13NFR3NzR5TkRFWl9Yd3hIVVdiaDlESzFNazJ6aExoZ2NVTWVvcjJmTlhQUTlBclg2ZkpwSjZMSklIMy1sVnVPakdrVENsNWdqb0ZLSzNBLTZfdzVTNTlOQ090eHg2c21BU3pSZUhBMjhmMWpWTVlzQVo2dnZadTdyN3MwOGRPaW5Mckc?oc=5",
       "affected_assets": [
-        "Reliance Industries",
-        "Mahindra and Mahindra"
-      ],
-      "asset_type": "stock",
-      "sentiment": "bearish",
-      "confidence": 0.75,
-      "reasoning": "A weight reduction by a major global brokerage like Jefferies creates immediate institutional supply overhang on heavyweight Reliance Industries. Portfolio rotation out of mega-caps toward selected cyclical plays shifts benchmark market dynamics and limits Nifty upside in the short term. The capital reallocation reflects selective rotation rather than broad market optimism.",
-      "action": "watch",
-      "category": "stock_specific"
-    },
-    {
-      "headline": "BlackRock fund to invest additional $162.7 million in India's Aditya Birla Renewables",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/blackrock-fund-to-invest-additional-162-7-million-in-indias-aditya-birla-renewables/articleshow/136759136.cms",
-      "affected_assets": [
-        "Grasim Industries"
+        "TCS",
+        "Aurobindo Pharma",
+        "Infosys"
       ],
       "asset_type": "stock",
       "sentiment": "bullish",
-      "confidence": 0.85,
-      "reasoning": "Substantial capital injection from BlackRock's infrastructure fund provides direct valuation validation and growth capital for Grasim's renewable energy platform. This investment accelerates clean energy capacity addition while de-leveraging parent balance sheet obligations. Such institutional backing enhances shareholder value and long-term ESG-driven earnings multiples.",
+      "confidence": 0.8,
+      "reasoning": "The historic trade agreement between India and the European Union establishes tariff relaxations and smoother service export flows across European borders. Key exporters such as IT services and pharmaceuticals stand to expand their market footprint with reduced regulatory friction. This development materially improves long-term revenue visibility for Europe-facing Indian corporations.",
       "action": "buy_opportunity",
+      "category": "policy"
+    },
+    {
+      "headline": "Infosys, TCS, LTM shares: Why are IT stocks falling? 3 reasons behind Nifty IT's 8% sell-off in 6 sessions; Explained - Livemint",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMUlVS1o0THN2ekp2Y0YyeGhxQ0w4eHl2di15LTJja2duUG1KaV9oX3V0bzJQakVGeDlpcDd1TjlHc3NpU0c5cVE4NGZNX2I0dzF1aE1TNzMyVUhiMXJWa0RRSkh1WU5sU1diV1Q2bjdQYnh6S3BMMEEzOEZQeVFUQTE5cURDamlVbWZkbjQwdEpBZ2tNOEZyZ3A3RFBiYXZFS0hCb25fd2JycHZDb0tKakh3eWxwVkVaZjY1SnBPVzJwU2ZDclVzcXBlTzJRTWRVelp3bHowem5wSXc1dW5yaW02a0tkbTdkMnVaUjF3QjNIYmpWcTJjd0xzenkxcE5XdExMekhfd2FLeUFI0gGSAkFVX3lxTE5uQldYcVFnbVpEa0t2RzFRVFB6UEQ5Q0RwWWRIdGJqRkZlbFJERmVuY2RDTHBOQl92bF9FUW9ib2N0c3Jic1owdklLX0l5R3pnYmZ2NDVjYkxRalFZVTctYzhxWmZaaDQ5cFFZR3A3cmh3cUJwM0J3TnBpUTN5N3kyNHBOOW85dXdiV2hoZDF6djUycFVvdjN0SFZndm5kRlZXRUZibGdPZW5pSzVRdndhcTgxNlVJYzR4b1I5YTlHQTVOMGFJaFN3aVhHV0tjM3dSYzBlcE1QalppZ3lhd0lBRkd5Vm5YZWplRjdBWmdsV1hLeUZpTV9KMWFCcEJ0Z0xUT3lfcEJyZDlZQkNCQmdkMnc?oc=5",
+      "affected_assets": [
+        "TCS",
+        "Infosys",
+        "LTIMindtree"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.85,
+      "reasoning": "Indian IT majors continue to face sustained institutional selling pressure due to weak client discretionary IT spend and valuation multiples recalibration. Lingering concerns over Western corporate enterprise budgets ahead of major global tech earnings amplify downside risks. Margin expansion remains difficult amid persistent project postponements and high wage floors.",
+      "action": "risk_alert",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Gold rates fluctuations impact: IIFL Finance vs Muthoot vs Manappuram shares - JPMorgan warns of worst quarter in 20 yrs",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/stock-market-news/gold-rates-fluctuations-impact-iifl-finance-vs-muthoot-vs-manappuram-shares-jpmorgan-warns-of-worst-quarter-in-20-yrs-11797486913725.html",
+      "affected_assets": [
+        "Muthoot Finance",
+        "Manappuram Finance",
+        "IIFL Finance"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "Heightened volatility and downward pressure on gold collateral prices threaten loan-to-value cushions for non-banking gold financiers. JPMorgan's warning points to severe margin compression, subdued loan book expansion, and prospective asset quality stress over the next two quarters. Investors face heightened downside risk as default rates and auction frequencies could pick up.",
+      "action": "risk_alert",
       "category": "stock_specific"
     }
   ],
