@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T11:48:37+05:30",
+  "market_pulse": {
+    "bullish": 2,
+    "bearish": 2,
+    "neutral": 1
+  },
+  "insights": [
+    {
+      "headline": "Accenture Q1 results impact: How Infosys, TCS, HCL Tech and other IT stocks reacted; here's what investors need to know - Livemint",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQU9uSWd5R0RUUnc0OF92ZTNIU2ZpVDMxRVhSZXE5SFRMd1F6b1V4THR4ZzBGMjdQNEZRWlVrOW90MUlVRERIUjdJX0xrZC10Y0FSVUt0emJodU4yblh3b18wMXdadU95aktiYWJ2Y09VX1c1MXZDbzhhQTliY0ZBRVhoX193R3NEUThLLWE1OTdobW56N2NoeF9WRVlMMmpDSWo2TWpOT29xdGlHZDBkanVXdEdkemFmUW9jSzI2SUtxaGtOdFNZYm9GU0NMOUtEdy1MYWdfRFVMZFNJcFlXYmhNQ0hrMFhGZWljcEU2cjNxUkJvVGlEUUZFQjhoUm5TdFZab3lOSjYxSXZob0ljQjdn0gGXAkFVX3lxTFBQSzkycWdnSEhPS2M2c1l1bFZ5QjA0UjFFMHo4R2gtV20zbndxSkpvNlZ6T1FxamlDME5sMWtQOVBpd0NDRzdMQ1lBMlB3a2drWjhxUklXcEpxNjU5RWdsVlY3TXF1WXZuN2libmZVOERJVThHNjNlcGFGN0xpMUJISWw0MFVGLVlpZFZFaEw5WXBacFQ2LUF1TVVhMUpnNThmcmxieXF6Ukd4YmdzQUcwdTBoTTJXVkdWWTlzcENuZzFxUlRQQUhMenQtVnNsbnUtOGVCVEUzTHY0aXFNbkFiS1ZiMEVoSEllbDk2V0hFQl8zZVRwQTlpWDRzRVFLb1ZZTXNoX1FrX2Y4YzRFWU8yYS1nbEVWQQ?oc=5",
+      "affected_assets": [
+        "TCS",
+        "Infosys",
+        "HCL Tech"
+      ],
+      "asset_type": "stock",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reasoning": "Accenture's quarterly earnings serve as a bellwether for broad discretionary IT spending and deal pipelines among Indian IT majors. Subdued corporate tech spending signals that top-tier Indian IT service providers may experience a protracted turnaround in billing rates. Investors should await clearer forward guidance on enterprise deal sizes before taking aggressive positions.",
+      "action": "watch",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Tata Motors PV to increase prices by up to ₹35,000 across cars and SUVs from January 2027; shares fall 31% YTD - Upstox",
+      "source": "Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQY09Rc1pLMDlnVnpJTXUxN2w1ZVlqRVlkMnkzVFBNTzlUTWZOa3dlWk9ETnZuNGJfaTFFWElBMFc0VkpTc1NGZ1dOcWN5ek9HbV9KMmFod3BtbWNUa2d5djNwbkVHbmtsT3VHWldDZV9iQU1UdEV3ZDV0SmtQQ2Z1VXM4LVNxM19tUnRSYy1nUldEYlB2XzBfUFlEUWFoZ1pvTks2NG82NzctTjRkYzBNNEFfak1PNnpqbmpkdU8xckpKckVoX1JPaG16S0VuZ25MSXBweURkdG9TRS1ibVpvYTlpNmMxdnQwenYxRW5tTFVXdnB0d3NUSDZJYw?oc=5",
+      "affected_assets": [
+        "Tata Motors"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "Price hikes reflect mounting input cost pressures rather than healthy consumer demand expansion. With shares already suffering deep year-to-date declines, persistent cost inflation could dampen volume growth in entry-to-mid consumer segments. Margin protection might come at the expense of near-term market share in domestic passenger vehicles.",
+      "action": "risk_alert",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "HAL, Paras Defence, MTAR: Defence Stocks Gain 26% In 2026, But PSU Giants Lag As Exports Hit Record Rs 38,424 Crore - NDTV Profit",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/markets/hal-paras-defence-mtar-technologies-bel-unimech-aerospace-defence-stock-gains-26-percent-in-2026-but-psu-giants-lag-as-exports-hit-record-rs-38-424-cr-12481066#publisher=newsstand",
+      "affected_assets": [
+        "HAL",
+        "Paras Defence",
+        "MTAR Technologies",
+        "BEL"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "A record expansion in Indian defence exports underscores structural tailwinds and multi-year order-book durability for domestic aerospace and defence manufacturers. The broadening demand base enhances operational leverage and offsets domestic execution bottlenecks. Mid-tier specialized engineering suppliers are well-positioned to capitalize on international subcontracting contracts.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Rupee edges down, volatility expectations dampen - Economic Times",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-edges-down-volatility-expectations-dampen/articleshow/136819057.cms",
+      "affected_assets": [
+        "USD/INR",
+        "Crude Oil",
+        "Indian Equities"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "A softening rupee pressured by elevated crude oil prices and sustained corporate foreign exchange demand threatens India's current account balance and imported inflation. Persistent domestic currency weakness limits the central bank's latitude to ease monetary policy, increasing borrowing costs across import-heavy sectors. Continued weakness also raises the hurdle rate for net institutional foreign capital inflows.",
+      "action": "risk_alert",
+      "category": "macro"
+    },
+    {
+      "headline": "U.S. jobless claims fall to 181,000, lowest in 57 years - qz.com",
+      "source": "qz.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSFJXSnRoZGJqRjd1SW9YM0R4aDFqWjc2T2pHelIzdkpHcXhxaFNabjhIaXJWUGZuWm1yWERtNDBWeUYxUm9lVHA5dWhnYzZiUDBwVDNFR045TGdMcXFKUnFVdVFJUGs5WlFuNmhCLWI2X3EtYm5HLWF4LXpKSXhXVFFmUG5mZnAtRnc5VW9VMHB3VG96d082dDlMTVpwVkVmUFZaSldnUTY1TEVTejNLV2dmWHFNUFp6RlJnb3NHN2pzcDRKM1pz?oc=5",
+      "affected_assets": [
+        "US Dollar",
+        "US Treasuries",
+        "Global Equities"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.9,
+      "reasoning": "Unprecedented tightness in US labor claims signals robust underlying macroeconomic resilience and consumption durability. While strong employment pushes out aggressive Fed rate cut expectations, it reduces fears of a global recession and sustains demand for global exporters. Higher terminal yields are fundamentally supported by tangible economic growth rather than supply shocks.",
+      "action": "watch",
+      "category": "macro"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}
