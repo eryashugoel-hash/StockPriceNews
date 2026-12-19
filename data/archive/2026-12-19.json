@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T11:28:16+05:30",
+  "market_pulse": {
+    "bullish": 1,
+    "bearish": 3,
+    "neutral": 1
+  },
+  "insights": [
+    {
+      "headline": "Explained: What Accenture’s Q1 earnings mean for TCS, Infosys, Wipro ahead of Q3. Jefferies, Nomura, other - The Economic Times",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQUnhjb01DMkZiaENYdlFwZVFKSzNoQnljUGJNVEpsXzRPS0R4SGxzeERKTy1jc2Fqc3JoWFZ6TjR6bHN6S3JScWNBek1Pd05feElDZDB1S0xHX1RxV182NDl1cXd2QzVyTXpfRWE5RnNYVklHVEhXSTJuSlRoR3VDaWRrYll4QXUzNkd6WGhkdEdIXzNOYnlIOUF6NEs1TGZILXc5RjNOc0NsV0JaZmhzRmhEd3FrSnF3UHRBMmI5dGxfQmZ4WXV1SjVyNHIxeFR4Q3JKNG5MdllFTGtva2pjZ2JiTzFwRGJtNWFwWGR2WDJVVWxiQ2lTSlgyYWJmdVNHaHpFZkM1eHJmYXB4Xy1XONIBlgJBVV95cUxPYmNmSDdaSmxnb1RPQ2g1OE1yUkExMXoySF8zR3lhN00zVnpLSFRjcWVKMXNfWVF6THg4dmdiWHNXWmgta3lwQ3JLMW5MWXFucG1memM3SVRRaG9ITzM3dTRsekxCV1htTjNmR3ZUVVZTS1l1bXpVV21NRVdoWG1UcmoxekNHMklydGZJYk91MFFyUXVPSFBOd2I2M0EyUU11NERudUVrUWRibDI3Z1liUzIxUmljRGw4cWpSa3liQU12TWJ2YXhOWldpUC00Mk9BcDZ3NzJ5aUV6NE95MHRtRjhSM2V5MGJud0RLMTBvOVRHV3VDd2tESnQ4MVF5V0hoaTFZbHpTNE1HMVJqa3NxeUVXdDVmQQ?oc=5",
+      "affected_assets": [
+        "TCS",
+        "Infosys",
+        "Wipro"
+      ],
+      "asset_type": "stock",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reasoning": "Accenture's quarterly earnings provide an advance read-through on enterprise discretionary tech spending. Major brokerages note that while core deal ramp-ups remain resilient, decision cycles for discretionary projects stay prolonged ahead of Q3. This suggests Indian IT services will witness measured, range-bound performance in the short run.",
+      "action": "watch",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "IndusInd Bank Says RBI Clears HDFC Group's 9.50% Holding - Multibagg AI",
+      "source": "Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2tibGQzNERUUWt6Y19qQmxJZllYb0J5V2d2YlNkb1g4WEljQmo1SHhtMkNwOS1NczdQOFZCcUdsd1BwLWVmVGxLRWNtaWxxSjFNellsMy15dU9jd1JCUzduNHhuUldFa2dFOGd0c2N6cXltOEJlZjd5Tnd0Z2hPclNvWFVaZw?oc=5",
+      "affected_assets": [
+        "IndusInd Bank",
+        "HDFC Bank"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.9,
+      "reasoning": "RBI's regulatory approval enabling HDFC Group to hold up to 9.50% stake in IndusInd Bank acts as a high-conviction institutional endorsement. This clears previous regulatory overhangs and assures substantial long-term capital backing. The development enhances market confidence and provides fundamental support for IndusInd Bank's valuation.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "India bonds end week flat as oil spike spooks bulls",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
+      "affected_assets": [
+        "Indian Government Bonds",
+        "Brent Crude"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.85,
+      "reasoning": "A 4.9% spike in Brent crude prices resulting from Middle East supply threats directly raises India's imported inflation risks. Hardening oil prices reduces room for monetary accommodation and dampens investor appetite for sovereign paper. As a consequence, benchmark yields face upward pressure while bond prices experience negative momentum.",
+      "action": "risk_alert",
+      "category": "geopolitical"
+    },
+    {
+      "headline": "Gold, silver prices today: MCX gold falls  ₹1,944, silver  ₹3,125; is a strong dollar, Fed rate hike fears weighing?",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html",
+      "affected_assets": [
+        "Gold",
+        "Silver"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "A rallying US dollar combined with elevated Treasury yields and persistent Federal Reserve rate-tightening fears continues to pressure non-yielding precious metals. Domestic MCX contracts witnessed steep liquidation as speculative long positions were unwound. Until macroeconomic signals indicate a policy pivot, near-term price momentum remains tilted downward.",
+      "action": "risk_alert",
+      "category": "commodity"
+    },
+    {
+      "headline": "RBI's 50 bps repo hike gets 5-1 backing; MPC divided on policy stance - bfsi.economictimes.indiatimes.com",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUDhsRXJnTV9SY250OU9mUHlUR1ZUUXVmT3ItT0Vac2VyUHc1UURsME1tSWJUYWl4c0ppUTRUdEh6WTVHd0FMa2FxOEtReEFXQngyUnFzSFFVSE9ibzUwWTVLYWJuU3J5cEVPaS1obEhLTWZ1QzFZSl9YQXlSUlo3cFROV1hCU1VvcVJVWnc4NkRLZlk2SkpYZjUtdDg4c3Bfdk0ySUpobnltMWVocGlHdlIxdE8xcHZlRE5Hekp2WkxGeFNEQ1E40gHMAUFVX3lxTE9LVDlXTUhyc3VIY0tTZWljVlRyX0ZTWHF2ZXp0YjBHb3ctME9SVEFOOUR0Tl9NZC0yX3BtN2RWRlY5Z1gyY19nR1owZWp0RFJwVE05TmI3aTRFbnpzOXFtMnVFZjVIa1lTUGVzNEZxaUNXQjRuQjhCcEdxbG1HampxeUhaX3FvTTFIQldDcVpadFlZem1WanhvX2dmLVc2cEp5T0Q4U0F3YVNQbnRLbXRvRzUtcWVUMEo0aU9TYnQ4RkZkM1M3bEtDRmI1Zw?oc=5",
+      "affected_assets": [
+        "Nifty 50",
+        "Nifty Bank"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.9,
+      "reasoning": "A 50 bps rate hike by the RBI MPC indicates a persistent hawkish stance to anchor domestic inflationary expectations. Increased borrowing costs tend to constrain credit growth across retail and MSME segments while exerting downward pressure on equity valuations. Sensitive sectors such as real estate, auto, and NBFCs face immediate headwinds under tightening financial conditions.",
+      "action": "risk_alert",
+      "category": "policy"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}

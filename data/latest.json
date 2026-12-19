@@ -1,90 +1,87 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T11:48:37+05:30",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T11:28:16+05:30",
   "market_pulse": {
-    "bullish": 2,
-    "bearish": 2,
+    "bullish": 1,
+    "bearish": 3,
     "neutral": 1
   },
   "insights": [
     {
-      "headline": "Accenture Q1 results impact: How Infosys, TCS, HCL Tech and other IT stocks reacted; here's what investors need to know - Livemint",
-      "source": "Livemint",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQU9uSWd5R0RUUnc0OF92ZTNIU2ZpVDMxRVhSZXE5SFRMd1F6b1V4THR4ZzBGMjdQNEZRWlVrOW90MUlVRERIUjdJX0xrZC10Y0FSVUt0emJodU4yblh3b18wMXdadU95aktiYWJ2Y09VX1c1MXZDbzhhQTliY0ZBRVhoX193R3NEUThLLWE1OTdobW56N2NoeF9WRVlMMmpDSWo2TWpOT29xdGlHZDBkanVXdEdkemFmUW9jSzI2SUtxaGtOdFNZYm9GU0NMOUtEdy1MYWdfRFVMZFNJcFlXYmhNQ0hrMFhGZWljcEU2cjNxUkJvVGlEUUZFQjhoUm5TdFZab3lOSjYxSXZob0ljQjdn0gGXAkFVX3lxTFBQSzkycWdnSEhPS2M2c1l1bFZ5QjA0UjFFMHo4R2gtV20zbndxSkpvNlZ6T1FxamlDME5sMWtQOVBpd0NDRzdMQ1lBMlB3a2drWjhxUklXcEpxNjU5RWdsVlY3TXF1WXZuN2libmZVOERJVThHNjNlcGFGN0xpMUJISWw0MFVGLVlpZFZFaEw5WXBacFQ2LUF1TVVhMUpnNThmcmxieXF6Ukd4YmdzQUcwdTBoTTJXVkdWWTlzcENuZzFxUlRQQUhMenQtVnNsbnUtOGVCVEUzTHY0aXFNbkFiS1ZiMEVoSEllbDk2V0hFQl8zZVRwQTlpWDRzRVFLb1ZZTXNoX1FrX2Y4YzRFWU8yYS1nbEVWQQ?oc=5",
+      "headline": "Explained: What Accenture’s Q1 earnings mean for TCS, Infosys, Wipro ahead of Q3. Jefferies, Nomura, other - The Economic Times",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQUnhjb01DMkZiaENYdlFwZVFKSzNoQnljUGJNVEpsXzRPS0R4SGxzeERKTy1jc2Fqc3JoWFZ6TjR6bHN6S3JScWNBek1Pd05feElDZDB1S0xHX1RxV182NDl1cXd2QzVyTXpfRWE5RnNYVklHVEhXSTJuSlRoR3VDaWRrYll4QXUzNkd6WGhkdEdIXzNOYnlIOUF6NEs1TGZILXc5RjNOc0NsV0JaZmhzRmhEd3FrSnF3UHRBMmI5dGxfQmZ4WXV1SjVyNHIxeFR4Q3JKNG5MdllFTGtva2pjZ2JiTzFwRGJtNWFwWGR2WDJVVWxiQ2lTSlgyYWJmdVNHaHpFZkM1eHJmYXB4Xy1XONIBlgJBVV95cUxPYmNmSDdaSmxnb1RPQ2g1OE1yUkExMXoySF8zR3lhN00zVnpLSFRjcWVKMXNfWVF6THg4dmdiWHNXWmgta3lwQ3JLMW5MWXFucG1memM3SVRRaG9ITzM3dTRsekxCV1htTjNmR3ZUVVZTS1l1bXpVV21NRVdoWG1UcmoxekNHMklydGZJYk91MFFyUXVPSFBOd2I2M0EyUU11NERudUVrUWRibDI3Z1liUzIxUmljRGw4cWpSa3liQU12TWJ2YXhOWldpUC00Mk9BcDZ3NzJ5aUV6NE95MHRtRjhSM2V5MGJud0RLMTBvOVRHV3VDd2tESnQ4MVF5V0hoaTFZbHpTNE1HMVJqa3NxeUVXdDVmQQ?oc=5",
       "affected_assets": [
         "TCS",
         "Infosys",
-        "HCL Tech"
+        "Wipro"
       ],
       "asset_type": "stock",
       "sentiment": "neutral",
       "confidence": 0.85,
-      "reasoning": "Accenture's quarterly earnings serve as a bellwether for broad discretionary IT spending and deal pipelines among Indian IT majors. Subdued corporate tech spending signals that top-tier Indian IT service providers may experience a protracted turnaround in billing rates. Investors should await clearer forward guidance on enterprise deal sizes before taking aggressive positions.",
+      "reasoning": "Accenture's quarterly earnings provide an advance read-through on enterprise discretionary tech spending. Major brokerages note that while core deal ramp-ups remain resilient, decision cycles for discretionary projects stay prolonged ahead of Q3. This suggests Indian IT services will witness measured, range-bound performance in the short run.",
       "action": "watch",
       "category": "stock_specific"
     },
     {
-      "headline": "Tata Motors PV to increase prices by up to ₹35,000 across cars and SUVs from January 2027; shares fall 31% YTD - Upstox",
-      "source": "Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQY09Rc1pLMDlnVnpJTXUxN2w1ZVlqRVlkMnkzVFBNTzlUTWZOa3dlWk9ETnZuNGJfaTFFWElBMFc0VkpTc1NGZ1dOcWN5ek9HbV9KMmFod3BtbWNUa2d5djNwbkVHbmtsT3VHWldDZV9iQU1UdEV3ZDV0SmtQQ2Z1VXM4LVNxM19tUnRSYy1nUldEYlB2XzBfUFlEUWFoZ1pvTks2NG82NzctTjRkYzBNNEFfak1PNnpqbmpkdU8xckpKckVoX1JPaG16S0VuZ25MSXBweURkdG9TRS1ibVpvYTlpNmMxdnQwenYxRW5tTFVXdnB0d3NUSDZJYw?oc=5",
+      "headline": "IndusInd Bank Says RBI Clears HDFC Group's 9.50% Holding - Multibagg AI",
+      "source": "Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2tibGQzNERUUWt6Y19qQmxJZllYb0J5V2d2YlNkb1g4WEljQmo1SHhtMkNwOS1NczdQOFZCcUdsd1BwLWVmVGxLRWNtaWxxSjFNellsMy15dU9jd1JCUzduNHhuUldFa2dFOGd0c2N6cXltOEJlZjd5Tnd0Z2hPclNvWFVaZw?oc=5",
       "affected_assets": [
-        "Tata Motors"
-      ],
-      "asset_type": "stock",
-      "sentiment": "bearish",
-      "confidence": 0.8,
-      "reasoning": "Price hikes reflect mounting input cost pressures rather than healthy consumer demand expansion. With shares already suffering deep year-to-date declines, persistent cost inflation could dampen volume growth in entry-to-mid consumer segments. Margin protection might come at the expense of near-term market share in domestic passenger vehicles.",
-      "action": "risk_alert",
-      "category": "stock_specific"
-    },
-    {
-      "headline": "HAL, Paras Defence, MTAR: Defence Stocks Gain 26% In 2026, But PSU Giants Lag As Exports Hit Record Rs 38,424 Crore - NDTV Profit",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/markets/hal-paras-defence-mtar-technologies-bel-unimech-aerospace-defence-stock-gains-26-percent-in-2026-but-psu-giants-lag-as-exports-hit-record-rs-38-424-cr-12481066#publisher=newsstand",
-      "affected_assets": [
-        "HAL",
-        "Paras Defence",
-        "MTAR Technologies",
-        "BEL"
+        "IndusInd Bank",
+        "HDFC Bank"
       ],
       "asset_type": "stock",
       "sentiment": "bullish",
-      "confidence": 0.85,
-      "reasoning": "A record expansion in Indian defence exports underscores structural tailwinds and multi-year order-book durability for domestic aerospace and defence manufacturers. The broadening demand base enhances operational leverage and offsets domestic execution bottlenecks. Mid-tier specialized engineering suppliers are well-positioned to capitalize on international subcontracting contracts.",
+      "confidence": 0.9,
+      "reasoning": "RBI's regulatory approval enabling HDFC Group to hold up to 9.50% stake in IndusInd Bank acts as a high-conviction institutional endorsement. This clears previous regulatory overhangs and assures substantial long-term capital backing. The development enhances market confidence and provides fundamental support for IndusInd Bank's valuation.",
       "action": "buy_opportunity",
       "category": "stock_specific"
     },
     {
-      "headline": "Rupee edges down, volatility expectations dampen - Economic Times",
+      "headline": "India bonds end week flat as oil spike spooks bulls",
       "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-edges-down-volatility-expectations-dampen/articleshow/136819057.cms",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
       "affected_assets": [
-        "USD/INR",
-        "Crude Oil",
-        "Indian Equities"
+        "Indian Government Bonds",
+        "Brent Crude"
       ],
       "asset_type": "macro",
       "sentiment": "bearish",
-      "confidence": 0.8,
-      "reasoning": "A softening rupee pressured by elevated crude oil prices and sustained corporate foreign exchange demand threatens India's current account balance and imported inflation. Persistent domestic currency weakness limits the central bank's latitude to ease monetary policy, increasing borrowing costs across import-heavy sectors. Continued weakness also raises the hurdle rate for net institutional foreign capital inflows.",
+      "confidence": 0.85,
+      "reasoning": "A 4.9% spike in Brent crude prices resulting from Middle East supply threats directly raises India's imported inflation risks. Hardening oil prices reduces room for monetary accommodation and dampens investor appetite for sovereign paper. As a consequence, benchmark yields face upward pressure while bond prices experience negative momentum.",
       "action": "risk_alert",
-      "category": "macro"
+      "category": "geopolitical"
     },
     {
-      "headline": "U.S. jobless claims fall to 181,000, lowest in 57 years - qz.com",
-      "source": "qz.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSFJXSnRoZGJqRjd1SW9YM0R4aDFqWjc2T2pHelIzdkpHcXhxaFNabjhIaXJWUGZuWm1yWERtNDBWeUYxUm9lVHA5dWhnYzZiUDBwVDNFR045TGdMcXFKUnFVdVFJUGs5WlFuNmhCLWI2X3EtYm5HLWF4LXpKSXhXVFFmUG5mZnAtRnc5VW9VMHB3VG96d082dDlMTVpwVkVmUFZaSldnUTY1TEVTejNLV2dmWHFNUFp6RlJnb3NHN2pzcDRKM1pz?oc=5",
+      "headline": "Gold, silver prices today: MCX gold falls  ₹1,944, silver  ₹3,125; is a strong dollar, Fed rate hike fears weighing?",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html",
       "affected_assets": [
-        "US Dollar",
-        "US Treasuries",
-        "Global Equities"
+        "Gold",
+        "Silver"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "A rallying US dollar combined with elevated Treasury yields and persistent Federal Reserve rate-tightening fears continues to pressure non-yielding precious metals. Domestic MCX contracts witnessed steep liquidation as speculative long positions were unwound. Until macroeconomic signals indicate a policy pivot, near-term price momentum remains tilted downward.",
+      "action": "risk_alert",
+      "category": "commodity"
+    },
+    {
+      "headline": "RBI's 50 bps repo hike gets 5-1 backing; MPC divided on policy stance - bfsi.economictimes.indiatimes.com",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUDhsRXJnTV9SY250OU9mUHlUR1ZUUXVmT3ItT0Vac2VyUHc1UURsME1tSWJUYWl4c0ppUTRUdEh6WTVHd0FMa2FxOEtReEFXQngyUnFzSFFVSE9ibzUwWTVLYWJuU3J5cEVPaS1obEhLTWZ1QzFZSl9YQXlSUlo3cFROV1hCU1VvcVJVWnc4NkRLZlk2SkpYZjUtdDg4c3Bfdk0ySUpobnltMWVocGlHdlIxdE8xcHZlRE5Hekp2WkxGeFNEQ1E40gHMAUFVX3lxTE9LVDlXTUhyc3VIY0tTZWljVlRyX0ZTWHF2ZXp0YjBHb3ctME9SVEFOOUR0Tl9NZC0yX3BtN2RWRlY5Z1gyY19nR1owZWp0RFJwVE05TmI3aTRFbnpzOXFtMnVFZjVIa1lTUGVzNEZxaUNXQjRuQjhCcEdxbG1HampxeUhaX3FvTTFIQldDcVpadFlZem1WanhvX2dmLVc2cEp5T0Q4U0F3YVNQbnRLbXRvRzUtcWVUMEo0aU9TYnQ4RkZkM1M3bEtDRmI1Zw?oc=5",
+      "affected_assets": [
+        "Nifty 50",
+        "Nifty Bank"
       ],
       "asset_type": "macro",
-      "sentiment": "bullish",
+      "sentiment": "bearish",
       "confidence": 0.9,
-      "reasoning": "Unprecedented tightness in US labor claims signals robust underlying macroeconomic resilience and consumption durability. While strong employment pushes out aggressive Fed rate cut expectations, it reduces fears of a global recession and sustains demand for global exporters. Higher terminal yields are fundamentally supported by tangible economic growth rather than supply shocks.",
-      "action": "watch",
-      "category": "macro"
+      "reasoning": "A 50 bps rate hike by the RBI MPC indicates a persistent hawkish stance to anchor domestic inflationary expectations. Increased borrowing costs tend to constrain credit growth across retail and MSME segments while exerting downward pressure on equity valuations. Sensitive sectors such as real estate, auto, and NBFCs face immediate headwinds under tightening financial conditions.",
+      "action": "risk_alert",
+      "category": "policy"
     }
   ],
   "tweets": [],
