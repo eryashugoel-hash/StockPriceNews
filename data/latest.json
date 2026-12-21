@@ -1,87 +1,86 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T11:28:16+05:30",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T12:28:08+05:30",
   "market_pulse": {
-    "bullish": 1,
-    "bearish": 3,
-    "neutral": 1
+    "bullish": 4,
+    "bearish": 1,
+    "neutral": 0
   },
   "insights": [
     {
-      "headline": "Explained: What Accenture’s Q1 earnings mean for TCS, Infosys, Wipro ahead of Q3. Jefferies, Nomura, other - The Economic Times",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQUnhjb01DMkZiaENYdlFwZVFKSzNoQnljUGJNVEpsXzRPS0R4SGxzeERKTy1jc2Fqc3JoWFZ6TjR6bHN6S3JScWNBek1Pd05feElDZDB1S0xHX1RxV182NDl1cXd2QzVyTXpfRWE5RnNYVklHVEhXSTJuSlRoR3VDaWRrYll4QXUzNkd6WGhkdEdIXzNOYnlIOUF6NEs1TGZILXc5RjNOc0NsV0JaZmhzRmhEd3FrSnF3UHRBMmI5dGxfQmZ4WXV1SjVyNHIxeFR4Q3JKNG5MdllFTGtva2pjZ2JiTzFwRGJtNWFwWGR2WDJVVWxiQ2lTSlgyYWJmdVNHaHpFZkM1eHJmYXB4Xy1XONIBlgJBVV95cUxPYmNmSDdaSmxnb1RPQ2g1OE1yUkExMXoySF8zR3lhN00zVnpLSFRjcWVKMXNfWVF6THg4dmdiWHNXWmgta3lwQ3JLMW5MWXFucG1memM3SVRRaG9ITzM3dTRsekxCV1htTjNmR3ZUVVZTS1l1bXpVV21NRVdoWG1UcmoxekNHMklydGZJYk91MFFyUXVPSFBOd2I2M0EyUU11NERudUVrUWRibDI3Z1liUzIxUmljRGw4cWpSa3liQU12TWJ2YXhOWldpUC00Mk9BcDZ3NzJ5aUV6NE95MHRtRjhSM2V5MGJud0RLMTBvOVRHV3VDd2tESnQ4MVF5V0hoaTFZbHpTNE1HMVJqa3NxeUVXdDVmQQ?oc=5",
+      "headline": "RBI to conduct ₹1 trillion 28-day VRR auction on December 21 amid liquidity deficit - CNBC TV18",
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTEZJUUs0OTJCX1RPQTNVQVRzV1VwWFhiUzh5SGx4OUVOZnlNUHk4b0EybWZSbk52T0tNZ1pSdVA2R1hxelRldkxvUEhYNXdSLS1EUC1sMDFPdmszNEhCeUllOEYyRTluQ1VOOG8zQVI4VFR0TE55X0o1bEF5UGtGV3Z6VXVPM3pRWUdXdzVxaUR5Y2JZU1NmOERiTWt4a0dNOVZQZGdjMzHSAa4BQVVfeXFMTko3b2xFQmMtM25IbzdNSnlibTYtR0hJVVJnTGJZaWNYRHVvUFVXSm5rb25YNkJvZXE5RGJBU1kyZ0lDTjdzWnlTN0Y2bjZCanBWYlRHaFVBMU5yWm54VlpTV1FWWkVqeWkxSm00Wm13UDN6YTZSTzZyU19INE96WDNXMFE3WkRWWjRORW50bE11Vlc0dzl2YlpIYV91SS1OZk5NSzRreTFVYkNYZzVn?oc=5",
       "affected_assets": [
-        "TCS",
-        "Infosys",
-        "Wipro"
+        "Nifty Bank",
+        "HDFC Bank",
+        "State Bank of India"
       ],
-      "asset_type": "stock",
-      "sentiment": "neutral",
+      "asset_type": "macro",
+      "sentiment": "bullish",
       "confidence": 0.85,
-      "reasoning": "Accenture's quarterly earnings provide an advance read-through on enterprise discretionary tech spending. Major brokerages note that while core deal ramp-ups remain resilient, decision cycles for discretionary projects stay prolonged ahead of Q3. This suggests Indian IT services will witness measured, range-bound performance in the short run.",
-      "action": "watch",
-      "category": "stock_specific"
+      "reasoning": "The infusion of ₹1 trillion through a 28-day Variable Repo Rate auction directly alleviates banking system liquidity deficits. This easing of systemic cash tightness reduces short-term borrowing costs for commercial banks, protecting net interest margins. Consequently, banking equities are positioned to see supportive sentiment in the near term.",
+      "action": "buy_opportunity",
+      "category": "policy"
     },
     {
-      "headline": "IndusInd Bank Says RBI Clears HDFC Group's 9.50% Holding - Multibagg AI",
-      "source": "Multibagg AI",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2tibGQzNERUUWt6Y19qQmxJZllYb0J5V2d2YlNkb1g4WEljQmo1SHhtMkNwOS1NczdQOFZCcUdsd1BwLWVmVGxLRWNtaWxxSjFNellsMy15dU9jd1JCUzduNHhuUldFa2dFOGd0c2N6cXltOEJlZjd5Tnd0Z2hPclNvWFVaZw?oc=5",
+      "headline": "BSE flexes its pricing power. Is there more steam left?",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/bse-flexes-its-pricing-power-is-there-more-steam-left-11797743083205.html",
       "affected_assets": [
-        "IndusInd Bank",
-        "HDFC Bank"
+        "BSE"
       ],
       "asset_type": "stock",
       "sentiment": "bullish",
-      "confidence": 0.9,
-      "reasoning": "RBI's regulatory approval enabling HDFC Group to hold up to 9.50% stake in IndusInd Bank acts as a high-conviction institutional endorsement. This clears previous regulatory overhangs and assures substantial long-term capital backing. The development enhances market confidence and provides fundamental support for IndusInd Bank's valuation.",
+      "confidence": 0.8,
+      "reasoning": "BSE's latest transaction pricing revisions significantly bolster top-line growth given its expanding derivatives market share. High operating leverage ensures an outsized expansion in net operating margins and profitability. This fundamentally reinforces the stock's long-term earnings trajectory despite broader market consolidation.",
       "action": "buy_opportunity",
       "category": "stock_specific"
     },
     {
-      "headline": "India bonds end week flat as oil spike spooks bulls",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
+      "headline": "Why CLSA says Accenture may outpace TCS, Infosys as cybersecurity demand rises - The Financial Express",
+      "source": "The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWEhVVVhRdDB6VXRfS0Z5QkwzSnJvVkdhTWxCUUVabnlDcy1CUkZEWERxY19MUFNkc3hSQzVtRHE3d2NKdC1pcHo1ZzBLZF93aWR6WXhLajU0a2VQcEFUdzRNMWJKTFJJSUxYeWdWMzRQZlZVSk1mWHV0RjlrMGlQSnRjaWtRRHZhNVNyNTJGdGZVS2NlTkJSLUNHTlJqZUV4aVBIQThCdEJZQ2xrcF9mTVZPYjZwZ1FBSjZQazh3YUxsRDJY0gHLAUFVX3lxTE5EY2RwZjJ6QlFES3lZUXhYazBraGJRU2VVUENHNnNFdS14QWlTbFByUjhNWWV6b3VKSFptWXlQVEhHVkdqT0t0bmY2Sy1QWDYxU1dWZVlwSW5lb0g2VDVQSkg5dGtwaVNDZHB2NXNwVGdNV0drUzkwamtjdmhZNWRZNmNrb2hNcGFkdHNRVmdqVWNNZjdOUGJzczhHeW4tdVE1Q1V0VWNLOFVCWlhhX3NGQ2Q3OXNWWjF1b0VKYmQ5M3pRNzZ2THBPbFRV?oc=5",
       "affected_assets": [
-        "Indian Government Bonds",
-        "Brent Crude"
+        "TCS",
+        "Infosys",
+        "Nifty IT"
       ],
-      "asset_type": "macro",
+      "asset_type": "stock",
       "sentiment": "bearish",
-      "confidence": 0.85,
-      "reasoning": "A 4.9% spike in Brent crude prices resulting from Middle East supply threats directly raises India's imported inflation risks. Hardening oil prices reduces room for monetary accommodation and dampens investor appetite for sovereign paper. As a consequence, benchmark yields face upward pressure while bond prices experience negative momentum.",
+      "confidence": 0.75,
+      "reasoning": "Brokerage analysis highlights relative competitive headwinds for Indian IT tier-1 firms against global peers like Accenture in capturing high-margin cybersecurity and transformation spends. This structural share loss could compress medium-term revenue growth guidance for Indian IT heavyweights. Investors are likely to derate premium valuations until discretionary deal flow materially rebounds.",
       "action": "risk_alert",
-      "category": "geopolitical"
+      "category": "stock_specific"
     },
     {
-      "headline": "Gold, silver prices today: MCX gold falls  ₹1,944, silver  ₹3,125; is a strong dollar, Fed rate hike fears weighing?",
-      "source": "LiveMint",
-      "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html",
+      "headline": "Patanjali Foods Buyback Is 'Absolutely On', Cash Availability Not A Constraint, CEO Says",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/markets/patanjali-buyback-is-absolutely-on-cash-availability-not-a-constraint-ceo-says-12492509#publisher=newsstand",
+      "affected_assets": [
+        "Patanjali Foods"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "Management confirmation of an imminent share buyback provides downside price protection and signals balance sheet health. The board's forthcoming decision on January 4 regarding sizing and pricing creates an immediate speculative and fundamental floor for the stock. Capital return initiatives typically improve return on equity and EPS metrics.",
+      "action": "watch",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Gold & silver gain as dollar retreats; US inflation data, Fed rate outlook in focus: Gold Silver Rates Live Updates",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-21-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136910117.cms",
       "affected_assets": [
         "Gold",
         "Silver"
       ],
       "asset_type": "commodity",
-      "sentiment": "bearish",
-      "confidence": 0.8,
-      "reasoning": "A rallying US dollar combined with elevated Treasury yields and persistent Federal Reserve rate-tightening fears continues to pressure non-yielding precious metals. Domestic MCX contracts witnessed steep liquidation as speculative long positions were unwound. Until macroeconomic signals indicate a policy pivot, near-term price momentum remains tilted downward.",
-      "action": "risk_alert",
+      "sentiment": "bullish",
+      "confidence": 0.7,
+      "reasoning": "Precious metals are regaining upside momentum as the US dollar pulls back ahead of pivotal inflation readings. Lower bond yields and softening dollar dynamics enhance bullion's appeal as non-yielding stores of value and safe-haven hedges. Persisting macroeconomic ambiguity further supports retail and institutional accumulation on price dips.",
+      "action": "watch",
       "category": "commodity"
-    },
-    {
-      "headline": "RBI's 50 bps repo hike gets 5-1 backing; MPC divided on policy stance - bfsi.economictimes.indiatimes.com",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUDhsRXJnTV9SY250OU9mUHlUR1ZUUXVmT3ItT0Vac2VyUHc1UURsME1tSWJUYWl4c0ppUTRUdEh6WTVHd0FMa2FxOEtReEFXQngyUnFzSFFVSE9ibzUwWTVLYWJuU3J5cEVPaS1obEhLTWZ1QzFZSl9YQXlSUlo3cFROV1hCU1VvcVJVWnc4NkRLZlk2SkpYZjUtdDg4c3Bfdk0ySUpobnltMWVocGlHdlIxdE8xcHZlRE5Hekp2WkxGeFNEQ1E40gHMAUFVX3lxTE9LVDlXTUhyc3VIY0tTZWljVlRyX0ZTWHF2ZXp0YjBHb3ctME9SVEFOOUR0Tl9NZC0yX3BtN2RWRlY5Z1gyY19nR1owZWp0RFJwVE05TmI3aTRFbnpzOXFtMnVFZjVIa1lTUGVzNEZxaUNXQjRuQjhCcEdxbG1HampxeUhaX3FvTTFIQldDcVpadFlZem1WanhvX2dmLVc2cEp5T0Q4U0F3YVNQbnRLbXRvRzUtcWVUMEo0aU9TYnQ4RkZkM1M3bEtDRmI1Zw?oc=5",
-      "affected_assets": [
-        "Nifty 50",
-        "Nifty Bank"
-      ],
-      "asset_type": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.9,
-      "reasoning": "A 50 bps rate hike by the RBI MPC indicates a persistent hawkish stance to anchor domestic inflationary expectations. Increased borrowing costs tend to constrain credit growth across retail and MSME segments while exerting downward pressure on equity valuations. Sensitive sectors such as real estate, auto, and NBFCs face immediate headwinds under tightening financial conditions.",
-      "action": "risk_alert",
-      "category": "policy"
     }
   ],
   "tweets": [],

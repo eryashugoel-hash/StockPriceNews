@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T12:28:08+05:30",
+  "market_pulse": {
+    "bullish": 4,
+    "bearish": 1,
+    "neutral": 0
+  },
+  "insights": [
+    {
+      "headline": "RBI to conduct ₹1 trillion 28-day VRR auction on December 21 amid liquidity deficit - CNBC TV18",
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTEZJUUs0OTJCX1RPQTNVQVRzV1VwWFhiUzh5SGx4OUVOZnlNUHk4b0EybWZSbk52T0tNZ1pSdVA2R1hxelRldkxvUEhYNXdSLS1EUC1sMDFPdmszNEhCeUllOEYyRTluQ1VOOG8zQVI4VFR0TE55X0o1bEF5UGtGV3Z6VXVPM3pRWUdXdzVxaUR5Y2JZU1NmOERiTWt4a0dNOVZQZGdjMzHSAa4BQVVfeXFMTko3b2xFQmMtM25IbzdNSnlibTYtR0hJVVJnTGJZaWNYRHVvUFVXSm5rb25YNkJvZXE5RGJBU1kyZ0lDTjdzWnlTN0Y2bjZCanBWYlRHaFVBMU5yWm54VlpTV1FWWkVqeWkxSm00Wm13UDN6YTZSTzZyU19INE96WDNXMFE3WkRWWjRORW50bE11Vlc0dzl2YlpIYV91SS1OZk5NSzRreTFVYkNYZzVn?oc=5",
+      "affected_assets": [
+        "Nifty Bank",
+        "HDFC Bank",
+        "State Bank of India"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "The infusion of ₹1 trillion through a 28-day Variable Repo Rate auction directly alleviates banking system liquidity deficits. This easing of systemic cash tightness reduces short-term borrowing costs for commercial banks, protecting net interest margins. Consequently, banking equities are positioned to see supportive sentiment in the near term.",
+      "action": "buy_opportunity",
+      "category": "policy"
+    },
+    {
+      "headline": "BSE flexes its pricing power. Is there more steam left?",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/bse-flexes-its-pricing-power-is-there-more-steam-left-11797743083205.html",
+      "affected_assets": [
+        "BSE"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "BSE's latest transaction pricing revisions significantly bolster top-line growth given its expanding derivatives market share. High operating leverage ensures an outsized expansion in net operating margins and profitability. This fundamentally reinforces the stock's long-term earnings trajectory despite broader market consolidation.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Why CLSA says Accenture may outpace TCS, Infosys as cybersecurity demand rises - The Financial Express",
+      "source": "The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWEhVVVhRdDB6VXRfS0Z5QkwzSnJvVkdhTWxCUUVabnlDcy1CUkZEWERxY19MUFNkc3hSQzVtRHE3d2NKdC1pcHo1ZzBLZF93aWR6WXhLajU0a2VQcEFUdzRNMWJKTFJJSUxYeWdWMzRQZlZVSk1mWHV0RjlrMGlQSnRjaWtRRHZhNVNyNTJGdGZVS2NlTkJSLUNHTlJqZUV4aVBIQThCdEJZQ2xrcF9mTVZPYjZwZ1FBSjZQazh3YUxsRDJY0gHLAUFVX3lxTE5EY2RwZjJ6QlFES3lZUXhYazBraGJRU2VVUENHNnNFdS14QWlTbFByUjhNWWV6b3VKSFptWXlQVEhHVkdqT0t0bmY2Sy1QWDYxU1dWZVlwSW5lb0g2VDVQSkg5dGtwaVNDZHB2NXNwVGdNV0drUzkwamtjdmhZNWRZNmNrb2hNcGFkdHNRVmdqVWNNZjdOUGJzczhHeW4tdVE1Q1V0VWNLOFVCWlhhX3NGQ2Q3OXNWWjF1b0VKYmQ5M3pRNzZ2THBPbFRV?oc=5",
+      "affected_assets": [
+        "TCS",
+        "Infosys",
+        "Nifty IT"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.75,
+      "reasoning": "Brokerage analysis highlights relative competitive headwinds for Indian IT tier-1 firms against global peers like Accenture in capturing high-margin cybersecurity and transformation spends. This structural share loss could compress medium-term revenue growth guidance for Indian IT heavyweights. Investors are likely to derate premium valuations until discretionary deal flow materially rebounds.",
+      "action": "risk_alert",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Patanjali Foods Buyback Is 'Absolutely On', Cash Availability Not A Constraint, CEO Says",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/markets/patanjali-buyback-is-absolutely-on-cash-availability-not-a-constraint-ceo-says-12492509#publisher=newsstand",
+      "affected_assets": [
+        "Patanjali Foods"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.8,
+      "reasoning": "Management confirmation of an imminent share buyback provides downside price protection and signals balance sheet health. The board's forthcoming decision on January 4 regarding sizing and pricing creates an immediate speculative and fundamental floor for the stock. Capital return initiatives typically improve return on equity and EPS metrics.",
+      "action": "watch",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "Gold & silver gain as dollar retreats; US inflation data, Fed rate outlook in focus: Gold Silver Rates Live Updates",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-21-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136910117.cms",
+      "affected_assets": [
+        "Gold",
+        "Silver"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bullish",
+      "confidence": 0.7,
+      "reasoning": "Precious metals are regaining upside momentum as the US dollar pulls back ahead of pivotal inflation readings. Lower bond yields and softening dollar dynamics enhance bullion's appeal as non-yielding stores of value and safe-haven hedges. Persisting macroeconomic ambiguity further supports retail and institutional accumulation on price dips.",
+      "action": "watch",
+      "category": "commodity"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}
