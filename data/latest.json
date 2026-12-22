@@ -1,86 +1,89 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T12:28:08+05:30",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T12:54:03+05:30",
   "market_pulse": {
-    "bullish": 4,
-    "bearish": 1,
+    "bullish": 2,
+    "bearish": 3,
     "neutral": 0
   },
   "insights": [
     {
-      "headline": "RBI to conduct ₹1 trillion 28-day VRR auction on December 21 amid liquidity deficit - CNBC TV18",
-      "source": "CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTEZJUUs0OTJCX1RPQTNVQVRzV1VwWFhiUzh5SGx4OUVOZnlNUHk4b0EybWZSbk52T0tNZ1pSdVA2R1hxelRldkxvUEhYNXdSLS1EUC1sMDFPdmszNEhCeUllOEYyRTluQ1VOOG8zQVI4VFR0TE55X0o1bEF5UGtGV3Z6VXVPM3pRWUdXdzVxaUR5Y2JZU1NmOERiTWt4a0dNOVZQZGdjMzHSAa4BQVVfeXFMTko3b2xFQmMtM25IbzdNSnlibTYtR0hJVVJnTGJZaWNYRHVvUFVXSm5rb25YNkJvZXE5RGJBU1kyZ0lDTjdzWnlTN0Y2bjZCanBWYlRHaFVBMU5yWm54VlpTV1FWWkVqeWkxSm00Wm13UDN6YTZSTzZyU19INE96WDNXMFE3WkRWWjRORW50bE11Vlc0dzl2YlpIYV91SS1OZk5NSzRreTFVYkNYZzVn?oc=5",
-      "affected_assets": [
-        "Nifty Bank",
-        "HDFC Bank",
-        "State Bank of India"
-      ],
-      "asset_type": "macro",
-      "sentiment": "bullish",
-      "confidence": 0.85,
-      "reasoning": "The infusion of ₹1 trillion through a 28-day Variable Repo Rate auction directly alleviates banking system liquidity deficits. This easing of systemic cash tightness reduces short-term borrowing costs for commercial banks, protecting net interest margins. Consequently, banking equities are positioned to see supportive sentiment in the near term.",
-      "action": "buy_opportunity",
-      "category": "policy"
-    },
-    {
-      "headline": "BSE flexes its pricing power. Is there more steam left?",
-      "source": "LiveMint",
-      "url": "https://www.livemint.com/market/bse-flexes-its-pricing-power-is-there-more-steam-left-11797743083205.html",
-      "affected_assets": [
-        "BSE"
-      ],
-      "asset_type": "stock",
-      "sentiment": "bullish",
-      "confidence": 0.8,
-      "reasoning": "BSE's latest transaction pricing revisions significantly bolster top-line growth given its expanding derivatives market share. High operating leverage ensures an outsized expansion in net operating margins and profitability. This fundamentally reinforces the stock's long-term earnings trajectory despite broader market consolidation.",
-      "action": "buy_opportunity",
-      "category": "stock_specific"
-    },
-    {
-      "headline": "Why CLSA says Accenture may outpace TCS, Infosys as cybersecurity demand rises - The Financial Express",
-      "source": "The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWEhVVVhRdDB6VXRfS0Z5QkwzSnJvVkdhTWxCUUVabnlDcy1CUkZEWERxY19MUFNkc3hSQzVtRHE3d2NKdC1pcHo1ZzBLZF93aWR6WXhLajU0a2VQcEFUdzRNMWJKTFJJSUxYeWdWMzRQZlZVSk1mWHV0RjlrMGlQSnRjaWtRRHZhNVNyNTJGdGZVS2NlTkJSLUNHTlJqZUV4aVBIQThCdEJZQ2xrcF9mTVZPYjZwZ1FBSjZQazh3YUxsRDJY0gHLAUFVX3lxTE5EY2RwZjJ6QlFES3lZUXhYazBraGJRU2VVUENHNnNFdS14QWlTbFByUjhNWWV6b3VKSFptWXlQVEhHVkdqT0t0bmY2Sy1QWDYxU1dWZVlwSW5lb0g2VDVQSkg5dGtwaVNDZHB2NXNwVGdNV0drUzkwamtjdmhZNWRZNmNrb2hNcGFkdHNRVmdqVWNNZjdOUGJzczhHeW4tdVE1Q1V0VWNLOFVCWlhhX3NGQ2Q3OXNWWjF1b0VKYmQ5M3pRNzZ2THBPbFRV?oc=5",
+      "headline": "IT stocks crash again! Mphasis, Coforge, Wipro, Infosys, TCS fall as Nifty IT sheds 7.5% in 9 sessions | Key reasons why - Livemint",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNWUNnUkZqemRkRW5RWVY1VHZUTmpzVHZYMmo4RWVwOS10bU5VQVY4dGhRZG5CMnZxd0Jud2VleDVsTWhRMjFuOW5USkQyZ1E1Nk90WXp2ampMMDBtR3hUQVdYWE9zQWxCRm1mYXJPd3lOaTNKakZwb3JNWjBCUXE2andob20tT3hDTjlOYnVpUm45QWRNZ3RaSnFEckNGM2p6alhFTmd1S3ZSREZiZHNnVHFPRElSUFYtR0ZsVzJ4Ym8zUzJCS0NMd2FfeVBjYzRJZmMtNDl6czhjRlRZRWhpVGIzMmQ0SzJuZTlqZkFJblh1aXNYcUJJRzI0ZWxTNjBKamRZVEJOd3lEU1hiWkpR0gGUAkFVX3lxTE1YWXFvekdJeXBpOS1GZkdTZjA1STV2eXotUlVPYWJtYzlQaElwWGxjOHMzVi1kdkw5Wk9DOHpSUmtPQm43c0tLQVR6THlUOVFsMnU0WlVYeEJueVFCWkhlUll6YTQ4SkFJQTQ5d3VxN3JJMUtYRURoREVLWGExdTFtbzcwRUxnenNpRF93VGxsRVBseHBrWTlQQ2NhWXVEb0xHbVVxTDBhd19ZTW1XS2JfckpLM1VmdmhyQkI0eXZlUTFVU3FQeGowVl9jOUE2ZEphVHBoX042jxBbS1uU0F1bVRvV0U1a1NfTzM0blYxOEE5MDFzeFhneENmaE90VWw5SU1xRzZ1YTQ4XzBGNDRRWFM2eA?oc=5",
       "affected_assets": [
         "TCS",
         "Infosys",
+        "Wipro",
         "Nifty IT"
       ],
       "asset_type": "stock",
       "sentiment": "bearish",
-      "confidence": 0.75,
-      "reasoning": "Brokerage analysis highlights relative competitive headwinds for Indian IT tier-1 firms against global peers like Accenture in capturing high-margin cybersecurity and transformation spends. This structural share loss could compress medium-term revenue growth guidance for Indian IT heavyweights. Investors are likely to derate premium valuations until discretionary deal flow materially rebounds.",
+      "confidence": 0.9,
+      "reasoning": "Persistent selling pressure in Indian IT majors continues as valuation concerns and global enterprise tech spend slowdown weigh on sentiment. The sharp 7.5% drawdown over 9 sessions highlights institutional unwinding across tier-1 tech stocks. Near-term revenue visibility remains weak, posing risks to earnings estimates.",
       "action": "risk_alert",
       "category": "stock_specific"
     },
     {
-      "headline": "Patanjali Foods Buyback Is 'Absolutely On', Cash Availability Not A Constraint, CEO Says",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/markets/patanjali-buyback-is-absolutely-on-cash-availability-not-a-constraint-ceo-says-12492509#publisher=newsstand",
+      "headline": "India's core sector growth slows to 4.5% in November from 11.6% in October - The Economic Times",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNWNDWEI1czM2Z3Y2aVdiYzJpS3JKaFRHVUdkYno0TWRsaGoxZ2FjVHBVS0dpV29WNnYxYnJPMElBVGFIMVMyRUczUnRDZzRNZ3VpRldZX0FLN0g3WUgzU2NZekRKWm4zQjJsR1pUNy10cVpMZHNPa2tqc1hGWGpvR3Z3TVJkRmVJXy1xeWJ3YXlTUDdJVEM1MVI2QUw1cVU3MVlnS0IxNWR6TWpIUGRyZUFrdTRkZ2J0U3JCRlRmcEJZM1VHZTJxSUxZTC02UkRaMmNHV0MtMGx1SUktemJDdGM0Y9IB6AFBVV95cUxQQ3VjNnAtMWlNSUtfWkRwM0NrYW5JdzNWWW5MeFBqRUR6aV9taXlPNU5scGNrNXBIcWZRQ1FyUm9wdkhwTTBDUUJqMkNmSXRSc1E3QkpmSEE3U1hLejdOcGJlUFzaOVBVbjJSaEo4bUQ3ajJwdjFtb09mUFN4SzhhdnZtdXctb0kxaUdOQkhPOEdrWnpfZmVFRFpjYTNrV2x4V1VRQ3JVNXpIZ0N1M21oV3VtTHVmX0sxdk5WcFpZYVBEZkI3Z1ZacEpyX3RqQ3F1OF9vajdWQTBhanZZM3BWbXBtWWR4UXRa?oc=5",
       "affected_assets": [
-        "Patanjali Foods"
+        "Nifty 50",
+        "Infrastructure Index",
+        "India Government Bonds"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.85,
+      "reasoning": "A sharp deceleration in core sector output to 4.5% reflects a normalization following high post-festival demand in October. Key infrastructure sub-sectors such as steel, cement, and electricity likely faced sequential growth moderation. This trend signals temporary cooling in industrial momentum, keeping broader equity market gains in check.",
+      "action": "watch",
+      "category": "macro"
+    },
+    {
+      "headline": "PSU stock under ₹100 jumps 13%: SJVN share price surges on heavy volumes; Navratna stock falls 23% in 2026 | Buy?",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/stock-market-news/psu-stock-under-rs-100-jumps-13-sjvn-share-price-surges-on-heavy-volumes-navratna-stock-falls-23-in-2026-buy-11797917947408.html",
+      "affected_assets": [
+        "SJVN"
       ],
       "asset_type": "stock",
       "sentiment": "bullish",
       "confidence": 0.8,
-      "reasoning": "Management confirmation of an imminent share buyback provides downside price protection and signals balance sheet health. The board's forthcoming decision on January 4 regarding sizing and pricing creates an immediate speculative and fundamental floor for the stock. Capital return initiatives typically improve return on equity and EPS metrics.",
-      "action": "watch",
+      "reasoning": "SJVN's 13% single-day surge is driven by key operational wins, including Tamil Nadu's approval for 700 MW renewable power procurement and a 12-year supply agreement. Securing long-term power purchase contracts significantly improves earnings visibility and cash flow predictability for the PSU energy provider. The stock's post-correction valuation creates a favorable entry window for green energy investors.",
+      "action": "buy_opportunity",
       "category": "stock_specific"
     },
     {
-      "headline": "Gold & silver gain as dollar retreats; US inflation data, Fed rate outlook in focus: Gold Silver Rates Live Updates",
-      "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-21-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136910117.cms",
+      "headline": "MCX Launches Natural Gas Lite Futures for Price Hedging - Rediff Money",
+      "source": "Rediff Money",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUpFVC15OS1UMExObmpkVlkwTVR4YUpNck1HVU5Od3BlOXdPZTRUTHNDOHdyMmdpNFBHVnpBcHFocnZyU2xlaXIxSW54RDY4b2JJNHdtVDZWbU1EX0VaOUFHbGdTUUZRdTh5MEl0jj9TlBFRnNYZmt2Z2xMTmtyc0w3UzNmZzZnekM4bGd1eHhMbVBTbDRMeHAtWWxrOE9iU0NOZFp1dk9jbGfSAbABQVVfeXFMTWJKZ1ZxTnZndmhPbTBXeVJLdTJVZnpvZW9EN3dhbmVPdF9Vd2JBNEVKY2d0bjl6ZktaR2tqWThuVGFTWXFVRlBDcHlfSlJLNVQ5UTdOSkVydExaaERWWXFUalJkdGo3eXZaZkZHaFJmcURHU1ZEWEJ1U0oxa3ZyTkNTbTN0UjZuSXFCSEJEdDdkUkU4S0ZvbHYwcldzYTk3RFFBUXVOVU1mVWZZRHh2Q0I?oc=5",
       "affected_assets": [
-        "Gold",
-        "Silver"
+        "Natural Gas",
+        "MCX"
       ],
       "asset_type": "commodity",
       "sentiment": "bullish",
-      "confidence": 0.7,
-      "reasoning": "Precious metals are regaining upside momentum as the US dollar pulls back ahead of pivotal inflation readings. Lower bond yields and softening dollar dynamics enhance bullion's appeal as non-yielding stores of value and safe-haven hedges. Persisting macroeconomic ambiguity further supports retail and institutional accumulation on price dips.",
+      "confidence": 0.75,
+      "reasoning": "The introduction of smaller contract size Natural Gas Lite futures lowers market entry barriers for retail hedgers and small-scale energy traders. Increased liquidity on MCX standardizes hedging mechanisms across domestic gas consumers. Over time, higher contract turnover will bolster MCX's fee income and depth in energy derivatives.",
       "action": "watch",
       "category": "commodity"
+    },
+    {
+      "headline": "AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/ais-1-trillion-debt-binge-will-force-rates-to-climb-higher-11797882756089.html",
+      "affected_assets": [
+        "Global Bonds",
+        "US Tech Stocks",
+        "Emerging Market Debt"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.82,
+      "reasoning": "Massive debt issuance by tech firms to fund AI data centers and capital expenditure is crowding out sovereign bond issuance and driving global yields upward. Higher benchmark interest rates raise borrowing costs across the corporate sector and compress multiples for high-growth tech equities. Elevated capital costs could weigh on overall corporate profitability heading into 2027.",
+      "action": "risk_alert",
+      "category": "macro"
     }
   ],
   "tweets": [],
