@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T12:28:57+05:30",
+  "market_pulse": {
+    "bullish": 1,
+    "bearish": 4,
+    "neutral": 0
+  },
+  "insights": [
+    {
+      "headline": "MP Materials stock surges 13%: What's driving the rally?",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/mp-materials-stock-surges-13-whats-driving-the-rally/slideshow/136971333.cms",
+      "affected_assets": [
+        "MP Materials",
+        "Rare Earths"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "Escalating US-China trade tensions and critical supply concerns for rare-earth metals provide strong tailwinds for domestic producers. Government and Pentagon backing further solidifies the bullish fundamental outlook for the sector.",
+      "action": "buy_opportunity",
+      "category": "geopolitical"
+    },
+    {
+      "headline": "7 solar stocks tumble up to 82% from their peaks amid PM Surya Ghar pause. Time to buy?",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-solar-stocks-tumble-up-to-82-from-their-peaks-amid-pm-surya-ghar-pause-time-to-buy/slideshow/136970149.cms",
+      "affected_assets": [
+        "Indian Solar Module Makers"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bearish",
+      "confidence": 0.9,
+      "reasoning": "The government's pause on fresh PM Surya Ghar applications combined with domestic oversupply and falling module prices creates a severe earnings headwind. This fundamentally damages the near-term growth trajectory of Indian solar manufacturers.",
+      "action": "risk_alert",
+      "category": "policy"
+    },
+    {
+      "headline": "India bonds boxed in; oil spike adds to caution",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-boxed-in-oil-spike-adds-to-caution/articleshow/136969738.cms",
+      "affected_assets": [
+        "Indian Government Bonds",
+        "Crude Oil"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "Rising global crude oil prices directly threaten India's inflation outlook and fiscal deficit targets, keeping bond yields elevated and cautious. This creates a challenging macro environment for fixed-income investors.",
+      "action": "watch",
+      "category": "commodity"
+    },
+    {
+      "headline": "Rupee falls 13 paise to 92.95 against US dollar in early trade",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-13-paise-to-92-95-against-us-dollar-in-early-trade/articleshow/136969271.cms",
+      "affected_assets": [
+        "USD-INR",
+        "Indian Rupee"
+      ],
+      "asset_type": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.85,
+      "reasoning": "Persistent capital outflows from domestic equities and a resilient US dollar continue to weigh heavily on the Indian currency. Continued depreciation pressures import costs and heightens macroeconomic import-driven inflation risks.",
+      "action": "risk_alert",
+      "category": "macro"
+    },
+    {
+      "headline": "Bitcoin bears see more pain even after a 65% plunge from peak",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-could-see-more-pain-even-after-a-65-plunge/articleshow/136966270.cms",
+      "affected_assets": [
+        "Bitcoin",
+        "Crypto Funds"
+      ],
+      "asset_type": "commodity",
+      "sentiment": "bearish",
+      "confidence": 0.8,
+      "reasoning": "Massive capital outflows and deteriorating market sentiment indicate that institutional and retail confidence in digital assets remains deeply depressed. The sharp contraction in liquidity limits any immediate cyclical recovery.",
+      "action": "risk_alert",
+      "category": "commodity"
+    }
+  ],
+  "tweets": [],
+  "disclaimer": "This is AI-generated analysis for informational purposes only. Not financial advice. Do your own research before investing."
+}
