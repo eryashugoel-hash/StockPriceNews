@@ -1,85 +1,87 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T12:28:57+05:30",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T12:39:45+05:30",
   "market_pulse": {
-    "bullish": 1,
-    "bearish": 4,
+    "bullish": 5,
+    "bearish": 0,
     "neutral": 0
   },
   "insights": [
     {
-      "headline": "MP Materials stock surges 13%: What's driving the rally?",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/mp-materials-stock-surges-13-whats-driving-the-rally/slideshow/136971333.cms",
+      "headline": "US and China agree to extend trade truce for another six months",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUROLVp6OUFwU2pSenAtVkRvUG1DcXkwZ1JQdlpnZjFDWFZTSHNfWkt3VC1zVWhRUXg0Q19HRnNlT1IyZEpMMW82UWxnRG9WVndVLVBaU0FCUWRLX2lXT0h0LTBkVEhqSWItOHpPNWRpU1dLbUQ1SnR1SXVrRF9FZw?oc=5",
       "affected_assets": [
-        "MP Materials",
-        "Rare Earths"
+        "Global Equities",
+        "US Dollar",
+        "Renminbi"
       ],
-      "asset_type": "commodity",
+      "asset_type": "macro",
       "sentiment": "bullish",
       "confidence": 0.85,
-      "reasoning": "Escalating US-China trade tensions and critical supply concerns for rare-earth metals provide strong tailwinds for domestic producers. Government and Pentagon backing further solidifies the bullish fundamental outlook for the sector.",
-      "action": "buy_opportunity",
+      "reasoning": "The extension of the trade truce between the world's two largest economies removes immediate tariff threats and stabilizes global supply chains. This provides relief to export-oriented sectors and improves overall global market risk appetite in the medium term.",
+      "action": "watch",
       "category": "geopolitical"
     },
     {
-      "headline": "7 solar stocks tumble up to 82% from their peaks amid PM Surya Ghar pause. Time to buy?",
+      "headline": "Why is REalloys stock surging? China rare-earth curbs trigger rally",
       "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-solar-stocks-tumble-up-to-82-from-their-peaks-amid-pm-surya-ghar-pause-time-to-buy/slideshow/136970149.cms",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-is-realloys-stock-surging-china-rare-earth-curbs-trigger-rally/slideshow/137005391.cms",
       "affected_assets": [
-        "Indian Solar Module Makers"
+        "REalloys",
+        "Rare Earth Minerals"
       ],
-      "asset_type": "stock",
-      "sentiment": "bearish",
-      "confidence": 0.9,
-      "reasoning": "The government's pause on fresh PM Surya Ghar applications combined with domestic oversupply and falling module prices creates a severe earnings headwind. This fundamentally damages the near-term growth trajectory of Indian solar manufacturers.",
-      "action": "risk_alert",
-      "category": "policy"
-    },
-    {
-      "headline": "India bonds boxed in; oil spike adds to caution",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-boxed-in-oil-spike-adds-to-caution/articleshow/136969738.cms",
-      "affected_assets": [
-        "Indian Government Bonds",
-        "Crude Oil"
-      ],
-      "asset_type": "macro",
-      "sentiment": "bearish",
+      "asset_type": "commodity",
+      "sentiment": "bullish",
       "confidence": 0.8,
-      "reasoning": "Rising global crude oil prices directly threaten India's inflation outlook and fiscal deficit targets, keeping bond yields elevated and cautious. This creates a challenging macro environment for fixed-income investors.",
-      "action": "watch",
+      "reasoning": "China's export restrictions on rare-earth minerals heighten supply chain vulnerabilities for Western technology and industrial sectors. Suppliers outside China stand to gain pricing power and market share as demand shifts to alternative supply chains.",
+      "action": "buy_opportunity",
       "category": "commodity"
     },
     {
-      "headline": "Rupee falls 13 paise to 92.95 against US dollar in early trade",
+      "headline": "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
       "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-13-paise-to-92-95-against-us-dollar-in-early-trade/articleshow/136969271.cms",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nissan-shares-surge-15-on-toyota-tie-up-talks-5-things-to-know/slideshow/137003572.cms",
       "affected_assets": [
-        "USD-INR",
-        "Indian Rupee"
+        "Nissan Motor Co",
+        "Toyota Motor Corp"
+      ],
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.75,
+      "reasoning": "Potential strategic cooperation with Toyota on engine procurement and hybrid technology will enable Nissan to reduce development costs. This partnership significantly improves Nissan's competitive positioning and long-term operating margins.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
+    },
+    {
+      "headline": "US third-quarter GDP growth unrevised at 4.3%",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0h5ODBlNHNoQWJOcnNlYTU3OUEyek05SHhVQ3JQQkRVcC1ENFVwSU16dGxUdmQwak1FTUVrUHZadVlwbjJIYmpvcWp1ekhLX0tqQm5mbTR0Wk5IYnIxRVptd1IzMHc0cGhlQ2lLdkNhMnJ4SFg4b2hjS2liMURpLXg2V2d3MXhSa3hFSVhB?oc=5",
+      "affected_assets": [
+        "S&P 500",
+        "US Dollar Index",
+        "US 10-Year Treasury"
       ],
       "asset_type": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.85,
-      "reasoning": "Persistent capital outflows from domestic equities and a resilient US dollar continue to weigh heavily on the Indian currency. Continued depreciation pressures import costs and heightens macroeconomic import-driven inflation risks.",
-      "action": "risk_alert",
+      "sentiment": "bullish",
+      "confidence": 0.9,
+      "reasoning": "Unrevised 4.3% economic expansion underlines robust macroeconomic fundamentals and resilient US consumer spending. Strong economic health supports corporate earnings growth across broad indices, even if it delays aggressive monetary easing.",
+      "action": "watch",
       "category": "macro"
     },
     {
-      "headline": "Bitcoin bears see more pain even after a 65% plunge from peak",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-could-see-more-pain-even-after-a-65-plunge/articleshow/136966270.cms",
+      "headline": "Sudarshan Chemical buyback: Board approves ₹210 crore share repurchase; check price, other key details",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-buyback-board-approves-rs-210-crore-share-repurchase-check-price-other-key-details-11798094511652.html",
       "affected_assets": [
-        "Bitcoin",
-        "Crypto Funds"
+        "Sudarshan Chemical Industries"
       ],
-      "asset_type": "commodity",
-      "sentiment": "bearish",
-      "confidence": 0.8,
-      "reasoning": "Massive capital outflows and deteriorating market sentiment indicate that institutional and retail confidence in digital assets remains deeply depressed. The sharp contraction in liquidity limits any immediate cyclical recovery.",
-      "action": "risk_alert",
-      "category": "commodity"
+      "asset_type": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.85,
+      "reasoning": "The board's approval of a ₹210 crore buyback program signals strong balance sheet health and management's belief that the stock is undervalued. Reduced share count directly enhances post-buyback earnings per share for equity investors.",
+      "action": "buy_opportunity",
+      "category": "stock_specific"
     }
   ],
   "tweets": [],
